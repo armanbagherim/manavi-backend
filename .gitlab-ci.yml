@@ -1,0 +1,77 @@
+stages:
+  - buildStg
+  - deployStg
+  - buildPrg
+  - deployPrd
+
+variables:
+  IMAGE: "${CI_REGISTRY}/${CI_PROJECT_NAME}:${CI_COMMIT_REF_NAME}"
+  PROD_NAMESPACE: "manavi-backend-prd"
+  STAGING_NAMESPACE: "manavi-backend-stg"
+  DOCKER_BASE_IMAGE: "docker.arvancloud.ir/tiangolo/uwsgi-nginx:python3.10"
+
+build-job-stg:
+  image: "docker.arvancloud.ir/tiangolo/docker-with-compose:latest"
+  stage: buildStg
+  tags:
+    - k8sir
+  script:
+    - docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASS $CI_REGISTRY_URL
+    - echo "Building the Docker image"
+    - docker build --build-arg BASE_IMAGE=$DOCKER_BASE_IMAGE . -t $IMAGE
+    - docker push $IMAGE
+  only:
+    - staging
+
+deploy-job-stg:
+  image: "docker.arvancloud.ir/alpine/k8s:1.30.2"
+  stage: deployStg
+  tags:
+    - k8sir
+  script:
+    - echo "Deploying the Docker image"
+    - mkdir -p /root/.kube/
+    - mkdir -p /root/.config/helm
+    - echo "$SHDCKUBECONFIG" | base64 -d > /root/.kube/config
+    - echo "$SHDCHELMREPO" | base64 -d > /root/.config/helm/repositories.yaml
+    - test -n "$STG_API_DOMAIN"
+    - test -n "$SITE_URL_STG"
+    - test -n "$FRONT_URL_STG"
+    - envsubst < values.stg.yaml > helm-values.yaml
+    - helm repo update
+    - helm upgrade --install $STAGING_NAMESPACE bernet/django-stack -f ./helm-values.yaml --namespace $STAGING_NAMESPACE --create-namespace
+  only:
+    - staging
+
+build-job-prd:
+  image: "docker.arvancloud.ir/tiangolo/docker-with-compose:latest"
+  stage: buildPrg
+  tags:
+    - k8sir
+  script:
+    - docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASS $CI_REGISTRY_URL
+    - echo "Building the Docker image"
+    - docker build --build-arg BASE_IMAGE=$DOCKER_BASE_IMAGE . -t $IMAGE
+    - docker push $IMAGE
+  only:
+    - main
+
+deploy-job-prd:
+  image: "docker.arvancloud.ir/alpine/k8s:1.30.2"
+  stage: deployPrd
+  tags:
+    - k8sir
+  script:
+    - echo "Deploying the Docker image"
+    - mkdir -p /root/.kube/
+    - mkdir -p /root/.config/helm
+    - echo "$SHDCKUBECONFIG" | base64 -d > /root/.kube/config
+    - echo "$SHDCHELMREPO" | base64 -d > /root/.config/helm/repositories.yaml
+    - test -n "$API_DOMAIN"
+    - test -n "$SITE_URL"
+    - test -n "$FRONT_URL_PRD"
+    - envsubst < values.prd.yaml > helm-values.yaml
+    - helm repo update
+    - helm upgrade --install $PROD_NAMESPACE bernet/django-stack -f ./helm-values.yaml --namespace $PROD_NAMESPACE --create-namespace
+  only:
+    - main

@@ -1,0 +1,1224 @@
+/* Import the original Unfold theme CSS */
+
+@import url('./fontiran.css');
+
+/* Basic overrides for RTL compatibility */
+
+
+/* Set document direction to right-to-left */
+
+html {
+    direction: rtl;
+    font-family: iranyekan !important;
+}
+
+body {
+    font-family: iranyekan !important;
+}
+
+
+/* Adjust text alignment */
+
+.text-left {
+    text-align: right !important;
+}
+
+.text-right {
+    text-align: left !important;
+}
+
+
+/* Adjust padding and margins */
+
+
+/* Tailwind default spacing scale (0-4) */
+
+[class*="space-x-"]> :not([hidden])~ :not([hidden]) {
+    margin-inline-start: 1rem !important;
+    margin-inline-end: 1rem !important;
+}
+
+[class*="space-y-"]> :not([hidden])~ :not([hidden]) {
+    margin-block-start: 1rem !important;
+    margin-block-end: 1rem !important;
+}
+
+
+/* Adjust float for float-based layouts */
+
+.float-left {
+    float: right !important;
+}
+
+.float-right {
+    float: left !important;
+}
+
+
+/* Adjust flex direction for flexbox layouts */
+
+
+/* .flex-row {
+  flex-direction: row-reverse !important;
+} */
+
+
+/* .flex-row-reverse {
+  flex-direction: row !important;
+} */
+
+
+/* Adjust form input direction */
+
+
+/* For better usability in RTL languages */
+
+input[type="text"],
+input[type="email"],
+input[type="url"],
+input[type="tel"],
+input[type="password"],
+input[type="search"],
+input[type="number"],
+textarea {
+    direction: rtl !important;
+}
+
+
+/* Adjust any other relevant styles */
+
+
+/* Example: Adjusting navbar for RTL */
+
+.navbar {
+    /* Assuming the navbar should be aligned to the right in RTL */
+    text-align: right !important;
+}
+
+
+/* Example: Adjusting modal for RTL */
+
+.modal {
+    /* Assuming the modal should be aligned to the right in RTL */
+    text-align: right !important;
+}
+
+
+/* Example: Adjusting sidebar for RTL */
+
+.sidebar {
+    /* Assuming the sidebar should be floated to the right in RTL */
+    float: right !important;
+}
+
+
+/* Additional adjustments for specific elements */
+
+.datetimeshortcuts {
+    /* Adjusting position for RTL */
+    right: auto !important;
+    left: 0 !important;
+}
+
+.right-0 {
+    right: auto !important;
+    left: 0;
+}
+
+.left-0 {
+    left: auto !important;
+    right: 0;
+}
+
+.right-4 {
+    right: auto !important;
+    left: 1rem;
+}
+
+
+/* Custom RTL Margin Utility Classes */
+
+
+/* Margin Left */
+
+.ml-1 {
+    margin-right: 0.25rem;
+    margin-left: unset !important;
+}
+
+.ml-2 {
+    margin-right: 0.5rem;
+    margin-left: unset !important;
+}
+
+.ml-3 {
+    margin-right: 0.75rem;
+    margin-left: unset !important;
+}
+
+.ml-4 {
+    margin-right: 1rem;
+    margin-left: unset !important;
+}
+
+.ml-5 {
+    margin-right: 1.25rem;
+    margin-left: unset !important;
+}
+
+.ml-6 {
+    margin-right: 1.5rem;
+    margin-left: unset !important;
+}
+
+.ml-72 {
+    margin-right: 18rem;
+    margin-left: unset !important;
+}
+
+
+/* Margin Right */
+
+.mr-1 {
+    margin-left: 0.25rem;
+    margin-right: unset !important;
+}
+
+.mr-2 {
+    margin-left: 0.5rem;
+    margin-right: unset !important;
+}
+
+.mr-3 {
+    margin-left: 0.75rem;
+    margin-right: unset !important;
+}
+
+.mr-4 {
+    margin-left: 1rem;
+    margin-right: unset !important;
+}
+
+.mr-5 {
+    margin-left: 1.25rem;
+    margin-right: unset !important;
+}
+
+.mr-6 {
+    margin-left: 1.5rem;
+    margin-right: unset !important;
+}
+
+.-right-2 {
+    right: unset !important;
+    left: -.5rem
+}
+
+nav {
+    z-index: 10;
+}
+
+span[data-icon="arrow_back"],
+i[data-icon="arrow_forward"],
+span[data-icon="first_page"],
+a.selector-add::after,
+a.selector-remove::after,
+span[data-icon="chevron_right"] {
+    transform: rotate(180deg);
+}
+
+.pl-1 {
+    padding-left: unset !important;
+    padding-right: 0.25rem;
+}
+
+.pl-2 {
+    padding-left: unset !important;
+    padding-right: 0.5rem;
+}
+
+.pl-3 {
+    padding-left: unset !important;
+    padding-right: 0.75rem;
+}
+
+.pl-4 {
+    padding-left: unset !important;
+    padding-right: 1rem;
+}
+
+.pl-5 {
+    padding-left: unset !important;
+    padding-right: 1.25rem;
+}
+
+.pl-6 {
+    padding-left: unset !important;
+    padding-right: 1.5rem;
+}
+
+.-translate-x-1\/2 {
+    --tw-translate-x: 50% !important;
+}
+
+span[title],
+select.ui-datepicker-month option,
+select.ui-datepicker-month,
+select.ui-datepicker-year option,
+select.ui-datepicker-year {
+    font-family: iranyekan !important;
+}
+
+select:not([class*="bg-none"]):not([multiple]) {
+    background-position: left .7rem center !important;
+}
+
+select.ui-datepicker-month,
+select.ui-datepicker-year {
+    appearance: none !important;
+    background-color: unset !important;
+    border-width: 1px;
+    border-radius: .375rem;
+    padding: 0.25rem;
+    margin: 0.25rem !important;
+    color: rgb(17 24 39) !important;
+    font-family: iranyekan !important;
+}
+
+.dark select.ui-datepicker-month,
+.dark select.ui-datepicker-year {
+    color: rgb(243 244 246) !important;
+    background-color: rgb(31 41 55) !important;
+    border-color: rgb(75 85 99) !important;
+}
+
+
+/* Hide duplicate dropdown icons */
+
+select.ui-datepicker-month::-ms-expand,
+select.ui-datepicker-year::-ms-expand {
+    display: none;
+}
+
+select.ui-datepicker-month::-webkit-calendar-picker-indicator,
+select.ui-datepicker-year::-webkit-calendar-picker-indicator {
+    display: none;
+}
+
+.ui-datepicker {
+    background-color: white !important;
+    border: 1px solid rgb(229 231 235) !important;
+    border-radius: 0.5rem !important;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -2px rgb(0 0 0 / 0.05) !important;
+    width: 21rem !important;
+    padding: 1rem !important;
+    z-index: 50 !important;
+    font-family: iranyekan !important;
+}
+
+.dark .ui-datepicker {
+    background-color: rgb(31 41 55) !important;
+    border-color: rgb(75 85 99) !important;
+    color: rgb(243 244 246) !important;
+}
+
+.ui-datepicker table td {
+    height: 2.5rem;
+    width: 2.5rem;
+    padding: .25rem;
+    text-align: center;
+}
+
+.ui-datepicker table td a {
+    display: block;
+    display: flex;
+    height: 2rem;
+    width: 2rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    transition-property: all;
+    transition-timing-function: cubic-bezier(.4, 0, .2, 1);
+    transition-duration: .15s;
+    background: none !important;
+    border: none !important;
+}
+
+.ui-datepicker table td a:hover {
+    --tw-bg-opacity: 1 !important;
+    background-color: rgb(243 244 246/var(--tw-bg-opacity)) !important;
+    --tw-text-opacity: 1 !important;
+    color: rgb(55 65 81/var(--tw-text-opacity)) !important;
+    border: none !important;
+}
+
+.ui-datepicker table td.ui-datepicker-current-day a {
+    --tw-bg-opacity: 1 !important;
+    background-color: rgb(var(--color-primary-600)/var(--tw-bg-opacity)) !important;
+    font-weight: 500 !important;
+    --tw-text-opacity: 1 !important;
+    color: rgb(255 255 255/var(--tw-text-opacity)) !important;
+}
+
+.ui-datepicker-header,
+.ui-datepicker-title {
+    background-color: unset !important;
+    border-bottom: 1px solid rgb(229 231 235) !important;
+    padding-bottom: 0.5rem !important;
+    margin-bottom: 1rem !important;
+}
+
+.dark .ui-datepicker-header,
+.dark .ui-datepicker-title {
+    border-bottom-color: rgb(75 85 99) !important;
+}
+
+.ui-datepicker-prev,
+.ui-datepicker-next,
+.ui-datepicker-prev:hover,
+.ui-datepicker-next:hover {
+    background: unset !important;
+}
+
+.ui-datepicker-header a span {
+    background: unset !important;
+}
+
+a.ui-datepicker-next span,
+a.ui-datepicker-prev span {
+    display: flex !important;
+    font-family: Material Symbols Outlined;
+    height: 1.75rem;
+    width: 1.75rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    border-width: 1px;
+    --tw-text-opacity: 1;
+    color: rgb(156 163 175/var(--tw-text-opacity));
+    transition-property: all;
+    transition-timing-function: cubic-bezier(.4, 0, .2, 1);
+    transition-duration: .15s;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -moz-font-feature-settings: "liga";
+    -moz-osx-font-smoothing: grayscale;
+    text-indent: unset !important;
+    visibility: hidden !important;
+}
+
+.dark a.ui-datepicker-next span,
+.dark a.ui-datepicker-prev span {
+    color: rgb(156 163 175) !important;
+}
+
+a.ui-datepicker-next span:after {
+    visibility: visible;
+    content: "navigate_before";
+}
+
+a.ui-datepicker-prev span:after {
+    visibility: visible;
+    content: "navigate_next";
+}
+
+.ui-state-hover {
+    border: none !important;
+}
+
+p.time {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 100%;
+    max-width: 42rem;
+}
+
+.jalali_date-date {
+    border: 1px solid rgb(229 231 235);
+    background-color: white;
+    font-weight: 500;
+    min-width: 5rem;
+    border-radius: 0.375rem;
+    box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    color: rgb(107 114 128);
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    padding: 0.5rem 0.75rem;
+    width: 100%;
+    max-width: 42rem;
+}
+
+.jalali_date-date:focus {
+    outline: 2px solid rgb(37 99 235);
+    outline-offset: 2px;
+}
+
+.jalali_date-date::placeholder {
+    color: rgb(156 163 175);
+}
+
+
+/* Dark mode styles */
+
+.dark .jalali_date-date {
+    background-color: rgb(17 24 39);
+    border-color: rgb(55 65 81);
+    color: rgb(243 244 246);
+}
+
+
+/* Error states */
+
+.group.errors .jalali_date-date {
+    border-color: rgb(220 38 38);
+}
+
+.group.errors .jalali_date-date:focus {
+    outline-color: rgb(220 38 38);
+}
+
+.dark .group.errors .jalali_date-date {
+    border-color: rgb(239 68 68);
+}
+
+.dark .group.errors .jalali_date-date:focus {
+    outline-color: rgb(239 68 68);
+}
+
+
+/* Primary group styles */
+
+.group.primary .jalali_date-date {
+    border-color: transparent;
+}
+
+.vTimeField {
+    border: 1px solid rgb(229 231 235);
+    background-color: white;
+    font-weight: 500;
+    min-width: 5rem;
+    border-radius: 0.375rem;
+    box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    color: rgb(107 114 128);
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    padding: 0.5rem 0.75rem;
+    width: 100%;
+    max-width: 42rem;
+}
+
+.vTimeField:focus {
+    outline: 2px solid rgb(37 99 235);
+    outline-offset: 2px;
+}
+
+.vTimeField::placeholder {
+    color: rgb(156 163 175);
+}
+
+
+/* Dark mode styles */
+
+.dark .vTimeField {
+    background-color: rgb(17 24 39);
+    border-color: rgb(55 65 81);
+    color: rgb(243 244 246);
+}
+
+
+/* Error states */
+
+.group.errors .vTimeField {
+    border-color: rgb(220 38 38);
+}
+
+.group.errors .vTimeField:focus {
+    outline-color: rgb(220 38 38);
+}
+
+.dark .group.errors .vTimeField {
+    border-color: rgb(239 68 68);
+}
+
+.dark .group.errors .vTimeField:focus {
+    outline-color: rgb(239 68 68);
+}
+
+
+/* Primary group styles */
+
+.group.primary .vTimeField {
+    border-color: transparent;
+}
+
+
+/* Jalali Date Picker Calendar Styles */
+
+.jalali_date-date+.jalali_date-picker {
+    background-color: white;
+    border: 1px solid rgb(229 231 235);
+    border-radius: 0.5rem;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -2px rgb(0 0 0 / 0.05);
+    padding: 1rem;
+    z-index: 50;
+    font-family: iranyekan !important;
+}
+
+.dark .jalali_date-date+.jalali_date-picker {
+    background-color: rgb(31 41 55);
+    border-color: rgb(75 85 99);
+    color: rgb(243 244 246);
+}
+
+
+/* Calendar header */
+
+.jalali_date-picker .jalali_date-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid rgb(229 231 235);
+}
+
+.dark .jalali_date-picker .jalali_date-header {
+    border-bottom-color: rgb(75 85 99);
+}
+
+.jalali_date-picker .jalali_date-header button {
+    background: none;
+    border: none;
+    color: rgb(107 114 128);
+    cursor: pointer;
+    padding: 0.25rem;
+    border-radius: 0.25rem;
+    transition: all 0.15s;
+}
+
+.jalali_date-picker .jalali_date-header button:hover {
+    background-color: rgb(243 244 246);
+    color: rgb(55 65 81);
+}
+
+.dark .jalali_date-picker .jalali_date-header button {
+    color: rgb(156 163 175);
+}
+
+.dark .jalali_date-picker .jalali_date-header button:hover {
+    background-color: rgb(55 65 81);
+    color: rgb(243 244 246);
+}
+
+
+/* Calendar title */
+
+.jalali_date-picker .jalali_date-title {
+    font-weight: 600;
+    font-size: 1rem;
+    color: rgb(17 24 39);
+}
+
+.dark .jalali_date-picker .jalali_date-title {
+    color: rgb(243 244 246);
+}
+
+
+/* Calendar grid */
+
+.jalali_date-picker .jalali_date-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.25rem;
+}
+
+
+/* Day headers */
+
+.jalali_date-picker .jalali_date-day-header {
+    text-align: center;
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: rgb(107 114 128);
+    padding: 0.5rem 0;
+}
+
+.dark .jalali_date-picker .jalali_date-day-header {
+    color: rgb(156 163 175);
+}
+
+
+/* Day cells */
+
+.jalali_date-picker .jalali_date-day {
+    text-align: center;
+    padding: 0.5rem;
+    cursor: pointer;
+    border-radius: 0.375rem;
+    transition: all 0.15s;
+    font-size: 0.875rem;
+}
+
+.jalali_date-picker .jalali_date-day:hover {
+    background-color: rgb(243 244 246);
+    color: rgb(55 65 81);
+}
+
+.dark .jalali_date-picker .jalali_date-day:hover {
+    background-color: rgb(55 65 81);
+    color: rgb(243 244 246);
+}
+
+
+/* Selected day */
+
+.jalali_date-picker .jalali_date-day.selected {
+    background-color: rgb(37 99 235);
+    color: white;
+    font-weight: 600;
+}
+
+.jalali_date-picker .jalali_date-day.selected:hover {
+    background-color: rgb(29 78 216);
+    color: white;
+}
+
+
+/* Today */
+
+.jalali_date-picker .jalali_date-day.today {
+    background-color: rgb(239 246 255);
+    color: rgb(37 99 235);
+    font-weight: 600;
+}
+
+.dark .jalali_date-picker .jalali_date-day.today {
+    background-color: rgb(30 58 138);
+    color: rgb(147 197 253);
+}
+
+
+/* Other month days */
+
+.jalali_date-picker .jalali_date-day.other-month {
+    color: rgb(156 163 175);
+}
+
+.dark .jalali_date-picker .jalali_date-day.other-month {
+    color: rgb(107 114 128);
+}
+
+
+/* Calendar footer */
+
+.jalali_date-picker .jalali_date-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid rgb(229 231 235);
+}
+
+.dark .jalali_date-picker .jalali_date-footer {
+    border-top-color: rgb(75 85 99);
+}
+
+.jalali_date-picker .jalali_date-footer button {
+    background-color: rgb(37 99 235);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+
+.jalali_date-picker .jalali_date-footer button:hover {
+    background-color: rgb(29 78 216);
+}
+
+.jalali_date-picker .jalali_date-footer button.secondary {
+    background-color: rgb(243 244 246);
+    color: rgb(55 65 81);
+}
+
+.jalali_date-picker .jalali_date-footer button.secondary:hover {
+    background-color: rgb(229 231 235);
+}
+
+.dark .jalali_date-picker .jalali_date-footer button.secondary {
+    background-color: rgb(55 65 81);
+    color: rgb(243 244 246);
+}
+
+.dark .jalali_date-picker .jalali_date-footer button.secondary:hover {
+    background-color: rgb(75 85 99);
+}
+
+
+/* Hide duplicate dropdown icons */
+
+.jalali_date-date::-webkit-calendar-picker-indicator {
+    display: none;
+}
+
+.jalali_date-date::-webkit-inner-spin-button,
+.jalali_date-date::-webkit-outer-spin-button {
+    display: none;
+}
+
+
+/* Remove default browser styling */
+
+.jalali_date-date {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    direction: rtl;
+}
+
+
+/* Hide duplicate dropdown icons for time fields */
+
+.vTimeField::-webkit-calendar-picker-indicator {
+    display: none;
+}
+
+.vTimeField::-webkit-inner-spin-button,
+.vTimeField::-webkit-outer-spin-button {
+    display: none;
+}
+
+
+/* Remove default browser styling for time fields */
+
+.vTimeField {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    direction: rtl;
+}
+
+
+/* Calendar footer buttons */
+
+.ui-datepicker .ui-datepicker-buttonpane {
+    border-top: 1px solid rgb(229 231 235) !important;
+    margin-top: 1rem !important;
+    padding-top: 0.5rem !important;
+}
+
+.dark .ui-datepicker .ui-datepicker-buttonpane {
+    border-top-color: rgb(75 85 99) !important;
+}
+
+.ui-datepicker .ui-datepicker-buttonpane button {
+    background-color: rgb(37 99 235) !important;
+    color: white !important;
+    border: none !important;
+    padding: 0.5rem 1rem !important;
+    border-radius: 0.375rem !important;
+    font-size: 0.875rem !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+    transition: all 0.15s !important;
+    font-family: iranyekan !important;
+}
+
+.ui-datepicker .ui-datepicker-buttonpane button:hover {
+    background-color: rgb(29 78 216) !important;
+}
+
+.ui-datepicker .ui-datepicker-buttonpane button.ui-datepicker-current {
+    background-color: rgb(243 244 246) !important;
+    color: rgb(55 65 81) !important;
+}
+
+.ui-datepicker .ui-datepicker-buttonpane button.ui-datepicker-current:hover {
+    background-color: rgb(229 231 235) !important;
+}
+
+.dark .ui-datepicker .ui-datepicker-buttonpane button.ui-datepicker-current {
+    background-color: rgb(55 65 81) !important;
+    color: rgb(243 244 246) !important;
+}
+
+.dark .ui-datepicker .ui-datepicker-buttonpane button.ui-datepicker-current:hover {
+    background-color: rgb(75 85 99) !important;
+}
+
+
+/* Jalali Date Picker (django-jalali-date) Styles */
+
+jdp-container {
+    background-color: white !important;
+    border: 1px solid rgb(229 231 235) !important;
+    border-radius: 0.5rem !important;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -2px rgb(0 0 0 / 0.05) !important;
+    font-family: iranyekan !important;
+}
+
+.dark jdp-container {
+    background-color: rgb(31 41 55) !important;
+    border-color: rgb(75 85 99) !important;
+    color: rgb(243 244 246) !important;
+}
+
+
+/* Header styles */
+
+jdp-container .jdp-months,
+jdp-container .jdp-years {
+    color: rgb(17 24 39) !important;
+    font-family: iranyekan !important;
+}
+
+.dark jdp-container .jdp-months,
+.dark jdp-container .jdp-years {
+    color: rgb(243 244 246) !important;
+}
+
+
+/* Month and year selectors */
+
+jdp-container .jdp-month,
+jdp-container .jdp-year {
+    background-color: white !important;
+    color: rgb(17 24 39) !important;
+    font-family: iranyekan !important;
+}
+
+.dark jdp-container .jdp-month,
+.dark jdp-container .jdp-year {
+    background-color: rgb(31 41 55) !important;
+    color: rgb(243 244 246) !important;
+}
+
+
+/* Hide duplicate dropdown icons */
+
+jdp-container .jdp-month::-ms-expand,
+jdp-container .jdp-year::-ms-expand {
+    display: none !important;
+}
+
+jdp-container .jdp-month::-webkit-calendar-picker-indicator,
+jdp-container .jdp-year::-webkit-calendar-picker-indicator {
+    display: none !important;
+}
+
+
+/* More specific selectors for select elements */
+
+jdp-container .jdp-month select,
+jdp-container .jdp-year select {
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    appearance: none !important;
+    background-image: none !important;
+    background-color: white !important;
+    color: rgb(17 24 39) !important;
+    border: 1px solid rgb(229 231 235) !important;
+    border-radius: 0.375rem !important;
+    padding: 0.25rem 0.5rem !important;
+    font-family: iranyekan !important;
+    font-size: 0.875rem !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+}
+
+
+/* Hide dropdown arrows for select elements */
+
+jdp-container .jdp-month select::-ms-expand,
+jdp-container .jdp-year select::-ms-expand {
+    display: none !important;
+}
+
+jdp-container .jdp-month select::-webkit-calendar-picker-indicator,
+jdp-container .jdp-year select::-webkit-calendar-picker-indicator {
+    display: none !important;
+}
+
+
+/* Dark mode for select elements */
+
+.dark jdp-container .jdp-month select,
+.dark jdp-container .jdp-year select {
+    background-color: rgb(31 41 55) !important;
+    color: rgb(243 244 246) !important;
+    border-color: rgb(75 85 99) !important;
+}
+
+
+/* Override the default package styles */
+
+jdp-container .jdp-month,
+jdp-container .jdp-year {
+    background-color: transparent !important;
+    border: none !important;
+    color: inherit !important;
+    font-family: iranyekan !important;
+    font-weight: 500 !important;
+}
+
+.dark jdp-container .jdp-month,
+.dark jdp-container .jdp-year {
+    color: rgb(243 244 246) !important;
+}
+
+
+/* Navigation buttons */
+
+jdp-container .jdp-icon-minus,
+jdp-container .jdp-icon-plus {
+    border-color: rgb(229 231 235) !important;
+    color: rgb(107 114 128) !important;
+}
+
+.dark jdp-container .jdp-icon-minus,
+.dark jdp-container .jdp-icon-plus {
+    border-color: rgb(75 85 99) !important;
+    color: rgb(156 163 175) !important;
+}
+
+jdp-container .jdp-icon-minus:hover,
+jdp-container .jdp-icon-plus:hover {
+    background-color: rgb(243 244 246) !important;
+    color: rgb(55 65 81) !important;
+}
+
+.dark jdp-container .jdp-icon-minus:hover,
+.dark jdp-container .jdp-icon-plus:hover {
+    background-color: rgb(55 65 81) !important;
+    color: rgb(243 244 246) !important;
+}
+
+
+/* Day headers */
+
+jdp-container .jdp-day-name {
+    background-color: rgb(243 244 246) !important;
+    color: rgb(107 114 128) !important;
+    font-weight: 600 !important;
+}
+
+.dark jdp-container .jdp-day-name {
+    background-color: rgb(55 65 81) !important;
+    color: rgb(156 163 175) !important;
+}
+
+
+/* Day cells */
+
+jdp-container .jdp-day {
+    color: rgb(17 24 39) !important;
+    border-radius: 0.375rem !important;
+}
+
+.dark jdp-container .jdp-day {
+    color: rgb(243 244 246) !important;
+}
+
+jdp-container .jdp-day:hover {
+    background-color: rgb(243 244 246) !important;
+    color: rgb(55 65 81) !important;
+}
+
+.dark jdp-container .jdp-day:hover {
+    background-color: rgb(55 65 81) !important;
+    color: rgb(243 244 246) !important;
+}
+
+
+/* Selected day */
+
+jdp-container .jdp-day.selected {
+    background-color: rgb(37 99 235) !important;
+    color: white !important;
+}
+
+jdp-container .jdp-day.selected:hover {
+    background-color: rgb(29 78 216) !important;
+    color: white !important;
+}
+
+
+/* Today */
+
+jdp-container .jdp-day.today {
+    background-color: rgb(239 246 255) !important;
+    color: rgb(37 99 235) !important;
+    border-color: rgb(37 99 235) !important;
+}
+
+.dark jdp-container .jdp-day.today {
+    background-color: rgb(30 58 138) !important;
+    color: rgb(147 197 253) !important;
+    border-color: rgb(147 197 253) !important;
+}
+
+
+/* Other month days */
+
+jdp-container .jdp-day.not-in-month {
+    color: rgb(156 163 175) !important;
+    opacity: 0.4 !important;
+}
+
+.dark jdp-container .jdp-day.not-in-month {
+    color: rgb(107 114 128) !important;
+}
+
+
+/* Weekend days (holly-day) */
+
+jdp-container .jdp-day.holly-day {
+    color: rgb(239 68 68) !important;
+}
+
+.dark jdp-container .jdp-day.holly-day {
+    color: rgb(248 113 113) !important;
+}
+
+
+/* Footer buttons */
+
+jdp-container .jdp-footer {
+    border-top: 1px solid rgb(229 231 235) !important;
+    margin-top: 1rem !important;
+    padding-top: 0.5rem !important;
+}
+
+.dark jdp-container .jdp-footer {
+    border-top-color: rgb(75 85 99) !important;
+}
+
+jdp-container .jdp-btn-today,
+jdp-container .jdp-btn-empty {
+    background-color: rgb(37 99 235) !important;
+    color: white !important;
+    border-radius: 0.375rem !important;
+    font-family: iranyekan !important;
+    font-weight: 500 !important;
+    transition: all 0.15s !important;
+}
+
+jdp-container .jdp-btn-today:hover,
+jdp-container .jdp-btn-empty:hover {
+    background-color: rgb(29 78 216) !important;
+}
+
+
+/* Input field styling */
+
+.jalali_date-date {
+    direction: rtl !important;
+}
+
+
+/* Hide duplicate dropdown icons for input fields */
+
+.jalali_date-date::-webkit-calendar-picker-indicator {
+    display: none !important;
+}
+
+.jalali_date-date::-webkit-inner-spin-button,
+.jalali_date-date::-webkit-outer-spin-button {
+    display: none !important;
+}
+
+.jalali_date-date {
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    appearance: none !important;
+}
+
+
+/* Ensure month/year text is visible */
+
+jdp-container .jdp-months,
+jdp-container .jdp-years {
+    color: rgb(17 24 39) !important;
+    font-family: iranyekan !important;
+    font-weight: 600 !important;
+    font-size: 1rem !important;
+}
+
+.dark jdp-container .jdp-months,
+.dark jdp-container .jdp-years {
+    color: rgb(243 244 246) !important;
+}
+
+
+/* Style month/year input elements (the actual elements being used) */
+
+jdp-container .jdp-month input,
+jdp-container .jdp-year input {
+    background-color: white !important;
+    color: rgb(17 24 39) !important;
+    border: 1px solid rgb(229 231 235) !important;
+    border-radius: 0.375rem !important;
+    padding: 0.25rem 0.5rem !important;
+    font-family: iranyekan !important;
+    font-size: 0.875rem !important;
+    font-weight: 500 !important;
+    text-align: center !important;
+    min-width: 80px !important;
+    cursor: text !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: textfield !important;
+    appearance: none !important;
+}
+
+
+/* Dark mode for input elements */
+
+.dark jdp-container .jdp-month input,
+.dark jdp-container .jdp-year input {
+    background-color: rgb(31 41 55) !important;
+    color: rgb(243 244 246) !important;
+    border-color: rgb(75 85 99) !important;
+}
+
+
+/* Hide spinner buttons on input elements */
+
+jdp-container .jdp-month input::-webkit-inner-spin-button,
+jdp-container .jdp-month input::-webkit-outer-spin-button,
+jdp-container .jdp-year input::-webkit-inner-spin-button,
+jdp-container .jdp-year input::-webkit-outer-spin-button {
+    display: none !important;
+}
+
+
+/* Style the month/year containers */
+
+jdp-container .jdp-month,
+jdp-container .jdp-year {
+    background-color: transparent !important;
+    border: none !important;
+    color: inherit !important;
+    font-family: iranyekan !important;
+    font-weight: 500 !important;
+    text-align: center !important;
+}
+
+.dark jdp-container .jdp-month,
+.dark jdp-container .jdp-year {
+    color: rgb(243 244 246) !important;
+}

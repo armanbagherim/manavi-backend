@@ -1,0 +1,244 @@
+/*
+ * Shared admin data grid
+ *
+ * This file is intentionally independent from Unfold's generated assets. It
+ * styles both changelist results and nested-admin tabular inlines, so every
+ * admin table gets the same responsive behavior without changing model code.
+ */
+:root {
+    --admin-grid-border: rgb(226 232 240 / 0.9);
+    --admin-grid-muted: #64748b;
+    --admin-grid-ink: #0f172a;
+    --admin-grid-primary: #0d9488;
+    --admin-grid-surface: #ffffff;
+    --admin-grid-soft: #f8fafc;
+}
+
+.admin-datagrid-card {
+    overflow: hidden;
+    border: 1px solid var(--admin-grid-border);
+    border-radius: 1rem;
+    background: var(--admin-grid-surface);
+    box-shadow: 0 20px 55px -38px rgb(15 23 42 / 0.42);
+}
+
+.admin-datagrid-actions,
+.admin-datagrid-object-tools {
+    flex-shrink: 0;
+}
+
+.admin-datagrid-actions select,
+.admin-datagrid-actions button,
+.admin-datagrid-object-tools a {
+    min-height: 2.5rem;
+    border-radius: 0.7rem;
+}
+
+.admin-datagrid-scroll {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: visible;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-color: rgb(13 148 136 / 0.45) transparent;
+    scrollbar-width: thin;
+}
+
+.admin-datagrid-scroll > table,
+.admin-inline-datagrid-scroll > table {
+    width: max-content !important;
+    min-width: 980px !important;
+    table-layout: auto !important;
+}
+
+/* Fallback before the wrapper script runs. */
+#content-main .results,
+#content-main .inline-related,
+#content-main .djn-table {
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+}
+
+#content-main .results > table,
+#content-main .inline-related > table,
+#content-main .djn-table {
+    min-width: 980px;
+    width: max-content;
+    table-layout: auto;
+}
+
+.admin-datagrid-scroll:focus-visible,
+.djn-table:focus-visible {
+    outline: 3px solid rgb(13 148 136 / 0.25);
+    outline-offset: -3px;
+}
+
+.admin-datagrid-scroll #changelist-form .results,
+.admin-datagrid-scroll .results {
+    min-width: max-content;
+    margin: 0;
+}
+
+.admin-datagrid-scroll table {
+    min-width: 980px;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.admin-datagrid-scroll table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    min-height: 3.25rem;
+    border-bottom: 1px solid var(--admin-grid-border);
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    color: var(--admin-grid-ink);
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.admin-datagrid-scroll table tbody tr {
+    transition: background-color 160ms ease, box-shadow 160ms ease;
+}
+
+.admin-datagrid-scroll table tbody tr:hover {
+    background: rgb(240 253 250 / 0.72);
+    box-shadow: inset 4px 0 0 var(--admin-grid-primary);
+}
+
+.admin-datagrid-scroll table tbody td {
+    border-bottom: 1px solid rgb(226 232 240 / 0.7);
+    color: #334155;
+    vertical-align: middle;
+}
+
+.admin-datagrid-scroll table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.admin-datagrid-scroll .action-button,
+.admin-datagrid-scroll a[href*="/change/"] {
+    transition: color 160ms ease, background-color 160ms ease;
+}
+
+.admin-datagrid-scroll a[href*="/change/"]:hover {
+    color: var(--admin-grid-primary);
+}
+
+/* The course فصل -> قسمت nested grid. */
+.tab-controlled-inline .djn-group-root,
+.tab-controlled-inline .djn-group-nested {
+    min-width: 0;
+}
+
+.admin-inline-datagrid-scroll {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: visible;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-color: rgb(13 148 136 / 0.45) transparent;
+    scrollbar-width: thin;
+}
+
+.tab-controlled-inline .djn-fieldset {
+    overflow: visible;
+    border: 0;
+    padding: 0;
+}
+
+.tab-controlled-inline .djn-table {
+    width: 100%;
+    min-width: 980px;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.tab-controlled-inline .djn-table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    border-bottom: 1px solid var(--admin-grid-border);
+    color: var(--admin-grid-ink);
+    font-size: 0.78rem;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.tab-controlled-inline .djn-table .djn-td,
+.tab-controlled-inline .djn-table .djn-th {
+    padding: 0.75rem 0.85rem;
+    border-inline-end: 1px solid rgb(226 232 240 / 0.72);
+}
+
+.tab-controlled-inline .djn-table .djn-td:last-child,
+.tab-controlled-inline .djn-table .djn-th:last-child {
+    border-inline-end: 0;
+}
+
+.tab-controlled-inline .djn-table .djn-tbody.djn-item > .djn-tr {
+    background: #fff;
+}
+
+.tab-controlled-inline .djn-table .djn-tbody.djn-item:hover > .djn-tr {
+    background: rgb(240 253 250 / 0.74);
+}
+
+.tab-controlled-inline .djn-table .djn-tbody + .djn-tbody .djn-tr {
+    border-top: 1px solid var(--admin-grid-border);
+}
+
+.tab-controlled-inline .djn-table input:not([type="checkbox"]),
+.tab-controlled-inline .djn-table select,
+.tab-controlled-inline .djn-table textarea {
+    min-width: 8rem;
+    border-radius: 0.65rem;
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    padding: 0.55rem 0.7rem;
+}
+
+.tab-controlled-inline .djn-table input:focus,
+.tab-controlled-inline .djn-table select:focus,
+.tab-controlled-inline .djn-table textarea:focus {
+    border-color: var(--admin-grid-primary);
+    box-shadow: 0 0 0 3px rgb(13 148 136 / 0.12);
+    outline: 0;
+}
+
+.tab-controlled-inline .djn-table .djn-add-item {
+    background: linear-gradient(90deg, rgb(240 253 250 / 0.75), #fff);
+    padding: 0.9rem 1rem;
+}
+
+.tab-controlled-inline .djn-table .djn-add-item a,
+.tab-controlled-inline .djn-table .djn-remove-handler {
+    color: var(--admin-grid-primary);
+    font-weight: 800;
+}
+
+/* Keep the nested table usable on narrow screens without breaking the form. */
+.tab-controlled-inline .djn-table {
+    display: table;
+}
+
+@media (max-width: 768px) {
+    .admin-datagrid-card {
+        border-radius: 0.75rem;
+    }
+
+    .admin-datagrid-scroll table,
+    .tab-controlled-inline .djn-table {
+        min-width: 820px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .admin-datagrid-scroll table tbody tr,
+    .admin-datagrid-scroll .action-button,
+    .admin-datagrid-scroll a[href*="/change/"] {
+        transition: none;
+    }
+}

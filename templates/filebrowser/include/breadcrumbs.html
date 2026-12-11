@@ -1,0 +1,169 @@
+{% load i18n fb_tags fb_compat %}
+
+<div class="breadcrumbs">
+    <div class="breadcrumb-container">
+        <div class="breadcrumb-path">
+            {% if not query.pop %}
+                <a href="{% url 'admin:index' %}" class="breadcrumb-item home-link">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20" class="breadcrumb-icon">
+                        <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z" />
+                    </svg>
+                    {% trans "Home" %}
+                </a>
+            {% endif %}
+
+            {% for item in breadcrumbs %}
+                {% if not forloop.last %}
+                    <a href="{% url 'filebrowser:fb_browse' %}{% query_string "" "q,dir,filename,p" %}&amp;dir={{ item.1|urlencode }}" class="breadcrumb-item">
+                        <svg width="12" height="12" fill="currentColor" viewBox="0 0 20 20" class="breadcrumb-icon">
+                            <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd" />
+                        </svg>
+                        {{ item.0 }}
+                    </a>
+                {% else %}
+                    {% if breadcrumbs_title %}
+                        <a href="{% url 'filebrowser:fb_browse' %}{% query_string "" "q,dir,filename,p" %}&amp;dir={{ item.1|urlencode }}" class="breadcrumb-item">
+                            <svg width="12" height="12" fill="currentColor" viewBox="0 0 20 20" class="breadcrumb-icon">
+                                <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd" />
+                            </svg>
+                            {{ item.0 }}
+                        </a>
+                    {% else %}
+                        <span class="breadcrumb-item current">
+                            <svg width="12" height="12" fill="currentColor" viewBox="0 0 20 20" class="breadcrumb-icon">
+                                <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd" />
+                            </svg>
+                            {{ item.0 }}
+                        </span>
+                    {% endif %}
+                {% endif %}
+            {% endfor %}
+
+            {% if breadcrumbs or breadcrumbs_title %}
+                <a href="{% url 'filebrowser:fb_browse' %}{% query_string "" "q,dir,filename,p" %}" class="breadcrumb-item home-link">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20" class="breadcrumb-icon">
+                        <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z" />
+                    </svg>
+                    {% trans 'Home' %}
+                </a>
+            {% else %}
+                <span class="breadcrumb-item current">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20" class="breadcrumb-icon">
+                        <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z" />
+                    </svg>
+                    {% trans 'Home' %}
+                </span>
+            {% endif %}
+
+            {% if breadcrumbs_title %}
+                <span class="breadcrumb-item current">
+                    <svg width="12" height="12" fill="currentColor" viewBox="0 0 20 20" class="breadcrumb-icon">
+                        <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd" />
+                    </svg>
+                    {{ breadcrumbs_title }}
+                </span>
+            {% endif %}
+        </div>
+    </div>
+</div>
+
+<style>
+    .breadcrumb-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px;
+        width: 100%;
+    }
+
+    .breadcrumb-path {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 4px;
+        width: 100%;
+    }
+
+    .breadcrumb-item {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 8px 12px;
+        border-radius: 8px;
+        text-decoration: none;
+        color: #4f46e5;
+        font-weight: 500;
+        transition: all 0.2s ease;
+        background: rgba(79, 70, 229, 0.05);
+        border: 1px solid rgba(79, 70, 229, 0.1);
+    }
+
+    .breadcrumb-item:hover {
+        background: rgba(79, 70, 229, 0.1);
+        border-color: rgba(79, 70, 229, 0.2);
+        transform: translateY(-1px);
+        box-shadow: 0 2px 8px rgba(79, 70, 229, 0.15);
+    }
+
+    .breadcrumb-item.current {
+        color: #6b7280;
+        background: rgba(107, 114, 128, 0.05);
+        border-color: rgba(107, 114, 128, 0.1);
+        cursor: default;
+    }
+
+    .breadcrumb-item.current:hover {
+        transform: none;
+        box-shadow: none;
+    }
+
+    .breadcrumb-item.home-link {
+        background: linear-gradient(135deg, #4f46e5 0%, #3730a3 100%);
+        color: white;
+        border-color: transparent;
+    }
+
+    .breadcrumb-item.home-link:hover {
+        background: linear-gradient(135deg, #3730a3 0%, #312e81 100%);
+        color: white;
+    }
+
+    .breadcrumb-icon {
+        flex-shrink: 0;
+    }
+
+    @media (max-width: 768px) {
+        .breadcrumb-container {
+            justify-content: center;
+        }
+        
+        .breadcrumb-path {
+            justify-content: center;
+        }
+        
+        .breadcrumb-item {
+            padding: 6px 10px;
+            font-size: 14px;
+        }
+    }
+
+    /* Enhanced focus states */
+    .breadcrumb-item:focus {
+        outline: 2px solid #4f46e5;
+        outline-offset: 2px;
+    }
+
+    /* Better spacing for mobile */
+    @media (max-width: 480px) {
+        .breadcrumb-path {
+            gap: 2px;
+        }
+        
+        .breadcrumb-item {
+            padding: 4px 8px;
+            font-size: 13px;
+        }
+    }
+</style>

@@ -1,0 +1,16 @@
+{% extends 'admin/base.html' %}
+
+{% load static %}
+
+{% block extrahead %}
+    {{ block.super }}
+    <style type="text/css">
+        {% include "admin/admin-datagrid.css" %}
+    </style>
+    {% include 'admin/js/admin-datagrid.js' %}
+
+
+    
+    <!-- Nested Inlines JavaScript -->
+    {% include 'admin/js/nested_inlines.js' %}
+{% endblock %} 

@@ -1,0 +1,78 @@
+{% extends "admin/change_list.html" %}
+{% load i18n %}
+
+{% block content_title %}
+    <h1>{% trans "سفارشات" %}</h1>
+{% endblock %}
+
+{% block object-tools-items %}
+    {{ block.super }}
+{% endblock %}
+
+{% block content %}
+    {% if status_tabs %}
+        <div class="status-tabs-container">
+            <div class="status-tabs">
+                {% for status_key, status_data in status_tabs.items %}
+                    <a href="{{ status_data.url }}" 
+                       class="status-tab {% if current_status|stringformat:'s' == status_key|stringformat:'s' %}active{% endif %}"
+                       data-status="{{ status_key }}">
+                        <span class="status-icon">
+                            {% if status_key == 'all' %}
+                                📋
+                            {% elif status_key == 0 %}
+                                ⏳
+                            {% elif status_key == 1 %}
+                                ✅
+                            {% elif status_key == 2 %}
+                                🔄
+                            {% elif status_key == 3 %}
+                                📦
+                            {% elif status_key == 4 %}
+                                🎉
+                            {% elif status_key == 5 %}
+                                ❌
+                            {% elif status_key == 6 %}
+                                💰
+                            {% endif %}
+                        </span>
+                        <span class="status-label">
+                            {% if status_key == 'all' %}
+                                همه سفارشات
+                            {% elif status_key == 0 %}
+                                در انتظار
+                            {% elif status_key == 1 %}
+                                تایید شده
+                            {% elif status_key == 2 %}
+                                در حال پردازش
+                            {% elif status_key == 3 %}
+                                ارسال شده
+                            {% elif status_key == 4 %}
+                                تحویل داده شده
+                            {% elif status_key == 5 %}
+                                لغو شده
+                            {% elif status_key == 6 %}
+                                بازپرداخت شده
+                            {% else %}
+                                {{ status_data.label }}
+                            {% endif %}
+                        </span>
+                        <span class="status-count">{{ status_data.count }}</span>
+                    </a>
+                {% endfor %}
+            </div>
+        </div>
+    {% endif %}
+    
+    {{ block.super }}
+{% endblock %}
+
+{% block extrahead %}
+    {{ block.super }}
+    {% include 'admin/order/order_status_tabs.css' %}
+{% endblock %}
+
+{% block extrajs %}
+    {{ block.super }}
+    {% include 'admin/order/order_status_tabs.js' %}
+{% endblock %} 

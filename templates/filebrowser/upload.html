@@ -1,0 +1,522 @@
+{% extends "admin/base_site.html" %}
+
+<!-- LOADING -->
+{% load static i18n l10n fb_tags fb_compat %}
+
+<!-- STYLESHEETS -->
+{% block extrastyle %}
+    {{ block.super }}
+    <link rel="stylesheet" type="text/css" href="{% static "admin/css/forms.css" %}" />
+    <link rel="stylesheet" type="text/css" href="{% static "filebrowser/css/filebrowser.css" %}" />
+    <style>
+        /* Enhanced Upload Page Styles */
+        body {
+            font-family: 'Vazir', 'Tahoma', 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+            direction: rtl;
+        }
+
+        /* Main Container */
+        #content-main {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            margin: 20px;
+            padding: 24px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        /* Upload Section */
+        .upload-section {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 24px;
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .upload-section h2 {
+            color: #1f2937;
+            margin-bottom: 16px;
+            font-size: 1.5rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .upload-section h2::before {
+            content: '';
+            width: 24px;
+            height: 24px;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='currentColor'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12' /%3E%3C/svg%3E") no-repeat center;
+            background-size: contain;
+        }
+
+        /* File Uploader Styling */
+        .qq-uploader {
+            border: 2px dashed #d1d5db;
+            border-radius: 12px;
+            padding: 32px;
+            text-align: center;
+            background: white;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .qq-uploader:hover {
+            border-color: #4f46e5;
+            background: rgba(79, 70, 229, 0.02);
+        }
+
+        .qq-uploader.dragover {
+            border-color: #10b981;
+            background: rgba(16, 185, 129, 0.05);
+            transform: scale(1.02);
+        }
+
+        .qq-upload-drop-area {
+            margin-bottom: 16px;
+            padding: 20px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+            border: 1px solid #d1d5db;
+        }
+
+        .qq-upload-drop-area span {
+            font-size: 1.1rem;
+            color: #374151;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .qq-upload-drop-area span::before {
+            content: '';
+            width: 32px;
+            height: 32px;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='currentColor'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12' /%3E%3C/svg%3E") no-repeat center;
+            background-size: contain;
+            color: #6b7280;
+        }
+
+        .qq-upload-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #4f46e5 0%, #3730a3 100%);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+            margin-bottom: 16px;
+        }
+
+        .qq-upload-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(79, 70, 229, 0.4);
+        }
+
+        /* Upload List */
+        .qq-upload-list {
+            margin-top: 16px;
+        }
+
+        .qq-upload-list > div {
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 12px 16px;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.2s ease;
+        }
+
+        .qq-upload-list > div:hover {
+            border-color: #4f46e5;
+            box-shadow: 0 2px 8px rgba(79, 70, 229, 0.1);
+        }
+
+        .qq-upload-file {
+            flex: 1;
+            font-weight: 500;
+            color: #1f2937;
+        }
+
+        .qq-upload-file a {
+            color: #4f46e5;
+            text-decoration: none;
+        }
+
+        .qq-upload-file a:hover {
+            text-decoration: underline;
+        }
+
+        .qq-upload-size {
+            color: #6b7280;
+            font-size: 0.9rem;
+        }
+
+        .qq-upload-spinner {
+            width: 16px;
+            height: 16px;
+            border: 2px solid #e5e7eb;
+            border-top: 2px solid #4f46e5;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .qq-upload-cancel {
+            background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+
+        .qq-upload-cancel:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 2px 8px rgba(239, 68, 68, 0.3);
+            color: white;
+        }
+
+        .qq-upload-failed-text {
+            color: #ef4444;
+            font-weight: 500;
+        }
+
+        .qq-upload-complete {
+            color: #10b981;
+            font-weight: 500;
+        }
+
+        /* Progress Bar */
+        .progress-bar {
+            width: 100%;
+            height: 4px;
+            background: #e5e7eb;
+            border-radius: 2px;
+            overflow: hidden;
+            margin-top: 8px;
+        }
+
+        .progress-bar .content {
+            height: 100%;
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            border-radius: 2px;
+            transition: width 0.3s ease;
+            width: 0%;
+        }
+
+        /* File Type Info */
+        .file-type-info {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 24px;
+            border: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .file-type-info h3 {
+            color: #1f2937;
+            margin-bottom: 16px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .file-type-info h3::before {
+            content: '';
+            width: 20px;
+            height: 20px;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='currentColor'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z' /%3E%3C/svg%3E") no-repeat center;
+            background-size: contain;
+        }
+
+        .file-type-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+
+        .file-type-category {
+            background: white;
+            border-radius: 8px;
+            padding: 12px;
+            border: 1px solid #e5e7eb;
+        }
+
+        .file-type-category h4 {
+            color: #374151;
+            margin-bottom: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+        }
+
+        .file-extensions {
+            color: #6b7280;
+            font-size: 0.9rem;
+            font-family: 'Courier New', monospace;
+        }
+
+        .file-size-limit {
+            background: white;
+            border-radius: 8px;
+            padding: 12px;
+            border: 1px solid #e5e7eb;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .file-size-limit::before {
+            content: '';
+            width: 16px;
+            height: 16px;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='currentColor'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z' /%3E%3C/svg%3E") no-repeat center;
+            background-size: contain;
+            color: #10b981;
+        }
+
+        .filename-note {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border: 1px solid #f59e0b;
+            border-radius: 8px;
+            padding: 12px;
+            color: #92400e;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .filename-note::before {
+            content: '';
+            width: 16px;
+            height: 16px;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='currentColor'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z' /%3E%3C/svg%3E") no-repeat center;
+            background-size: contain;
+            color: #f59e0b;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            #content-main {
+                margin: 10px;
+                padding: 16px;
+            }
+
+            .upload-section {
+                padding: 16px;
+            }
+
+            .qq-uploader {
+                padding: 20px;
+            }
+
+            .file-type-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .qq-upload-list > div {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px;
+            }
+        }
+
+        /* Success/Error Messages */
+        .upload-message {
+            padding: 12px 16px;
+            border-radius: 8px;
+            margin-bottom: 16px;
+            font-weight: 500;
+        }
+
+        .upload-message.success {
+            background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+            color: #065f46;
+            border: 1px solid #10b981;
+        }
+
+        .upload-message.error {
+            background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+            color: #991b1b;
+            border: 1px solid #ef4444;
+        }
+    </style>
+{% endblock %}
+
+<!-- JAVASCRIPTS -->
+{% block extrahead %}
+    {{ block.super }}
+    <script type="text/javascript" src="{% static_jquery %}"></script>
+    <script type="text/javascript" src="{% static "admin/js/jquery.init.js" %}"></script>
+    <script type="text/javascript" src="{% static "admin/js/collapse.js" %}"></script>
+    <script type="text/javascript" src="../../jsi18n/"></script>
+    <script type="text/javascript" src="{% static "filebrowser/js/fileuploader.js" %}"></script>
+    <script type="text/javascript">
+    (function($){
+        $(document).ready(function() {
+            var uploader = new qq.FileUploader({
+                element: $('#file-uploader > div').get(0),
+                action: '{% url 'filebrowser:fb_do_upload' %}',
+
+                template: '<div class="qq-uploader">' +
+                    '<div class="qq-upload-drop-area"><span>{% trans "Drop files here to upload" %}</span></div>' +
+                    '<div class="qq-upload-button">{% trans "Upload a file" %}</div>' +
+                    '<div class="qq-upload-list"></div>' +
+                '</div>',
+
+                fileTemplate: '<div>' +
+                    '<span class="qq-upload-file"></span>' +
+                    '<span class="qq-upload-spinner"></span>' +
+                    '<span class="qq-upload-size"></span>' +
+                    '<a class="qq-upload-cancel" href="#">{% trans "Cancel" %}</a>' +
+                    '<span class="qq-upload-failed-text">{% trans "Failed" %}</span>' +
+                    '<span class="qq-upload-complete"></span>' +
+                    '<div class="progress-bar"><div class="content"></div></div>' +
+                '</div>',
+
+                params: { 'csrf_token': '{{ csrf_token }}',
+                          'csrf_name': 'csrfmiddlewaretoken',
+                          'csrf_xname': 'X-CSRFToken',
+                          'folder': '{{ query.dir|escapejs }}', },
+
+                allowedExtensions: {% get_file_extensions request.GET %},
+                sizeLimit: {{ settings_var.MAX_UPLOAD_SIZE|unlocalize }},
+                minSizeLimit: 0,
+                debug: false,
+                // messages
+                messages: {
+                    typeError: "{% trans "{file} has invalid extension. Only {extensions} are allowed." %}",
+                    sizeError: "{% trans "{file} is too large, maximum file size is {sizeLimit}." %}",
+                    minSizeError: "{% trans "{file} is too small, minimum file size is {minSizeLimit}." %}",
+                    emptyError: "{% trans "{file} is empty, please select files again without it." %}",
+                    onLeave: "{% trans "The files are being uploaded, if you leave now the upload will be cancelled." %}"
+                },
+
+                getItem: function(id) {
+                    var items = $(this.element).find('.qq-upload-list > div').get();
+                    var item = items.pop();
+
+                    while (typeof item != "undefined") {
+                        if (item.qqFileId == id) {
+                            return $(item);
+                        }
+                        item = items.pop();
+                    }
+                },
+                onProgress: function(id, fileName, loaded, total){
+                    var bar = this.getItem(id).find('.progress-bar .content');
+                    var new_width = '' + (loaded/total * 100) + '%';
+                    bar.css('width', new_width);
+                },
+                onComplete: function(id, fileName, resp){
+                    if (resp.success) {
+                        this.getItem(id).find('.qq-upload-file').html('<a href="' + resp.url + '">'+ resp.filename + '</a>');
+                        this.getItem(id).find('.qq-upload-complete').text('{% trans "Uploaded successfully" %}');
+                    }
+                },
+                showMessage: function(message){ 
+                    // Enhanced message display
+                    var messageDiv = $('<div class="upload-message error">' + message + '</div>');
+                    $('#content-main').prepend(messageDiv);
+                    setTimeout(function() {
+                        messageDiv.fadeOut(function() {
+                            $(this).remove();
+                        });
+                    }, 5000);
+                }
+            });
+
+            // Enhanced drag and drop visual feedback
+            $('.qq-uploader').on('dragover', function(e) {
+                e.preventDefault();
+                $(this).addClass('dragover');
+            }).on('dragleave drop', function(e) {
+                e.preventDefault();
+                $(this).removeClass('dragover');
+            });
+        });
+    })(django.jQuery);
+    </script>
+{% endblock %}
+
+<!-- COLTYPE/BODYCLASS -->
+{% block bodyclass %}change-form filebrowser{% if query.pop %} popup{% endif %}{% endblock %}
+{% block coltype %}colM{% endblock %}
+
+<!-- BREADCRUMBS -->
+{% block breadcrumbs %}{% include "filebrowser/include/breadcrumbs.html" %}{% endblock %}
+
+<!-- CONTENT -->
+{% block content %}
+<div id="content-main">
+    <!-- POP-UP BREADCRUMBS -->
+    {% if query.pop %}
+        <div class="breadcrumbs">
+        {% include "filebrowser/include/breadcrumbs.html" %}
+        </div>
+    {% endif %}
+
+    <div class="upload-section">
+        <h2>{% trans "Upload Files" %}</h2>
+        <div id="file-uploader">
+            <div></div>
+        </div>
+    </div>
+
+    <div class="file-type-info">
+        <h3>{% trans "Allowed File Types" %}</h3>
+        <div class="file-type-grid">
+            <div class="file-type-category">
+                <h4>{% trans "Images" %}</h4>
+                <div class="file-extensions">.jpg, .jpeg, .gif, .png, .tif, .tiff</div>
+            </div>
+            <div class="file-type-category">
+                <h4>{% trans "Documents" %}</h4>
+                <div class="file-extensions">.pdf, .doc, .rtf, .txt, .xls, .csv, .docx</div>
+            </div>
+            <div class="file-type-category">
+                <h4>{% trans "Videos" %}</h4>
+                <div class="file-extensions">.mov, .mp4, .m4v, .webm, .wmv, .mpeg, .mpg, .avi, .rm</div>
+            </div>
+            <div class="file-type-category">
+                <h4>{% trans "Audio" %}</h4>
+                <div class="file-extensions">.mp3, .wav, .aiff, .midi, .m4p</div>
+            </div>
+        </div>
+        
+        <div class="file-size-limit">
+            <strong>{% trans "Maximum file size" %}:</strong> {{ settings_var.MAX_UPLOAD_SIZE|filesizeformat }}
+        </div>
+        
+        <div class="filename-note">
+            {% trans "Note: File names will be converted to lowercase and spaces will be replaced with underscores." %}
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,62 @@
+{% extends "admin/change_list.html" %}
+{% load i18n %}
+
+{% block content_title %}
+    <h1>{% trans "پست ها" %}</h1>
+{% endblock %}
+
+{% block object-tools-items %}
+    {{ block.super }}
+{% endblock %}
+
+{% block content %}
+    {% if status_tabs %}
+        <div class="post-status-tabs-container">
+            <div class="post-status-tabs">
+                {% for status_key, status_data in status_tabs.items %}
+                    <a href="{{ status_data.url }}" 
+                       class="post-status-tab {% if current_status|stringformat:'s' == status_key|stringformat:'s' %}active{% endif %}"
+                       data-status="{{ status_key }}">
+                        <span class="post-status-icon">
+                            {% if status_key == 'all' %}
+                                📋
+                            {% elif status_key == 'draft' %}
+                                📝
+                            {% elif status_key == 'published' %}
+                                ✅
+                            {% elif status_key == 'archive' %}
+                                📦
+                            {% endif %}
+                        </span>
+                        <span class="post-status-label">
+                            {% if status_key == 'all' %}
+                                همه پست ها
+                            {% elif status_key == 'draft' %}
+                                پیش نویس
+                            {% elif status_key == 'published' %}
+                                منتشر شده
+                            {% elif status_key == 'archive' %}
+                                آرشیو شده
+                            {% else %}
+                                {{ status_data.label }}
+                            {% endif %}
+                        </span>
+                        <span class="post-status-count">{{ status_data.count }}</span>
+                    </a>
+                {% endfor %}
+            </div>
+        </div>
+    {% endif %}
+    
+    {{ block.super }}
+{% endblock %}
+
+{% block extrahead %}
+    {{ block.super }}
+    {% include 'admin/blog/post_status_tabs.css' %}
+{% endblock %}
+
+{% block extrajs %}
+    {{ block.super }}
+    {% include 'admin/blog/post_status_tabs.js' %}
+{% endblock %}

@@ -1,0 +1,122 @@
+version: "3.7"
+
+networks:
+  amozesh-manavi-backend-network:
+  traefik-public3:
+    external: true
+
+volumes:
+  amozesh-manavi-backend-media.vol:
+  amozesh-manavi-backend-db-data-v2.vol:
+
+services:
+  amozesh-manavi-backend-db:
+    image: postgres:15
+    tty: true
+    environment:
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
+      - POSTGRES_USER=${POSTGRES_USER}
+      - POSTGRES_DB=${POSTGRES_DB}
+
+    volumes:
+      - amozesh-manavi-backend-db-data-v2.vol:/var/lib/postgresql/data
+    networks:
+      - amozesh-manavi-backend
+    deploy:
+      placement:
+        constraints:
+          - node.labels.amozesh_manavi == true
+
+  redis:
+    image: redis:latest
+    networks:
+      - amozesh-manavi-backend-network
+    deploy:
+      placement:
+        constraints:
+          - node.labels.amozesh_manavi == true
+
+  amozesh-manavi-backend:
+    image: reg.bernetco.ir/amozesh-manavi-backend:staging
+    healthcheck:
+      test: curl -sS http://localhost:8000/admin/ || exit 1
+      interval: 15s
+      timeout: 5s
+      retries: 2
+      start_period: 1s
+    sysctls:
+      net.core.somaxconn: 1024
+    volumes:
+      - amozesh-manavi-backend-media.vol:/app/media
+    networks:
+      - amozesh-manavi-backend-network
+      - traefik-public3
+    environment:
+      - DEBUG=on
+      - SECRET_KEY=${SECRET_KEY}
+      - DATABASE_URL=psql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@amozesh-manavi-backend-db/${POSTGRES_DB}
+      - REDIS_HOST=redis
+      - REDIS_PORT=redis
+      - EMAIL_HOST=${EMAIL_HOST}
+      - EMAIL_PORT=${EMAIL_PORT}
+      - EMAIL_HOST_USER=${EMAIL_HOST_USER}
+      - EMAIL_HOST_PASSWORD=${EMAIL_HOST_PASSWORD}
+      - EMAIL_USE_TLS=${EMAIL_USE_TLS}
+      - SITE_URL=${SITE_URL}
+      - MESSAGING_KAVENEGAR_APIKEY=${MESSAGING_KAVENEGAR_APIKEY}
+      - MESSAGING_NAJVA_APIKEY=${MESSAGING_NAJVA_APIKEY}
+      - MESSAGING_NAJVA_TOKEN=${MESSAGING_NAJVA_TOKEN}
+
+    depends_on:
+      - amozesh-manavi-backend-db
+
+    deploy:
+      replicas: 1
+      update_config:
+        order: start-first
+      rollback_config:
+        order: start-first
+
+      placement:
+        constraints:
+          - node.labels.amozesh_manavi == true
+
+      labels:
+        - "traefik.enable=true"
+        - "traefik.docker.lbswarm=true"
+        - "traefik.docker.network=traefik-public3"
+        - "traefik.http.routers.amozesh-manavi-backend-staging.rule=Host(`amozesh-manavi-backend.de.bernet.cloud`)"
+        - "traefik.http.routers.amozesh-manavi-backend-staging.entrypoints=websecure"
+        - "traefik.http.routers.amozesh-manavi-backend-staging.tls.certresolver=letsencryptresolver"
+        - "traefik.http.services.amozesh-manavi-backend-staging.loadbalancer.server.port=8000"
+
+  celery-worker:
+    image: reg.bernetco.ir/amozesh-manavi-backend:staging
+    command: celery -A amozesh_manavi worker -l info
+    volumes:
+      - amozesh-manavi-backend-media.vol:/app/media
+    networks:
+      - amozesh-manavi-backend-network
+    environment:
+      - DEBUG=on
+      - SECRET_KEY=${SECRET_KEY}
+      - DATABASE_URL=psql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@amozesh-manavi-backend-db/${POSTGRES_DB}
+      - REDIS_HOST=redis
+      - EMAIL_HOST=${EMAIL_HOST}
+      - EMAIL_PORT=${EMAIL_PORT}
+      - EMAIL_HOST_USER=${EMAIL_HOST_USER}
+      - EMAIL_HOST_PASSWORD=${EMAIL_HOST_PASSWORD}
+      - EMAIL_USE_TLS=${EMAIL_USE_TLS}
+      - SITE_URL=${SITE_URL}
+      - MESSAGING_KAVENEGAR_APIKEY=${MESSAGING_KAVENEGAR_APIKEY}
+      - MESSAGING_NAJVA_APIKEY=${MESSAGING_NAJVA_APIKEY}
+      - MESSAGING_NAJVA_TOKEN=${MESSAGING_NAJVA_TOKEN}
+
+    depends_on:
+      - amozesh-manavi-backend-db
+      - redis
+
+    deploy:
+      placement:
+        constraints:
+          - node.labels.amozesh_manavi == true

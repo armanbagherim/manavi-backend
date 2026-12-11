@@ -1,0 +1,5614 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-18 14:55+0330\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: amozesh_manavi/admin_panel.py:65
+msgid "Groups"
+msgstr "گروه‌ها"
+
+#: amozesh_manavi/admin_panel.py:71
+msgid "Group Users"
+msgstr "کاربران گروه"
+
+#: amozesh_manavi/admin_panel.py:84
+msgid "Navigation"
+msgstr "ناوبری"
+
+#: amozesh_manavi/admin_panel.py:89
+#: apps/dashboard/templates/admin/dashboard.html:8
+msgid "Dashboard"
+msgstr "داشبورد"
+
+#: amozesh_manavi/admin_panel.py:98 apps/account/apps.py:8
+msgid "Account Management"
+msgstr "مدیریت حساب‌ها"
+
+#: amozesh_manavi/admin_panel.py:103
+msgid "Admin Users"
+msgstr "کاربران مدیر"
+
+#: amozesh_manavi/admin_panel.py:109
+msgid "Teacher Users"
+msgstr "کاربران مدرس"
+
+#: amozesh_manavi/admin_panel.py:117
+msgid "Writer Users"
+msgstr "کاربران نویسنده"
+
+#: amozesh_manavi/admin_panel.py:125 apps/account/models.py:101
+msgid "Users"
+msgstr "کاربران"
+
+#: amozesh_manavi/admin_panel.py:133
+msgid "Customer Users"
+msgstr "کاربران مشتری"
+
+#: amozesh_manavi/admin_panel.py:141
+msgid "New Users"
+msgstr "کاربران جدید"
+
+#: amozesh_manavi/admin_panel.py:150
+msgid "Course Management"
+msgstr "مدیریت دوره‌ها"
+
+#: amozesh_manavi/admin_panel.py:155 amozesh_manavi/admin_panel.py:196
+#: amozesh_manavi/admin_panel.py:221 apps/blog/models.py:149
+#: apps/courses/models.py:781 apps/shop/models.py:85
+msgid "Categories"
+msgstr "دسته‌بندی‌ها"
+
+#: amozesh_manavi/admin_panel.py:161 apps/courses/models.py:418
+msgid "Courses"
+msgstr "دوره‌ها"
+
+#: amozesh_manavi/admin_panel.py:191
+msgid "Blog Management"
+msgstr "مدیریت بلاگ"
+
+#: amozesh_manavi/admin_panel.py:202 apps/blog/admin.py:130
+#: apps/blog/admin.py:293 apps/blog/models.py:54 apps/blog/models.py:120
+msgid "Tags"
+msgstr "برچسب‌ها"
+
+#: amozesh_manavi/admin_panel.py:208 apps/blog/models.py:92
+msgid "Posts"
+msgstr "پست‌ها"
+
+#: amozesh_manavi/admin_panel.py:216
+msgid "Shop Management"
+msgstr "مدیریت فروشگاه"
+
+#: amozesh_manavi/admin_panel.py:227 apps/landing/models/landing.py:63
+#: apps/shop/models.py:150
+msgid "Products"
+msgstr "محصولات"
+
+#: amozesh_manavi/admin_panel.py:235 apps/order/apps.py:8
+msgid "Order Management"
+msgstr "مدیریت سفارشات"
+
+#: amozesh_manavi/admin_panel.py:240 apps/courses/models.py:61
+#: apps/order/models.py:38 apps/shop/admin.py:22
+msgid "Discounts"
+msgstr "تخفیف‌ها"
+
+#: amozesh_manavi/admin_panel.py:246 apps/order/models.py:100
+msgid "Baskets"
+msgstr "سبدهای خرید"
+
+#: amozesh_manavi/admin_panel.py:258 apps/order/models.py:329
+msgid "Orders"
+msgstr "سفارشات"
+
+#: amozesh_manavi/admin_panel.py:272
+msgid "Payment Management"
+msgstr "مدیریت پرداخت"
+
+#: amozesh_manavi/admin_panel.py:283 apps/payment/models.py:330
+msgid "Gateways"
+msgstr "درگاه‌ها"
+
+#: amozesh_manavi/admin_panel.py:289
+msgid "Transactions"
+msgstr "تراکنش‌ها"
+
+#: amozesh_manavi/admin_panel.py:295
+msgid "Order Payment Requests"
+msgstr "درخواست‌های پرداخت سفارش"
+
+#: amozesh_manavi/admin_panel.py:330
+msgid "Contact Management"
+msgstr "مدیریت تماس"
+
+#: amozesh_manavi/admin_panel.py:335 apps/base/models.py:75
+#: apps/base/models.py:76
+msgid "Contact Us"
+msgstr "تماس با ما"
+
+#: amozesh_manavi/admin_panel.py:343
+msgid "Base Management"
+msgstr "مدیریت پایه"
+
+#: amozesh_manavi/admin_panel.py:348 apps/base/models.py:90
+msgid "Provinces"
+msgstr "استان‌ها"
+
+#: amozesh_manavi/admin_panel.py:354 apps/base/models.py:108
+msgid "Cities"
+msgstr "شهرها"
+
+#: amozesh_manavi/admin_panel.py:360 apps/base/models.py:126
+#: apps/base/models.py:127
+msgid "Shipping"
+msgstr "حمل و نقل"
+
+#: amozesh_manavi/admin_panel.py:366 apps/base/models.py:152
+#: apps/courses/models.py:752 apps/landing/models/landing.py:60
+msgid "FAQs"
+msgstr "سوالات متداول"
+
+#: amozesh_manavi/admin_panel.py:372 apps/landing/models/landing.py:59
+msgid "User Reviews"
+msgstr "نظرات کاربران"
+
+#: amozesh_manavi/admin_panel.py:378 apps/base/models.py:320
+msgid "Comments"
+msgstr "نظرات"
+
+#: amozesh_manavi/admin_panel.py:386
+msgid "Pages Management"
+msgstr "مدیریت صفحات"
+
+#: amozesh_manavi/admin_panel.py:391
+msgid "Landing"
+msgstr "صفحه اصلی"
+
+#: amozesh_manavi/admin_panel.py:397 apps/landing/models/about_us.py:59
+#: apps/landing/models/about_us.py:60
+msgid "About Us"
+msgstr "درباره ما"
+
+#: amozesh_manavi/admin_panel.py:403 apps/landing/models/user_review_page.py:26
+#: apps/landing/models/user_review_page.py:27
+msgid "User Review Page"
+msgstr "صفحه نظرات کاربران"
+
+#: amozesh_manavi/admin_panel.py:409 apps/base/models.py:243
+msgid "Banners"
+msgstr "بنرها"
+
+#: amozesh_manavi/urls.py:14 amozesh_manavi/urls.py:15
+#: amozesh_manavi/urls.py:16
+msgid "Amozesh-manavi Adminstoration"
+msgstr "مدیریت آموزش معنوی"
+
+#: apps/account/admin.py:44 apps/account/models.py:253 apps/order/models.py:485
+msgid "Address"
+msgstr "آدرس"
+
+#: apps/account/admin.py:45 apps/account/models.py:254
+msgid "Addresses"
+msgstr "آدرس‌ها"
+
+#: apps/account/admin.py:72
+msgid "User Information"
+msgstr "اطلاعات کاربر"
+
+#: apps/account/admin.py:73
+msgid "Address Details"
+msgstr "جزئیات آدرس"
+
+#: apps/account/admin.py:74
+msgid "Location"
+msgstr "موقعیت مکانی"
+
+#: apps/account/admin.py:75 apps/base/admin.py:293 apps/base/models.py:311
+#: apps/blog/admin.py:40 apps/blog/admin.py:132 apps/blog/admin.py:262
+#: apps/blog/models.py:64 apps/courses/admin.py:277 apps/courses/admin.py:352
+#: apps/courses/admin.py:779 apps/courses/admin.py:813
+#: apps/courses/models.py:108 apps/order/admin.py:90 apps/order/admin.py:548
+#: apps/order/models.py:316 apps/payment/models.py:58 apps/shop/admin.py:57
+#: apps/shop/admin.py:98 apps/shop/admin.py:190
+msgid "Status"
+msgstr "وضعیت"
+
+#: apps/account/admin.py:76 apps/base/admin.py:70 apps/base/admin.py:109
+#: apps/base/admin.py:129 apps/base/admin.py:150 apps/base/admin.py:294
+#: apps/base/admin.py:347 apps/base/admin.py:408 apps/blog/admin.py:24
+#: apps/blog/admin.py:41 apps/blog/admin.py:136 apps/courses/admin.py:279
+#: apps/courses/admin.py:540 apps/courses/admin.py:591
+#: apps/courses/admin.py:780 apps/courses/admin.py:814
+#: apps/courses/admin.py:855 apps/courses/admin.py:894
+#: apps/courses/admin.py:926 apps/courses/admin.py:990
+#: apps/courses/admin.py:1020 apps/order/admin.py:91 apps/order/admin.py:131
+#: apps/order/admin.py:218 apps/order/admin.py:307 apps/order/admin.py:638
+#: apps/shop/admin.py:58 apps/shop/admin.py:99 apps/shop/admin.py:191
+msgid "Timestamps"
+msgstr "زمان‌بندی‌ها"
+
+#: apps/account/admin.py:88 apps/base/admin.py:303 apps/base/models.py:86
+#: apps/base/models.py:98 apps/base/models.py:116 apps/base/models.py:165
+#: apps/blog/admin.py:311 apps/blog/models.py:17 apps/blog/models.py:108
+#: apps/blog/models.py:130 apps/courses/admin.py:306 apps/courses/models.py:86
+#: apps/courses/models.py:433 apps/courses/models.py:499
+#: apps/courses/models.py:764 apps/payment/models.py:284 apps/shop/admin.py:224
+#: apps/shop/models.py:71 apps/shop/models.py:105
+msgid "Title"
+msgstr "عنوان"
+
+#: apps/account/admin.py:97 apps/account/models.py:241
+msgid "Receiver Name"
+msgstr "نام گیرنده"
+
+#: apps/account/admin.py:118
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/tab_list.html:30
+msgid "General"
+msgstr "عمومی"
+
+#: apps/account/admin.py:120
+msgid "Personal Info"
+msgstr "اطلاعات شخصی"
+
+#: apps/account/admin.py:124
+msgid "Permissions"
+msgstr "مجوزها"
+
+#: apps/account/admin.py:137 apps/account/admin.py:184
+#: apps/account/admin.py:307 apps/account/admin.py:366
+#: apps/account/admin.py:425
+msgid "Important dates"
+msgstr "تاریخ‌های مهم"
+
+#: apps/account/admin.py:172 apps/account/admin.py:295
+#: apps/account/admin.py:354 apps/account/admin.py:413
+msgid "general"
+msgstr "عمومی"
+
+#: apps/account/admin.py:174 apps/account/admin.py:297
+#: apps/account/admin.py:356 apps/account/admin.py:415
+msgid "Contact Info"
+msgstr "اطلاعات تماس"
+
+#: apps/account/admin.py:220 apps/account/admin.py:469
+#: apps/payment/models.py:357
+msgid "wallet"
+msgstr "کیف پول"
+
+#: apps/account/admin.py:227 apps/account/admin.py:475
+msgid "block & deactivate"
+msgstr "مسدود و غیرفعال کردن"
+
+#: apps/account/admin.py:232 apps/account/admin.py:480
+msgid "user blocked"
+msgstr "کاربر مسدود شد"
+
+#: apps/account/admin.py:237 apps/account/admin.py:485
+msgid "unblock & activate"
+msgstr "رفع مسدودیت و فعال کردن"
+
+#: apps/account/admin.py:242 apps/account/admin.py:490
+msgid "user unblocked"
+msgstr "کاربر رفع مسدودیت شد"
+
+#: apps/account/admin.py:467
+msgid "Orders Count"
+msgstr "تعداد سفارشات"
+
+#: apps/account/admin.py:523
+msgid "Name"
+msgstr "نام"
+
+#: apps/account/models.py:74 apps/base/models.py:59 apps/order/models.py:478
+msgid "Email"
+msgstr "ایمیل"
+
+#: apps/account/models.py:75 apps/account/models.py:242
+#: apps/order/models.py:477
+msgid "Phone Number"
+msgstr "شماره تلفن"
+
+#: apps/account/models.py:76
+msgid "Is Verified Email"
+msgstr "ایمیل تأیید شده"
+
+#: apps/account/models.py:79
+msgid "Reset Password Token"
+msgstr "توکن بازنشانی رمز عبور"
+
+#: apps/account/models.py:88
+msgid "First Name"
+msgstr "نام"
+
+#: apps/account/models.py:89
+msgid "Last Name"
+msgstr "نام خانوادگی"
+
+#: apps/account/models.py:91 apps/base/models.py:58 apps/order/models.py:476
+msgid "Full Name"
+msgstr "نام کامل"
+
+#: apps/account/models.py:100 apps/account/models.py:237 apps/base/models.py:22
+#: apps/base/models.py:285 apps/courses/models.py:556
+#: apps/courses/models.py:613 apps/courses/models.py:670
+#: apps/courses/models.py:701 apps/order/models.py:20 apps/order/models.py:80
+#: apps/order/models.py:293 apps/payment/models.py:41
+#: apps/payment/models.py:149 apps/payment/models.py:346
+#: venv/lib/python3.12/site-packages/auditlog/mixins.py:30
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/admin/guardian/model/obj_perms_manage_user.html:43
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/unfold/guardian/group_form.html:33
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/unfold/guardian/user_form.html:15
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/unfold/guardian/user_form.html:33
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/object_history.html:38
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/object_history.html:54
+msgid "User"
+msgstr "کاربر"
+
+#: apps/account/models.py:239
+msgid "Address Title"
+msgstr "عنوان آدرس"
+
+#: apps/account/models.py:239
+msgid "e.g., Home, Office, University"
+msgstr "مثال: خانه، دفتر، دانشگاه"
+
+#: apps/account/models.py:243 apps/base/models.py:89 apps/base/models.py:101
+#: apps/order/models.py:483
+msgid "Province"
+msgstr "استان"
+
+#: apps/account/models.py:244 apps/base/models.py:107 apps/order/models.py:480
+msgid "City"
+msgstr "شهر"
+
+#: apps/account/models.py:245 apps/order/models.py:486
+msgid "Postal Code"
+msgstr "کد پستی"
+
+#: apps/account/models.py:246
+msgid "Address Text"
+msgstr "متن آدرس"
+
+#: apps/account/models.py:246
+msgid "Full address as text"
+msgstr "آدرس کامل به صورت متن"
+
+#: apps/account/models.py:248
+msgid "Is Active Address"
+msgstr "آدرس فعال"
+
+#: apps/account/models.py:248
+msgid "Only one address can be active per user"
+msgstr "فقط یک آدرس می‌تواند برای هر کاربر فعال باشد"
+
+#: apps/account/models.py:250 apps/base/models.py:188 apps/base/models.py:299
+#: apps/blog/models.py:42 apps/courses/models.py:137
+#: apps/landing/models/landing.py:107
+#: apps/landing/models/user_review_page.py:20
+msgid "Updated At"
+msgstr "آخرین بروزرسانی"
+
+#: apps/account/models.py:287
+msgid "admin user"
+msgstr "کاربر مدیر"
+
+#: apps/account/models.py:288
+msgid "admin users"
+msgstr "کاربران مدیر"
+
+#: apps/account/models.py:294
+msgid "Normal user"
+msgstr "کاربر عادی"
+
+#: apps/account/models.py:295
+msgid "Normal users"
+msgstr "کاربران عادی"
+
+#: apps/account/models.py:313 apps/account/models.py:314
+msgid "new users"
+msgstr "کاربران جدید"
+
+#: apps/account/models.py:320
+msgid "Teacher user"
+msgstr "کاربر مدرس"
+
+#: apps/account/models.py:321
+msgid "Teacher users"
+msgstr "کاربران مدرس"
+
+#: apps/account/models.py:333
+msgid "Writer user"
+msgstr "کاربر نویسنده"
+
+#: apps/account/models.py:334
+msgid "Writer users"
+msgstr "کاربران نویسنده"
+
+#: apps/account/models.py:346
+msgid "Customer user"
+msgstr "کاربر مشتری"
+
+#: apps/account/models.py:347
+msgid "Customer users"
+msgstr "کاربران مشتری"
+
+#: apps/account/serializers.py:23
+msgid "Password must be at least 8 characters long."
+msgstr "رمز عبور باید حداقل 8 کاراکتر باشد."
+
+#: apps/account/serializers.py:25
+msgid "Password must contain at least one uppercase letter."
+msgstr "رمز عبور باید حداقل شامل یک حرف بزرگ باشد."
+
+#: apps/account/serializers.py:27
+msgid "Password must contain at least one lowercase letter."
+msgstr "رمز عبور باید حداقل شامل یک حرف کوچک باشد."
+
+#: apps/account/serializers.py:29
+msgid "Password must contain at least one digit."
+msgstr "رمز عبور باید حداقل شامل یک عدد باشد."
+
+#: apps/account/serializers.py:37 apps/account/serializers.py:48
+#: apps/account/serializers.py:491
+msgid "A user with this email already exists."
+msgstr "کاربری با این ایمیل از قبل وجود دارد."
+
+#: apps/account/serializers.py:93 apps/account/serializers.py:281
+#: apps/account/serializers.py:307
+msgid "Wrong Phone Number,Please check it again"
+msgstr "شماره تلفن نادرست است، لطفاً دوباره بررسی کنید"
+
+#: apps/account/serializers.py:99 apps/account/serializers.py:221
+msgid "Postal code cannot be empty."
+msgstr "کد پستی نمی‌تواند خالی باشد."
+
+#: apps/account/serializers.py:121 apps/account/serializers.py:243
+#: apps/account/serializers.py:532
+msgid "Postal code must be exactly 10 digits."
+msgstr "کد پستی باید دقیقاً 10 رقم باشد."
+
+#: apps/account/serializers.py:128 apps/account/serializers.py:250
+#: apps/account/serializers.py:539
+msgid "Invalid city selected."
+msgstr "شهر انتخاب شده نامعتبر است."
+
+#: apps/account/serializers.py:134 apps/account/serializers.py:256
+#: apps/account/serializers.py:545
+msgid "Invalid province selected."
+msgstr "استان انتخاب شده نامعتبر است."
+
+#: apps/account/serializers.py:143 apps/account/serializers.py:265
+#: apps/account/serializers.py:566 apps/order/models.py:506
+#: apps/order/serializers.py:508
+msgid "Selected city does not belong to the selected province."
+msgstr "شهر انتخاب شده متعلق به استان انتخاب شده نیست."
+
+#: apps/account/serializers.py:180
+msgid "User must be authenticated."
+msgstr "کاربر باید احراز هویت شده باشد."
+
+#: apps/account/serializers.py:185
+msgid "Address not found or doesn't belong to you."
+msgstr "آدرس یافت نشد یا متعلق به شما نیست."
+
+#: apps/account/serializers.py:205
+msgid "Address text cannot be empty."
+msgstr "متن آدرس نمی‌تواند خالی باشد."
+
+#: apps/account/serializers.py:211 apps/account/serializers.py:502
+msgid "Address must be at least 10 characters long."
+msgstr "آدرس باید حداقل 10 کاراکتر باشد."
+
+#: apps/account/serializers.py:214 apps/account/serializers.py:505
+msgid "Address cannot exceed 500 characters."
+msgstr "آدرس نمی‌تواند بیش از 500 کاراکتر باشد."
+
+#: apps/account/serializers.py:317
+msgid "User with this phone number does not exist."
+msgstr "کاربری با این شماره تلفن وجود ندارد."
+
+#: apps/account/serializers.py:320 apps/account/serializers.py:356
+#: apps/account/serializers.py:395
+msgid "Invalid OTP."
+msgstr "کد یکبار مصرف نامعتبر است."
+
+#: apps/account/serializers.py:346 apps/account/serializers.py:376
+#: apps/account/serializers.py:387
+msgid "User with this email does not exist."
+msgstr "کاربری با این ایمیل وجود ندارد."
+
+#: apps/account/serializers.py:348
+msgid "User is already verified."
+msgstr "کاربر قبلاً تأیید شده است."
+
+#: apps/account/serializers.py:465
+msgid "Full name cannot be empty."
+msgstr "نام کامل نمی‌تواند خالی باشد."
+
+#: apps/account/serializers.py:471
+msgid "Full name must be at least 2 characters long."
+msgstr "نام کامل باید حداقل 2 کاراکتر باشد."
+
+#: apps/account/serializers.py:474
+msgid "Full name cannot exceed 150 characters."
+msgstr "نام کامل نمی‌تواند بیش از 150 کاراکتر باشد."
+
+#: apps/account/serializers.py:480
+msgid "Full name contains invalid characters."
+msgstr "نام کامل حاوی کاراکترهای نامعتبر است."
+
+#: apps/account/serializers.py:487
+msgid "Please enter a valid email address."
+msgstr "لطفاً یک آدرس ایمیل معتبر وارد کنید."
+
+#: apps/account/utils.py:26
+msgid "Lost Your Amozesh-manavi Password? No Worries!"
+msgstr "رمز عبور آموزش-معنوی خود را گم کرده‌اید؟ نگران نباشید!"
+
+#: apps/account/utils.py:41 apps/account/utils.py:64
+#, python-brace-format
+msgid "your verification code is :{code}"
+msgstr "کد تأیید شما: {code}"
+
+#: apps/account/utils.py:49
+msgid "Welcome to Amozesh-manavi"
+msgstr "به آموزش-معنوی خوش آمدید"
+
+#: apps/account/views.py:61
+msgid "User created and OTP sent successfully."
+msgstr "کاربر ایجاد و کد یکبار مصرف با موفقیت ارسال شد."
+
+#: apps/account/views.py:61
+msgid "OTP sent successfully."
+msgstr "کد یکبار مصرف با موفقیت ارسال شد."
+
+#: apps/account/views.py:96
+msgid "OTP verified successfully."
+msgstr "کد یکبار مصرف با موفقیت تأیید شد."
+
+#: apps/account/views.py:166
+msgid "Address set as active successfully."
+msgstr "آدرس با موفقیت به عنوان فعال تنظیم شد."
+
+#: apps/account/views.py:178
+msgid "No active address found."
+msgstr "هیچ آدرس فعالی یافت نشد."
+
+#: apps/account/views.py:206
+msgid "Profile updated successfully."
+msgstr "پروفایل با موفقیت به‌روزرسانی شد."
+
+#: apps/account/views.py:343 apps/account/views.py:400
+#: apps/account/views.py:424 apps/account/views.py:460
+#: apps/account/views.py:475
+msgid "Authentication credential were not provided."
+msgstr "مدارک احراز هویت ارائه نشده است."
+
+#: apps/account/views.py:357
+msgid "Email already exists."
+msgstr "ایمیل قبلاً وجود دارد."
+
+#: apps/base/admin.py:67 apps/courses/admin.py:1019
+msgid "Favorite Information"
+msgstr "اطلاعات مورد علاقه"
+
+#: apps/base/admin.py:86
+msgid "Content Object"
+msgstr "شیء محتوا"
+
+#: apps/base/admin.py:106
+msgid "Contact Information"
+msgstr "اطلاعات تماس"
+
+#: apps/base/admin.py:107 apps/base/models.py:61
+msgid "Response"
+msgstr "پاسخ"
+
+#: apps/base/admin.py:117
+msgid "Message Preview"
+msgstr "پیش‌نمایش پیام"
+
+#: apps/base/admin.py:128 apps/base/admin.py:149 apps/base/admin.py:291
+#: apps/blog/admin.py:23 apps/blog/admin.py:39 apps/blog/admin.py:116
+#: apps/courses/admin.py:211 apps/courses/admin.py:537
+#: apps/courses/admin.py:585 apps/courses/admin.py:812 apps/order/admin.py:89
+#: apps/order/admin.py:129 apps/order/admin.py:215 apps/order/admin.py:303
+#: apps/order/admin.py:635 apps/shop/admin.py:97 apps/shop/admin.py:163
+msgid "Basic Information"
+msgstr "اطلاعات پایه"
+
+#: apps/base/admin.py:135
+msgid "Cities Count"
+msgstr "تعداد شهرها"
+
+#: apps/base/admin.py:164
+msgid "Related object"
+msgstr "شیء مرتبط"
+
+#: apps/base/admin.py:231 apps/base/models.py:319
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_list.html:24
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_list.html:60
+msgid "Comment"
+msgstr "نظر"
+
+#: apps/base/admin.py:238
+msgid "Audit information"
+msgstr "اطلاعات حسابرسی"
+
+#: apps/base/admin.py:252
+msgid "Related Object"
+msgstr "شیء مرتبط"
+
+#: apps/base/admin.py:254
+msgid "Accept selected pending comments"
+msgstr "تأیید نظرات در انتظار انتخاب شده"
+
+#: apps/base/admin.py:263
+#, python-brace-format
+msgid ""
+"{updated_count} comment(s) set to 'Approved' by {request.user.username}."
+msgstr "{updated_count} نظر توسط {request.user.username} به وضعیت 'تأیید شده' تغییر یافت."
+
+#: apps/base/admin.py:292 apps/order/admin.py:304 apps/order/admin.py:637
+#: apps/shop/admin.py:184
+msgid "Pricing"
+msgstr "قیمت‌گذاری"
+
+#: apps/base/admin.py:314 apps/blog/admin.py:322 apps/courses/admin.py:317
+#: apps/shop/admin.py:235
+msgid "Subtitle"
+msgstr "زیرنویس"
+
+#: apps/base/admin.py:332 apps/base/models.py:120 apps/courses/models.py:139
+#: apps/order/admin.py:472 apps/order/admin.py:687 apps/order/models.py:311
+#: apps/order/models.py:525 apps/shop/admin.py:268 apps/shop/models.py:142
+msgid "Price"
+msgstr "قیمت"
+
+#: apps/base/admin.py:345
+msgid "FAQ Content"
+msgstr "محتویات سوالات متداول"
+
+#: apps/base/admin.py:346 apps/courses/admin.py:989
+msgid "Display Settings"
+msgstr "تنظیمات نمایش"
+
+#: apps/base/admin.py:353
+msgid "Question Preview"
+msgstr "پیش‌نمایش سوال"
+
+#: apps/base/admin.py:372
+msgid "User Review Info"
+msgstr "اطلاعات بازبینی کاربر"
+
+#: apps/base/admin.py:376 apps/landing/admin.py:109 apps/landing/admin.py:232
+#: apps/landing/admin.py:302
+msgid "Audit Information"
+msgstr "اطلاعات حسابرسی"
+
+#: apps/base/admin.py:405 apps/blog/admin.py:129 apps/shop/admin.py:171
+msgid "Media"
+msgstr "رسانه"
+
+#: apps/base/admin.py:406
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:27
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:98
+msgid "Link"
+msgstr "لینک"
+
+#: apps/base/admin.py:407 apps/base/models.py:236 apps/base/models.py:280
+#: apps/landing/admin.py:219
+msgid "Content"
+msgstr "محتوا"
+
+#: apps/base/apps.py:8
+msgid "Base Data"
+msgstr "داده‌های پایه"
+
+#: apps/base/models.py:29 apps/base/models.py:292
+msgid "Content Type"
+msgstr "نوع محتوا"
+
+#: apps/base/models.py:31 apps/base/models.py:294
+msgid "Object ID"
+msgstr "شناسه شیء"
+
+#: apps/base/models.py:34 apps/courses/models.py:711
+msgid "Is Favorited"
+msgstr "آیا مورد علاقه است"
+
+#: apps/base/models.py:42
+msgid "Favorite"
+msgstr "مورد علاقه"
+
+#: apps/base/models.py:43
+msgid "Favorites"
+msgstr "موارد علاقه"
+
+#: apps/base/models.py:60
+msgid "Message"
+msgstr "پیام"
+
+#: apps/base/models.py:63
+msgid "Responded At"
+msgstr "زمان پاسخ"
+
+#: apps/base/models.py:67
+msgid "Responded By"
+msgstr "پاسخ دهنده"
+
+#: apps/base/models.py:118 apps/blog/models.py:19 apps/courses/models.py:87
+#: apps/shop/models.py:106
+msgid "Sub Title"
+msgstr "عنوان فرعی"
+
+#: apps/base/models.py:122 apps/base/models.py:147 apps/blog/models.py:45
+#: apps/blog/models.py:111 apps/blog/models.py:140 apps/courses/models.py:36
+#: apps/courses/models.py:138 apps/courses/models.py:500
+#: apps/courses/models.py:745 apps/courses/models.py:773
+#: apps/order/models.py:34 apps/order/models.py:96 apps/payment/models.py:322
+#: apps/shop/models.py:31 apps/shop/models.py:80 apps/shop/models.py:125
+msgid "Is Active"
+msgstr "فعال است"
+
+#: apps/base/models.py:139 apps/courses/admin.py:1001
+#: apps/courses/models.py:737
+msgid "Question"
+msgstr "سوال"
+
+#: apps/base/models.py:140 apps/base/models.py:281 apps/courses/models.py:738
+msgid "Answer"
+msgstr "پاسخ"
+
+#: apps/base/models.py:142 apps/courses/models.py:441
+#: apps/courses/models.py:511 apps/courses/models.py:740
+msgid "Priority"
+msgstr "اولویت"
+
+#: apps/base/models.py:144 apps/courses/models.py:743
+msgid "Higher priority items appear first"
+msgstr "موارد با اولویت بالاتر ابتدا نمایش داده می‌شوند"
+
+#: apps/base/models.py:151 apps/courses/models.py:751
+msgid "FAQ"
+msgstr "سوالات متداول"
+
+#: apps/base/models.py:166 apps/blog/models.py:21 apps/courses/models.py:88
+#: apps/payment/models.py:315 apps/shop/models.py:107
+msgid "Description"
+msgstr "توضیحات"
+
+#: apps/base/models.py:169 apps/base/models.py:226 apps/blog/models.py:57
+msgid "Video"
+msgstr "ویدیو"
+
+#: apps/base/models.py:175
+msgid "Voice"
+msgstr "صدا"
+
+#: apps/base/models.py:182
+msgid "Uploaded By"
+msgstr "آپلود شده توسط"
+
+#: apps/base/models.py:199 apps/base/models.py:200
+msgid "Only one of video or voice must be provided."
+msgstr "فقط یکی از ویدیو یا صدا باید ارائه شود."
+
+#: apps/base/models.py:208 apps/blog/models.py:27 apps/courses/models.py:120
+#: apps/shop/models.py:110
+#: venv/lib/python3.12/site-packages/django/db/models/fields/files.py:393
+msgid "Image"
+msgstr "تصویر"
+
+#: apps/base/models.py:231 apps/payment/models.py:412
+#: templates/filebrowser/detail.html:85
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2628
+msgid "URL"
+msgstr "آدرس اینترنتی"
+
+#: apps/base/models.py:242
+msgid "Banner"
+msgstr "بنر"
+
+#: apps/base/models.py:260 apps/base/models.py:261
+msgid "Either image or video must be provided."
+msgstr "یکی از تصویر یا ویدیو باید ارائه شود."
+
+#: apps/base/models.py:269
+msgid "URL can only be provided when an image is selected."
+msgstr "آدرس اینترنتی فقط زمانی قابل ارائه است که تصویر انتخاب شده باشد."
+
+#: apps/base/models.py:276
+msgid "Approved"
+msgstr "تأیید شده"
+
+#: apps/base/models.py:277 apps/order/models.py:284
+msgid "Pending"
+msgstr "در انتظار"
+
+#: apps/base/models.py:278
+msgid "Rejected"
+msgstr "رد شده"
+
+#: apps/base/models.py:303 apps/landing/models/about_us.py:52
+#: apps/landing/models/landing.py:109
+#: apps/landing/models/user_review_page.py:22
+msgid "Updated By"
+msgstr "به‌روزرسانی شده توسط"
+
+#: apps/base/views.py:575
+msgid "content_type and object_id are required."
+msgstr "content_type و object_id الزامی هستند."
+
+#: apps/base/views.py:587
+msgid "Invalid content type."
+msgstr "نوع محتوای نامعتبر."
+
+#: apps/base/views.py:592
+msgid "Object not found."
+msgstr "شیء یافت نشد."
+
+#: apps/base/views.py:605 apps/base/views.py:613
+msgid "Item added to favorites."
+msgstr "مورد به علاقه‌مندی‌ها اضافه شد."
+
+#: apps/base/views.py:615
+msgid "Item removed from favorites."
+msgstr "مورد از علاقه‌مندی‌ها حذف شد."
+
+#: apps/blog/admin.py:54 apps/courses/admin.py:827 apps/shop/admin.py:112
+msgid "Root Category"
+msgstr "دسته‌بندی ریشه"
+
+#: apps/blog/admin.py:57 apps/courses/admin.py:830 apps/shop/admin.py:115
+msgid "Parent Category"
+msgstr "دسته‌بندی والد"
+
+#: apps/blog/admin.py:198
+msgid "All Posts"
+msgstr "همه پست‌ها"
+
+#: apps/blog/admin.py:291
+msgid "No Tags"
+msgstr "بدون برچسب"
+
+#: apps/blog/admin.py:301 apps/courses/admin.py:515 apps/shop/admin.py:363
+msgid "No Image"
+msgstr "بدون تصویر"
+
+#: apps/blog/admin.py:303 apps/courses/admin.py:517 apps/shop/admin.py:365
+msgid "Image Preview"
+msgstr "پیش‌نمایش تصویر"
+
+#: apps/blog/apps.py:8
+msgid "blog"
+msgstr "وبلاگ"
+
+#: apps/blog/models.py:13 apps/payment/choice.py:148
+msgid "Draft"
+msgstr "پیش‌نویس"
+
+#: apps/blog/models.py:14
+msgid "Archive"
+msgstr "آرشیو"
+
+#: apps/blog/models.py:15
+msgid "Published"
+msgstr "منتشر شده"
+
+#: apps/blog/models.py:23 apps/courses/models.py:92
+msgid "Author"
+msgstr "نویسنده"
+
+#: apps/blog/models.py:50 apps/blog/models.py:148 apps/courses/models.py:98
+#: apps/courses/models.py:780 apps/shop/models.py:84 apps/shop/models.py:135
+msgid "Category"
+msgstr "دسته‌بندی"
+
+#: apps/blog/models.py:59 apps/blog/models.py:113 apps/blog/models.py:142
+#: apps/courses/models.py:140 apps/courses/models.py:513
+#: apps/courses/models.py:774 apps/shop/models.py:81 apps/shop/models.py:144
+msgid "Slug"
+msgstr "نامک"
+
+#: apps/blog/models.py:68
+msgid "Published Date"
+msgstr "تاریخ انتشار"
+
+#: apps/blog/models.py:91
+msgid "Post"
+msgstr "پست"
+
+#: apps/blog/models.py:119
+msgid "Tag"
+msgstr "برچسب"
+
+#: apps/blog/models.py:136 apps/courses/models.py:767 apps/shop/models.py:74
+msgid "Parent"
+msgstr "والد"
+
+#: apps/courses/admin.py:60
+msgid ""
+"Only document, video, and audio files are allowed. Supported formats: PDF, "
+"DOC, DOCX, PPT, PPTX, XLS, XLSX, TXT, RTF, MP4, AVI, MOV, MKV, WEBM, FLV, "
+"WMV, M4V, MP3, WAV, OGG, M4A, AAC, FLAC, WMA"
+msgstr "فقط فایل‌های سند، ویدیو و صدا مجاز هستند. فرمت‌های پشتیبانی شده: PDF, DOC, DOCX, PPT, PPTX, XLS, XLSX, TXT, RTF, MP4, AVI, MOV, MKV, WEBM, FLV, WMV, M4V, MP3, WAV, OGG, M4A, AAC, FLAC, WMA"
+
+#: apps/courses/admin.py:103 apps/courses/admin.py:380
+#: apps/courses/admin.py:557
+msgid "Total Time"
+msgstr "زمان کل"
+
+#: apps/courses/admin.py:111 apps/courses/admin.py:394
+#: apps/courses/admin.py:550
+msgid "Episodes Count"
+msgstr "تعداد قسمت‌ها"
+
+#: apps/courses/admin.py:223 apps/courses/models.py:141 apps/shop/admin.py:169
+#: apps/shop/models.py:108
+msgid "Rich Content"
+msgstr "محتوی غنی"
+
+#: apps/courses/admin.py:225
+msgid "Prologue"
+msgstr "پیشگفتار"
+
+#: apps/courses/admin.py:236
+msgid "Course Type & Status"
+msgstr "نوع و وضعیت دوره"
+
+#: apps/courses/admin.py:240
+msgid "Media & Pricing"
+msgstr "رسانه و قیمت‌گذاری"
+
+#: apps/courses/admin.py:253
+msgid "Author & Category"
+msgstr "نویسنده و دسته‌بندی"
+
+#: apps/courses/admin.py:257
+msgid "Presenting"
+msgstr "ارائه"
+
+#: apps/courses/admin.py:267 apps/courses/admin.py:539
+msgid "Statistics"
+msgstr "آمار"
+
+#: apps/courses/admin.py:324 apps/courses/models.py:73
+msgid "Online"
+msgstr "آنلاین"
+
+#: apps/courses/admin.py:329 apps/courses/models.py:74
+msgid "In Person"
+msgstr "حضوری"
+
+#: apps/courses/admin.py:332 apps/courses/models.py:105 apps/order/models.py:31
+#: apps/payment/models.py:53 apps/shop/admin.py:250 apps/shop/models.py:127
+#: templates/filebrowser/include/tableheader.html:19
+#: templates/filebrowser/include/tableheader.html:25
+msgid "Type"
+msgstr "نوع"
+
+#: apps/courses/admin.py:339 apps/courses/models.py:77
+msgid "Ongoing"
+msgstr "در حال برگزاری"
+
+#: apps/courses/admin.py:344 apps/courses/models.py:78
+msgid "Finished"
+msgstr "پایان یافته"
+
+#: apps/courses/admin.py:349 apps/courses/models.py:79
+msgid "Upcoming"
+msgstr "آینده"
+
+#: apps/courses/admin.py:359 apps/courses/models.py:82
+msgid "Beginner"
+msgstr "مبتدی"
+
+#: apps/courses/admin.py:364 apps/courses/models.py:83
+msgid "Intermediate"
+msgstr "متوسط"
+
+#: apps/courses/admin.py:369 apps/courses/models.py:84
+msgid "Advanced"
+msgstr "پیشرفته"
+
+#: apps/courses/admin.py:372 apps/courses/models.py:114
+msgid "Level"
+msgstr "سطح"
+
+#: apps/courses/admin.py:387
+msgid "Chapters Count"
+msgstr "تعداد فصل‌ها"
+
+#: apps/courses/admin.py:349 apps/courses/admin.py:393 apps/courses/admin.py:404
+#: apps/courses/admin.py:430 apps/courses/admin.py:477 apps/shop/admin.py:255
+#: apps/shop/admin.py:275 apps/shop/admin.py:288 apps/shop/admin.py:316
+msgid "Not Set"
+msgstr "تنظیم نشده"
+
+#: apps/courses/admin.py:406 apps/courses/admin.py:418
+#: apps/courses/admin.py:484 apps/courses/admin.py:496 apps/shop/admin.py:258
+#: apps/shop/admin.py:281 apps/shop/admin.py:293
+msgid "Free"
+msgstr "رایگان"
+
+#: apps/courses/admin.py:426 apps/courses/admin.py:428
+#: apps/courses/admin.py:435 apps/courses/admin.py:447
+#: apps/courses/admin.py:503 apps/shop/admin.py:265 apps/shop/admin.py:301
+#: apps/shop/admin.py:303 apps/shop/admin.py:310 apps/shop/admin.py:322
+msgid "Toman"
+msgstr "تومان"
+
+#: apps/courses/admin.py:450 apps/shop/admin.py:325
+msgid "Final Price"
+msgstr "قیمت نهایی"
+
+#: apps/courses/admin.py:461 apps/courses/models.py:60 apps/order/admin.py:492
+#: apps/order/models.py:37 apps/order/models.py:313 apps/order/models.py:527
+#: apps/shop/admin.py:21 apps/shop/admin.py:338
+msgid "Discount"
+msgstr "تخفیف"
+
+#: apps/courses/admin.py:468 apps/shop/admin.py:345
+msgid "Toman Discount"
+msgstr "تخفیف تومانی"
+
+#: apps/courses/admin.py:471 apps/courses/admin.py:475 apps/order/admin.py:489
+#: apps/shop/admin.py:348 apps/shop/admin.py:352
+msgid "No Discount"
+msgstr "بدون تخفیف"
+
+#: apps/courses/admin.py:478 apps/shop/admin.py:355
+msgid "Discount Status"
+msgstr "وضعیت تخفیف"
+
+#: apps/courses/admin.py:486
+msgid "Paid"
+msgstr "پرداختی"
+
+#: apps/courses/admin.py:488
+msgid "Free Course"
+msgstr "دوره رایگان"
+
+#: apps/courses/admin.py:506
+msgid "Original Price"
+msgstr "قیمت اصلی"
+
+#: apps/courses/admin.py:538 apps/courses/admin.py:602
+#: apps/courses/admin.py:875 apps/courses/admin.py:907
+#: apps/courses/admin.py:947 apps/courses/models.py:23
+#: apps/courses/models.py:417 apps/courses/models.py:436
+#: apps/courses/models.py:676 apps/courses/models.py:707
+#: apps/courses/models.py:735 apps/order/models.py:212 apps/order/models.py:221
+#: apps/order/models.py:515 apps/order/models.py:523
+msgid "Course"
+msgstr "دوره"
+
+#: apps/courses/admin.py:587
+msgid "Chapter & File"
+msgstr "فصل و فایل"
+
+#: apps/courses/admin.py:590
+msgid "Settings"
+msgstr "تنظیمات"
+
+#: apps/courses/admin.py:607 apps/courses/admin.py:661 apps/shop/admin.py:395
+msgid "No File"
+msgstr "بدون فایل"
+
+#: apps/courses/admin.py:649 apps/courses/admin.py:656
+msgid "File Type"
+msgstr "نوع فایل"
+
+#: apps/courses/admin.py:744
+msgid "File Preview"
+msgstr "پیش‌نمایش فایل"
+
+#: apps/courses/admin.py:776 apps/shop/admin.py:54
+msgid "Discount Information"
+msgstr "اطلاعات تخفیف"
+
+#: apps/courses/admin.py:799 apps/courses/models.py:34 apps/shop/admin.py:77
+#: apps/shop/models.py:29
+msgid "Discount Amount"
+msgstr "مقدار تخفیف"
+
+#: apps/courses/admin.py:853 apps/courses/admin.py:892
+#: apps/courses/admin.py:924
+msgid "Tracking Information"
+msgstr "اطلاعات رهگیری"
+
+#: apps/courses/admin.py:854 apps/courses/admin.py:893
+#: apps/courses/admin.py:925 apps/courses/admin.py:960
+msgid "Watch Status"
+msgstr "وضعیت مشاهده"
+
+#: apps/courses/admin.py:870 apps/courses/models.py:487
+#: apps/courses/models.py:506 apps/courses/models.py:562
+msgid "Chapter"
+msgstr "فصل"
+
+#: apps/courses/admin.py:954
+msgid "Watched"
+msgstr "مشاهده شده"
+
+#: apps/courses/admin.py:957
+msgid "Not Watched"
+msgstr "مشاهده نشده"
+
+#: apps/courses/admin.py:988
+msgid "FAQ Information"
+msgstr "اطلاعات سوالات متداول"
+
+#: apps/courses/apps.py:8
+msgid "courses"
+msgstr "دوره‌ها"
+
+#: apps/courses/models.py:18 apps/order/models.py:16 apps/payment/choice.py:23
+#: apps/payment/choice.py:31 apps/shop/models.py:13
+msgid "Percent"
+msgstr "درصد"
+
+#: apps/courses/models.py:19 apps/order/models.py:17 apps/order/models.py:29
+#: apps/shop/models.py:14
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/forms.py:134
+msgid "Value"
+msgstr "مقدار"
+
+#: apps/courses/models.py:28 apps/shop/models.py:23
+msgid "Discount Type"
+msgstr "نوع تخفیف"
+
+#: apps/courses/models.py:46 apps/shop/models.py:41
+msgid "Percent discount cannot exceed 100%."
+msgstr "تخفیف درصدی نمی‌تواند بیش از ۱۰۰٪ باشد."
+
+#: apps/courses/models.py:53
+msgid "Value discount cannot exceed the course price."
+msgstr "تخفیف مقداری نمی‌تواند بیش از قیمت دوره باشد."
+
+#: apps/courses/models.py:89
+msgid "Description Visible"
+msgstr "توضیحات قابل مشاهده"
+
+#: apps/courses/models.py:144
+msgid "Prologue Text"
+msgstr "متن مقدمه"
+
+#: apps/courses/models.py:146
+msgid "Prologue File"
+msgstr "فایل مقدمه"
+
+#: apps/courses/models.py:149
+msgid "Prologue File Name"
+msgstr "نام فایل مقدمه"
+
+#: apps/courses/models.py:153
+msgid "Presenting Text"
+msgstr "متن ارائه"
+
+#: apps/courses/models.py:155
+msgid "Presenting URL"
+msgstr "آدرس ارائه"
+
+#: apps/courses/models.py:488
+msgid "Chapters"
+msgstr "فصل‌ها"
+
+#: apps/courses/models.py:502
+#: venv/lib/python3.12/site-packages/django/db/models/fields/files.py:232
+msgid "File"
+msgstr "فایل"
+
+#: apps/courses/models.py:515
+msgid "Estimated Time"
+msgstr "زمان تخمینی"
+
+#: apps/courses/models.py:515
+msgid "minutes"
+msgstr "دقیقه"
+
+#: apps/courses/models.py:540 apps/courses/models.py:619
+msgid "Episode"
+msgstr "قسمت"
+
+#: apps/courses/models.py:541
+msgid "Episodes"
+msgstr "قسمت‌ها"
+
+#: apps/courses/models.py:566 apps/courses/models.py:623
+#: apps/courses/models.py:680
+msgid "Is Watched"
+msgstr "مشاهده شده است"
+
+#: apps/courses/models.py:598
+msgid "Chapter Track"
+msgstr "ردیابی فصل"
+
+#: apps/courses/models.py:599
+msgid "Chapter Tracks"
+msgstr "ردیابی‌های فصل"
+
+#: apps/courses/models.py:655
+msgid "Episode Track"
+msgstr "ردیابی قسمت"
+
+#: apps/courses/models.py:656
+msgid "Episode Tracks"
+msgstr "ردیابی‌های قسمت"
+
+#: apps/courses/models.py:686
+msgid "Course Track"
+msgstr "ردیابی دوره"
+
+#: apps/courses/models.py:687
+msgid "Course Tracks"
+msgstr "ردیابی‌های دوره"
+
+#: apps/courses/models.py:717
+msgid "Favorite Course"
+msgstr "دوره مورد علاقه"
+
+#: apps/courses/models.py:718
+msgid "Favorite Courses"
+msgstr "دوره‌های مورد علاقه"
+
+#: apps/courses/serializers.py:607
+msgid "ID of the course to add/subtract from basket"
+msgstr "شناسه دوره برای افزودن/کاهش از سبد خرید"
+
+#: apps/courses/serializers.py:613 apps/shop/serializers.py:369
+msgid "Action to perform: 'add' to add items, 'subtract' to remove items"
+msgstr "عملیات انجام: 'add' برای افزودن آیتم‌ها، 'subtract' برای حذف آیتم‌ها"
+
+#: apps/courses/serializers.py:623
+msgid "Course not found or not available."
+msgstr "دوره یافت نشد یا در دسترس نیست."
+
+#: apps/courses/serializers.py:644 apps/courses/serializers.py:655
+#: apps/courses/views.py:485
+msgid "Course is not in your basket."
+msgstr "دوره در سبد خرید شما نیست."
+
+#: apps/courses/serializers.py:650 apps/courses/views.py:498
+msgid "This course is already in your basket."
+msgstr "این دوره قبلاً در سبد خرید شما وجود دارد."
+
+#: apps/courses/views.py:527
+#, python-brace-format
+msgid "Course successfully {action} from basket."
+msgstr "دوره با موفقیت {action} از سبد خرید."
+
+#: apps/courses/views.py:694
+msgid "Episode not found."
+msgstr "قسمت یافت نشد."
+
+#: apps/courses/views.py:703
+msgid "You don't have access to this course."
+msgstr "شما به این دوره دسترسی ندارید."
+
+#: apps/courses/views.py:731
+msgid "Episode watch status toggled successfully."
+msgstr "وضعیت مشاهده قسمت با موفقیت تغییر کرد."
+
+#: apps/dashboard/templates/admin/dashboard.html:8
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/app_index.html:5
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/base_site.html:3
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/index.html:7
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/login.html:32
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/layouts/base.html:7
+msgid "Django site admin"
+msgstr "مدیریت سایت جنگو"
+
+#: apps/dashboard/templates/admin/dashboard.html:35
+msgid "Last 7 days"
+msgstr "۷ روز گذشته"
+
+#: apps/dashboard/templates/admin/dashboard.html:52
+msgid "The most trending products in last 2 weeks"
+msgstr "محصولات پرطرفدار در ۲ هفته گذشته"
+
+#: apps/dashboard/templates/nested_inlines/tabular.html:33
+#: venv/lib/python3.12/site-packages/jalali_date/templates/admin/edit_inline/jalali_tabular.html:20
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/tabular.html:33
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/edit_inline/tabular_heading.html:21
+msgid "Delete?"
+msgstr "حذف شود؟"
+
+#: apps/dashboard/templates/nested_inlines/tabular.html:72
+#: templates/filebrowser/custom_field.html:4
+#: templates/filebrowser/include/filelisting.html:233
+#: venv/lib/python3.12/site-packages/django/forms/widgets.py:463
+#: venv/lib/python3.12/site-packages/jalali_date/templates/admin/edit_inline/jalali_stacked.html:12
+#: venv/lib/python3.12/site-packages/jalali_date/templates/admin/edit_inline/jalali_tabular.html:34
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/includes/grappelli_inline_tabular.html:32
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/grappelli_stacked.html:42
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/polymorphic_stacked.html:34
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/stacked.html:34
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/tabular.html:59
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/edit_inline/stacked.html:57
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/app_list_default.html:42
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/edit_inline/tabular_title.html:23
+msgid "Change"
+msgstr "تغییر"
+
+#: apps/dashboard/templates/nested_inlines/tabular.html:72
+#: venv/lib/python3.12/site-packages/jalali_date/templates/admin/edit_inline/jalali_stacked.html:12
+#: venv/lib/python3.12/site-packages/jalali_date/templates/admin/edit_inline/jalali_tabular.html:34
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/stacked.html:34
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/tabular.html:59
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_form.html:26
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/edit_inline/stacked.html:59
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/app_list_default.html:38
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/edit_inline/tabular_title.html:25
+msgid "View"
+msgstr "مشاهده"
+
+#: apps/dashboard/templates/nested_inlines/tabular.html:74
+#: venv/lib/python3.12/site-packages/jalali_date/templates/admin/edit_inline/jalali_stacked.html:14
+#: venv/lib/python3.12/site-packages/jalali_date/templates/admin/edit_inline/jalali_tabular.html:36
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/grappelli_stacked.html:46
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/polymorphic_grappelli_stacked.html:40
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/polymorphic_stacked.html:36
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/stacked.html:36
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/tabular.html:61
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/change_form_object_tools.html:12
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/edit_inline/stacked.html:71
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/edit_inline/tabular_title.html:33
+msgid "View on site"
+msgstr "مشاهده در سایت"
+
+#: apps/dashboard/templates/nested_inlines/tabular.html:138
+#: venv/lib/python3.12/site-packages/nested_admin/nested.py:171
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/grappelli_stacked.html:93
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/grappelli_tabular.html:81
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/polymorphic_grappelli_stacked.html:90
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/polymorphic_stacked.html:74
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/stacked.html:71
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/tabular.html:122
+#, python-format
+msgid "Add another %(verbose_name)s"
+msgstr "افزودن %(verbose_name)s دیگر"
+
+#: apps/dashboard/utils.py:17
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:7
+msgid "Monday"
+msgstr "دوشنبه"
+
+#: apps/dashboard/utils.py:18
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:8
+msgid "Tuesday"
+msgstr "سه‌شنبه"
+
+#: apps/dashboard/utils.py:19
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:9
+msgid "Wednesday"
+msgstr "چهارشنبه"
+
+#: apps/dashboard/utils.py:20
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:10
+msgid "Thursday"
+msgstr "پنجشنبه"
+
+#: apps/dashboard/utils.py:21
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:11
+msgid "Friday"
+msgstr "جمعه"
+
+#: apps/dashboard/utils.py:22
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:12
+msgid "Saturday"
+msgstr "شنبه"
+
+#: apps/dashboard/utils.py:23
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:13
+msgid "Sunday"
+msgstr "یکشنبه"
+
+#: apps/dashboard/utils.py:62
+msgid "Development"
+msgstr "توسعه"
+
+#: apps/dashboard/utils.py:64
+msgid "Production"
+msgstr "تولید"
+
+#: apps/dashboard/views.py:29
+msgid "progress from last week"
+msgstr "پیشرفت از هفته گذشته"
+
+#: apps/dashboard/views.py:50
+msgid "Registered Users"
+msgstr "کاربران ثبت‌نام شده"
+
+#: apps/dashboard/views.py:62
+msgid "Wallet Balances"
+msgstr "موجودی کیف پول"
+
+#: apps/landing/admin.py:25
+#, python-format
+msgid "You can select at most %(max)d discussions."
+msgstr "شما حداکثر می‌توانید %(max)d بحث انتخاب کنید."
+
+#: apps/landing/admin.py:34
+#, python-format
+msgid "You can select at most %(max)d podcasts."
+msgstr "شما حداکثر می‌توانید %(max)d پادکست انتخاب کنید."
+
+#: apps/landing/admin.py:43
+#, python-format
+msgid "You can select at most %(max)d products."
+msgstr "شما حداکثر می‌توانید %(max)d محصول انتخاب کنید."
+
+#: apps/landing/admin.py:64
+msgid "Hero And Banner Section"
+msgstr "بخش تصویر شاخص و بنر"
+
+#: apps/landing/admin.py:79
+msgid "Courses Section"
+msgstr "بخش دوره‌ها"
+
+#: apps/landing/admin.py:86
+msgid "Statistics Section"
+msgstr "بخش آمار"
+
+#: apps/landing/admin.py:98
+msgid "Content Relations"
+msgstr "روابط محتوا"
+
+#: apps/landing/admin.py:209 apps/landing/admin.py:292
+msgid "Hero Section"
+msgstr "بخش شاخص صفحه"
+
+#: apps/landing/apps.py:8
+msgid "landing"
+msgstr "لندینگ"
+
+#: apps/landing/models/about_us.py:11 apps/landing/models/landing.py:45
+#: apps/landing/models/user_review_page.py:10
+msgid "Hero Image"
+msgstr "تصویر شاخص صفحه"
+
+#: apps/landing/models/about_us.py:17 apps/landing/models/landing.py:51
+#: apps/landing/models/user_review_page.py:16
+msgid "Hero Image Mobile"
+msgstr "تصویر شاخص صفحه موبایل"
+
+#: apps/landing/models/landing.py:11
+msgid "Landing Banner"
+msgstr "بنر صفحه اصلی"
+
+#: apps/landing/models/landing.py:27
+msgid "Landing Banner Mobile"
+msgstr "بنر صفحه اصلی موبایل"
+
+#: apps/landing/models/about_us.py:22
+msgid "Journey Start Summary"
+msgstr "متن چطور این مسیر آغاز شد"
+
+#: apps/landing/models/about_us.py:27
+msgid "About"
+msgstr "متن چند دقیقه ای با علیرضا عبدی"
+
+#: apps/landing/models/about_us.py:33
+msgid "About Video"
+msgstr "ویدیوی متن چند دقیقه ای با علیرضا عبدی"
+
+#: apps/landing/models/about_us.py:38
+msgid "Our Mission"
+msgstr "ماموریت ما"
+
+#: apps/landing/models/about_us.py:44
+
+msgid "Our Goals"
+msgstr "اهداف معنوی ما"
+
+#: apps/landing/models/about_us.py:47
+msgid "Update Date"
+msgstr "تاریخ بروزرسانی"
+
+#: apps/landing/models/landing.py:55
+msgid "Total Podcasts"
+msgstr "تعداد کل پادکست‌ها"
+
+#: apps/landing/models/landing.py:56
+msgid "Total Free Courses"
+msgstr "تعداد کل دوره‌های رایگان"
+
+#: apps/landing/models/landing.py:57
+msgid "Total Students"
+msgstr "تعداد کل دانشجویان"
+
+#: apps/landing/models/landing.py:58
+msgid "Total Videos"
+msgstr "تعداد کل ویدیوها"
+
+#: apps/landing/models/landing.py:70
+msgid "Discussions"
+msgstr "گفتگوها"
+
+#: apps/landing/models/landing.py:76
+msgid "Podcasts"
+msgstr "پادکست‌ها"
+
+#: apps/landing/models/landing.py:82
+msgid "Special Courses"
+msgstr "دوره‌های ویژه"
+
+#: apps/landing/models/landing.py:89
+msgid "Seminars"
+msgstr "سمینارها"
+
+#: apps/landing/models/landing.py:96
+msgid "Seminar Banners"
+msgstr "بنرهای سمینار"
+
+#: apps/landing/models/landing.py:102
+msgid "We Are With You Banners"
+msgstr "بنرهای در کنار شما هستیم"
+
+#: apps/messaging/admin.py:80
+msgid "add user to group"
+msgstr "افزودن کاربر به گروه"
+
+#: apps/messaging/admin.py:92
+msgid "users successfuly added to group"
+msgstr "کاربران با موفقیت به گروه اضافه شدند"
+
+#: apps/messaging/apps.py:8
+msgid "messaging"
+msgstr "پیام‌رسانی"
+
+#: apps/messaging/forms.py:11 apps/messaging/models.py:23
+#: apps/messaging/models.py:31 apps/messaging/models.py:44
+msgid "group"
+msgstr "گروه"
+
+#: apps/messaging/messages_list.py:17 apps/messaging/messages_list.py:24
+msgid "Your account status has changed"
+msgstr "وضعیت حساب کاربری شما تغییر کرده است"
+
+#: apps/messaging/messages_list.py:18
+#, python-brace-format
+msgid ""
+"Dear {name}, your account has been activated. You can now submit your "
+"responses!"
+msgstr "کاربر گرامی {name}، حساب کاربری شما فعال شده است. اکنون می‌توانید پاسخ‌های خود را ارسال کنید!"
+
+#: apps/messaging/messages_list.py:25
+#, python-brace-format
+msgid ""
+"Dear {name}, your account has been rejected by the amozesh_manavi moderator."
+msgstr "کاربر گرامی {name}، حساب کاربری شما توسط ناظر amozesh_manavi رد شده است."
+
+#: apps/messaging/messages_list.py:31 apps/messaging/messages_list.py:40
+msgid "Welcome to amozesh_manavi"
+msgstr "به amozesh_manavi خوش آمدید"
+
+#: apps/messaging/messages_list.py:33
+#, python-brace-format
+msgid ""
+"Dear {name}, your information has been successfully registered. After "
+"approval by the amozesh_manavi moderator, your account will be activated."
+msgstr "کاربر گرامی {name}، اطلاعات شما با موفقیت ثبت شد. پس از تأیید توسط ناظر amozesh_manavi، حساب کاربری شما فعال خواهد شد."
+
+#: apps/messaging/messages_list.py:41
+#, python-brace-format
+msgid ""
+"Hello {name}, welcome to amozesh_manavi! Start asking questions and "
+"discovering answers right away."
+msgstr "سلام {name}، به amozesh_manavi خوش آمدید! همین حالا شروع به پرسش سوالات و کشف پاسخ‌ها کنید."
+
+#: apps/messaging/messages_list.py:49 apps/messaging/messages_list.py:63
+#: apps/messaging/messages_list.py:70
+msgid "Notification"
+msgstr "اعلان"
+
+#: apps/messaging/messages_list.py:50
+msgid "A new answer has been posted for your question. Read it now!"
+msgstr "یک پاسخ جدید برای سوال شما ارسال شده است. همین حالا آن را بخوانید!"
+
+#: apps/messaging/messages_list.py:56
+msgid "New Achievement"
+msgstr "دستاورد جدید"
+
+#: apps/messaging/messages_list.py:57
+#, python-brace-format
+msgid "Congratulations! You have successfully received the {medal_name} medal."
+msgstr "تبریک! شما با موفقیت مدال {medal_name} را دریافت کرده‌اید."
+
+#: apps/messaging/messages_list.py:64
+#, python-brace-format
+msgid ""
+"A response has been posted for your ticket titled {subject}. Please check it."
+msgstr "پاسخی برای تیکت شما با عنوان {subject} ارسال شده است. لطفاً آن را بررسی کنید."
+
+#: apps/messaging/messages_list.py:71
+#, python-brace-format
+msgid ""
+"Your ticket titled {subject} has been closed. We hope your issue has been "
+"fully resolved."
+msgstr "تیکت شما با عنوان {subject} بسته شده است. امیدواریم مشکل شما به طور کامل حل شده باشد."
+
+#: apps/messaging/messages_list.py:79
+msgid "New Ticket Notification"
+msgstr "اعلان تیکت جدید"
+
+#: apps/messaging/messages_list.py:80
+#, python-brace-format
+msgid "A new ticket titled {subject} has been created. Please address it."
+msgstr "یک تیکت جدید با عنوان {subject} ایجاد شده است. لطفاً به آن رسیدگی کنید."
+
+#: apps/messaging/messages_list.py:93 core/choice.py:21
+msgid "Course Update"
+msgstr "بروزرسانی دوره"
+
+#: apps/messaging/messages_list.py:94
+#, python-brace-format
+msgid ""
+"New content has been added to course '{course_title}'. Check it out now!"
+msgstr "محتوا جدیدی به دوره '{course_title}' اضافه شده است. همین حالا آن را بررسی کنید!"
+
+#: apps/messaging/models.py:20 apps/messaging/models.py:45
+#: apps/messaging/models.py:72
+msgid "title"
+msgstr "عنوان"
+
+#: apps/messaging/models.py:24
+msgid "groups"
+msgstr "گروه‌ها"
+
+#: apps/messaging/models.py:32 apps/messaging/models.py:71
+#: apps/messaging/models.py:154
+msgid "user"
+msgstr "کاربر"
+
+#: apps/messaging/models.py:35
+msgid "group user"
+msgstr "کاربر گروه"
+
+#: apps/messaging/models.py:36
+msgid "group users"
+msgstr "کاربران گروه"
+
+#: apps/messaging/models.py:46 apps/messaging/models.py:73
+msgid "content"
+msgstr "محتوا"
+
+#: apps/messaging/models.py:47 apps/messaging/models.py:74
+msgid "send in app"
+msgstr "ارسال در برنامه"
+
+#: apps/messaging/models.py:48 apps/messaging/models.py:75
+msgid "send notification"
+msgstr "ارسال اعلان"
+
+#: apps/messaging/models.py:49 apps/messaging/models.py:76
+msgid "send email"
+msgstr "ارسال ایمیل"
+
+#: apps/messaging/models.py:50 apps/messaging/models.py:77
+msgid "send sms"
+msgstr "ارسال پیامک"
+
+#: apps/messaging/models.py:53 apps/messaging/models.py:57
+msgid "group message"
+msgstr "پیام گروهی"
+
+#: apps/messaging/models.py:54
+msgid "group messages"
+msgstr "پیام‌های گروهی"
+
+#: apps/messaging/models.py:78
+msgid "is seen"
+msgstr "دیده شده"
+
+#: apps/messaging/models.py:83
+msgid "Event Type"
+msgstr "نوع رویداد"
+
+#: apps/messaging/models.py:93
+msgid "Event Data"
+msgstr "داده رویداد"
+
+#: apps/messaging/models.py:100 apps/messaging/models.py:104
+msgid "user message"
+msgstr "پیام کاربر"
+
+#: apps/messaging/models.py:101
+msgid "user messages"
+msgstr "پیام‌های کاربر"
+
+#: apps/messaging/models.py:156
+msgid "Token"
+msgstr "توکن"
+
+#: apps/messaging/templates/messaging/add_to_group.html:15
+#: apps/messaging/templates/messaging/add_to_group.html:16
+#: templates/filebrowser/detail.html:148
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_form.html:37
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/admin/guardian/model/obj_perms_manage_group.html:49
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/admin/guardian/model/obj_perms_manage_user.html:50
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/pagination.html:38
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/submit_line.html:10
+msgid "Save"
+msgstr "ذخیره"
+
+#: apps/order/admin.py:60 apps/order/admin.py:197 apps/order/admin.py:268
+#: apps/order/admin.py:509 apps/order/admin.py:704 apps/order/models.py:315
+#: apps/order/models.py:529
+msgid "Total Price"
+msgstr "قیمت کل"
+
+#: apps/order/admin.py:113 apps/order/models.py:23
+msgid "Discount Code"
+msgstr "کد تخفیف"
+
+#: apps/order/admin.py:130 apps/order/admin.py:217 apps/order/admin.py:305
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/includes/object_delete_summary.html:5
+msgid "Summary"
+msgstr "خلاصه"
+
+#: apps/order/admin.py:163
+msgid "Basket Owner"
+msgstr "مالک سبد خرید"
+
+#: apps/order/admin.py:180
+msgid "Total Items"
+msgstr "تعداد کل اقلام"
+
+#: apps/order/admin.py:216 apps/order/admin.py:636
+msgid "Item Details"
+msgstr "جزئیات آیتم"
+
+#: apps/order/admin.py:249 apps/order/admin.py:669
+msgid "Unknown Item"
+msgstr "آیتم ناشناخته"
+
+#: apps/order/admin.py:251 apps/order/admin.py:671
+msgid "Item"
+msgstr "آیتم"
+
+#: apps/order/admin.py:306 apps/order/models.py:318
+msgid "Notes"
+msgstr "یادداشت‌ها"
+
+#: apps/order/admin.py:365
+msgid "All Orders"
+msgstr "همه سفارشات"
+
+#: apps/order/admin.py:410
+msgid "Not provided"
+msgstr "ارائه نشده"
+
+#: apps/order/admin.py:420
+msgid "No shipping information available for this order"
+msgstr "هیچ اطلاعات ارسالی برای این سفارش موجود نیست"
+
+#: apps/order/admin.py:423 apps/order/admin.py:456 apps/order/admin.py:597
+#: apps/order/models.py:489 apps/order/models.py:490
+msgid "Shipping Information"
+msgstr "اطلاعات ارسال"
+
+#: apps/order/admin.py:453 apps/order/admin.py:594
+msgid "No Shipping Info"
+msgstr "بدون اطلاعات ارسال"
+
+#: apps/order/admin.py:565
+msgid "Items Count"
+msgstr "تعداد اقلام"
+
+#: apps/order/admin.py:615
+msgid "No Shipping"
+msgstr "بدون ارسال"
+
+#: apps/order/admin.py:618 apps/order/models.py:305
+msgid "Shipping Method"
+msgstr "روش ارسال"
+
+#: apps/order/models.py:27
+msgid "Unique code for the discount (e.g., SUMMER20, NEWUSER10)"
+msgstr "کد منحصر به فرد برای تخفیف (مثلاً SUMMER20, NEWUSER10)"
+
+#: apps/order/models.py:33 apps/order/models.py:228 apps/order/models.py:531
+#: apps/shop/models.py:143
+msgid "Quantity"
+msgstr "تعداد"
+
+#: apps/order/models.py:65 apps/order/serializers.py:247
+#: apps/order/serializers.py:528
+msgid "Discount code can only contain letters, numbers, and hyphens."
+msgstr "کد تخفیف فقط می‌تواند شامل حروف، اعداد و خط تیره باشد."
+
+#: apps/order/models.py:70
+msgid "Discount code must be at least 3 characters long."
+msgstr "کد تخفیف باید حداقل 3 کاراکتر باشد."
+
+#: apps/order/models.py:86
+msgid "User for authenticated baskets. Leave empty for anonymous users."
+msgstr "کاربر برای سبدهای خرید احراز هویت شده. برای کاربران ناشناس خالی بگذارید."
+
+#: apps/order/models.py:90
+msgid "Session ID"
+msgstr "شناسه نشست"
+
+#: apps/order/models.py:94
+msgid "Session ID for anonymous users. Required when user is not set."
+msgstr "شناسه نشست برای کاربران ناشناس. در صورت عدم تنظیم کاربر الزامی است."
+
+#: apps/order/models.py:99 apps/order/models.py:215
+msgid "Basket"
+msgstr "سبد خرید"
+
+#: apps/order/models.py:121 apps/order/models.py:190
+msgid "Either user or session_id must be provided."
+msgstr "باید یا کاربر یا شناسه نشست ارائه شود."
+
+#: apps/order/models.py:123 apps/order/models.py:192
+msgid "Cannot set both user and session_id."
+msgstr "نمی‌توان هم کاربر و هم شناسه نشست را تنظیم کرد."
+
+#: apps/order/models.py:213 apps/order/models.py:217 apps/order/models.py:516
+#: apps/order/models.py:520 apps/shop/models.py:18 apps/shop/models.py:149
+msgid "Product"
+msgstr "محصول"
+
+#: apps/order/models.py:227 apps/order/models.py:530
+msgid "Item Type"
+msgstr "نوع آیتم"
+
+#: apps/order/models.py:231
+msgid "Basket Item"
+msgstr "آیتم سبد خرید"
+
+#: apps/order/models.py:232
+msgid "Basket Items"
+msgstr "آیتم‌های سبد خرید"
+
+#: apps/order/models.py:259 apps/order/models.py:560
+msgid "Either product or course must be set."
+msgstr "باید یا محصول یا دوره تنظیم شود."
+
+#: apps/order/models.py:261 apps/order/models.py:562
+msgid "Cannot set both product and course."
+msgstr "نمی‌توان هم محصول و هم دوره را تنظیم کرد."
+
+#: apps/order/models.py:285
+msgid "Confirmed"
+msgstr "تأیید شده"
+
+#: apps/order/models.py:286
+msgid "Processing"
+msgstr "در حال پردازش"
+
+#: apps/order/models.py:287
+msgid "Shipped"
+msgstr "ارسال شده"
+
+#: apps/order/models.py:288 apps/payment/choice.py:84
+msgid "Delivered"
+msgstr "تحویل داده شده"
+
+#: apps/order/models.py:289
+msgid "Cancelled"
+msgstr "لغو شده"
+
+#: apps/order/models.py:290
+msgid "Refunded"
+msgstr "عودت داده شده"
+
+#: apps/order/models.py:297
+msgid "Delivery Address"
+msgstr "آدرس تحویل"
+
+#: apps/order/models.py:317
+msgid "Tracking Number"
+msgstr "شماره پیگیری"
+
+#: apps/order/models.py:320
+msgid "Payment Method"
+msgstr "روش پرداخت"
+
+#: apps/order/models.py:328 apps/order/models.py:475 apps/order/models.py:518
+#: apps/payment/models.py:250
+#: venv/lib/python3.12/site-packages/django/forms/formsets.py:484
+#: venv/lib/python3.12/site-packages/django/forms/formsets.py:491
+msgid "Order"
+msgstr "سفارش"
+
+#: apps/order/models.py:443
+msgid "Cannot cancel an order that has been shipped or delivered."
+msgstr "نمی‌توان سفارشی که ارسال یا تحویل داده شده است را لغو کرد."
+
+#: apps/order/models.py:464
+msgid "Invalid payment method"
+msgstr "روش پرداخت نامعتبر"
+
+#: apps/order/models.py:534
+msgid "Order Item"
+msgstr "آیتم سفارش"
+
+#: apps/order/models.py:535
+msgid "Order Items"
+msgstr "آیتم‌های سفارش"
+
+#: apps/order/serializers.py:219 apps/order/serializers.py:405
+msgid "Optional discount code to apply"
+msgstr "کد تخفیف اختیاری برای اعمال"
+
+#: apps/order/serializers.py:224 apps/order/serializers.py:413
+msgid "Payment method for the order"
+msgstr "روش پرداخت برای سفارش"
+
+#: apps/order/serializers.py:230
+msgid "Shipping method (required for physical items)"
+msgstr "روش ارسال (الزامی برای اقلام فیزیکی)"
+
+#: apps/order/serializers.py:258 apps/order/serializers.py:538
+msgid "This discount code is not valid for your account."
+msgstr "این کد تخفیف برای حساب کاربری شما معتبر نیست."
+
+#: apps/order/serializers.py:263 apps/order/serializers.py:543
+msgid "This discount code has expired."
+msgstr "این کد تخفیف منقضی شده است."
+
+#: apps/order/serializers.py:268 apps/order/serializers.py:548
+msgid "Invalid or expired discount code."
+msgstr "کد تخفیف نامعتبر یا منقضی شده."
+
+#: apps/order/serializers.py:272
+msgid "Invalid payment method selected."
+msgstr "روش پرداخت انتخاب شده نامعتبر است."
+
+#: apps/order/serializers.py:276
+msgid "Selected shipping method is not available."
+msgstr "روش ارسال انتخاب شده در دسترس نیست."
+
+#: apps/order/serializers.py:285 apps/order/serializers.py:455
+msgid "Shipping method is required for physical items."
+msgstr "روش ارسال برای اقلام فیزیکی الزامی است."
+
+#: apps/order/serializers.py:408
+msgid "Optional notes for the order"
+msgstr "یادداشت‌های اختیاری برای سفارش"
+
+#: apps/order/serializers.py:419
+msgid "Shipping method (optional)"
+msgstr "روش ارسال (اختیاری)"
+
+#: apps/order/serializers.py:423
+msgid "Full name for shipping"
+msgstr "نام کامل برای ارسال"
+
+#: apps/order/serializers.py:424
+msgid "Phone number for shipping"
+msgstr "شماره تلفن برای ارسال"
+
+#: apps/order/serializers.py:426
+msgid "Email for shipping (optional)"
+msgstr "ایمیل برای ارسال (اختیاری)"
+
+#: apps/order/serializers.py:429
+msgid "City for shipping"
+msgstr "شهر برای ارسال"
+
+#: apps/order/serializers.py:432
+msgid "Province for shipping"
+msgstr "استان برای ارسال"
+
+#: apps/order/serializers.py:434
+msgid "Address text for shipping"
+msgstr "متن آدرس برای ارسال"
+
+#: apps/order/serializers.py:435
+msgid "Postal code for shipping"
+msgstr "کد پستی برای ارسال"
+
+#: apps/order/serializers.py:446 apps/order/views.py:595
+msgid "Your basket is empty. Please add items before creating an order."
+msgstr "سبد خرید شما خالی است. لطفاً قبل از ایجاد سفارش، اقلام را اضافه کنید."
+
+#: apps/order/serializers.py:448 apps/order/views.py:399
+#: apps/order/views.py:761
+msgid "No active basket found. Please add items to your basket first."
+msgstr "سبد خرید فعالی یافت نشد. لطفاً ابتدا اقلام را به سبد خرید خود اضافه کنید."
+
+#: apps/order/serializers.py:490
+msgid "Shipping information is required for physical items. Missing: {}"
+msgstr "اطلاعات ارسال برای کالاهای فیزیکی الزامی است. موارد缺失: {}"
+
+#: apps/order/serializers.py:502
+msgid "Province is required when city is provided."
+msgstr "استان هنگام ارائه شهر الزامی است."
+
+#: apps/order/serializers.py:504
+msgid "City is required when province is provided."
+msgstr "شهر هنگام ارائه استان الزامی است."
+
+#: apps/order/serializers.py:515
+msgid "Insufficient stock for product '{}'. Available: {}, Requested: {}"
+msgstr "موجودی ناکافی برای محصول '{}'. موجود: {}, درخواستی: {}"
+
+#: apps/order/views.py:736 apps/payment/views.py:100
+msgid "Payment gateway not found for the selected payment method."
+msgstr "درگاه پرداخت برای روش پرداخت انتخاب شده یافت نشد."
+
+#: apps/order/views.py:753
+msgid "An error occurred while processing payment. Please try again."
+msgstr "هنگام پردازش پرداخت خطایی رخ داد. لطفاً مجدداً تلاش کنید."
+
+#: apps/order/views.py:766
+msgid "An error occurred while creating the order. Please try again."
+msgstr "هنگام ایجاد سفارش خطایی رخ داد. لطفاً مجدداً تلاش کنید."
+
+#: apps/payment/apps.py:8
+msgid "payment management"
+msgstr "مدیریت پرداخت"
+
+#: apps/payment/choice.py:7 core/choice.py:7
+msgid "EXAMPLE CHOICE NOT DEFINED"
+msgstr "مثال انتخاب تعریف نشده"
+
+#: apps/payment/choice.py:8 core/choice.py:8
+msgid "EXAMPLE CHOICE ZERO"
+msgstr "مثال انتخاب صفر"
+
+#: apps/payment/choice.py:9 core/choice.py:9
+msgid "EXAMPLE CHOICE ONE"
+msgstr "مثال انتخاب یک"
+
+#: apps/payment/choice.py:16 core/choice.py:19
+msgid "Not Defined"
+msgstr "تعریف نشده"
+
+#: apps/payment/choice.py:17 core/choice.py:20
+msgid "New Answer"
+msgstr "پاسخ جدید"
+
+#: apps/payment/choice.py:24 apps/payment/choice.py:32
+#: apps/payment/models.py:73
+msgid "Amount"
+msgstr "مبلغ"
+
+#: apps/payment/choice.py:42
+msgid "Poor"
+msgstr "ضعیف"
+
+#: apps/payment/choice.py:43
+msgid "Average"
+msgstr "متوسط"
+
+#: apps/payment/choice.py:44
+msgid "Good"
+msgstr "خوب"
+
+#: apps/payment/choice.py:45
+msgid "Very Good"
+msgstr "خیلی خوب"
+
+#: apps/payment/choice.py:46
+msgid "Excellent"
+msgstr "عالی"
+
+#: apps/payment/choice.py:53
+msgid "Main Page - First"
+msgstr "صفحه اصلی - اول"
+
+#: apps/payment/choice.py:54
+msgid "Main Page - Second"
+msgstr "صفحه اصلی - دوم"
+
+#: apps/payment/choice.py:62
+msgid "Manual"
+msgstr "دستی"
+
+#: apps/payment/choice.py:78
+msgid "Payment waiting"
+msgstr "در انتظار پرداخت"
+
+#: apps/payment/choice.py:79
+msgid "Order placed"
+msgstr "سفارش ثبت شد"
+
+#: apps/payment/choice.py:80
+msgid "Product packaging"
+msgstr "بسته‌بندی محصول"
+
+#: apps/payment/choice.py:81
+msgid "Ready for shipment"
+msgstr "آماده ارسال"
+
+#: apps/payment/choice.py:82
+msgid "On the way"
+msgstr "در راه"
+
+#: apps/payment/choice.py:83
+msgid "Dropped in the delivery station"
+msgstr "تحویل به ایستگاه پستی"
+
+#: apps/payment/choice.py:85
+msgid "Canceled"
+msgstr "لغو شده"
+
+#: apps/payment/choice.py:86
+msgid "Returned"
+msgstr "مرجوع شده"
+
+#: apps/payment/choice.py:94
+msgid "Newest"
+msgstr "جدیدترین"
+
+#: apps/payment/choice.py:95
+msgid "Most Viewed"
+msgstr "پربازدیدترین"
+
+#: apps/payment/choice.py:107
+msgid "ZarinPal"
+msgstr "زرین‌پال"
+
+#: apps/payment/choice.py:118
+msgid "Buy"
+msgstr "خرید"
+
+#: apps/payment/choice.py:119
+msgid "Charge Wallet"
+msgstr "شارژ کیف پول"
+
+#: apps/payment/choice.py:120
+msgid "Pay Credit's Debt"
+msgstr "پرداخت بدهی اعتباری"
+
+#: apps/payment/choice.py:128
+#: venv/lib/python3.12/site-packages/auditlog/mixins.py:24
+msgid "Created"
+msgstr "ایجاد شده"
+
+#: apps/payment/choice.py:129
+msgid "On Processing"
+msgstr "در حال پردازش"
+
+#: apps/payment/choice.py:130
+msgid "Successful"
+msgstr "موفق"
+
+#: apps/payment/choice.py:131 templates/filebrowser/upload.html:398
+msgid "Failed"
+msgstr "ناموفق"
+
+#: apps/payment/choice.py:138
+msgid "Invoice"
+msgstr "فاکتور"
+
+#: apps/payment/choice.py:139
+msgid "Pre Invoice"
+msgstr "پیش فاکتور"
+
+#: apps/payment/choice.py:140
+msgid "Return Invoice"
+msgstr "فاکتور مرجوعی"
+
+#: apps/payment/choice.py:147
+msgid "Publish"
+msgstr "انتشار"
+
+#: apps/payment/choice.py:153
+msgid "Normal"
+msgstr "معمولی"
+
+#: apps/payment/choice.py:154
+msgid "Variant"
+msgstr "گونه"
+
+#: apps/payment/models.py:50
+msgid "User Identifier"
+msgstr "شناسه کاربر"
+
+#: apps/payment/models.py:66
+msgid "Reference ID"
+msgstr "شناسه مرجع"
+
+#: apps/payment/models.py:77 apps/payment/models.py:170
+#: apps/payment/models.py:329
+msgid "Gateway"
+msgstr "درگاه"
+
+#: apps/payment/models.py:85
+msgid "Gateway Transaction ID"
+msgstr "شناسه تراکنش درگاه"
+
+#: apps/payment/models.py:90
+msgid "Gateway Status"
+msgstr "وضعیت درگاه"
+
+#: apps/payment/models.py:95
+msgid "Gateway Response Code"
+msgstr "کد پاسخ درگاه"
+
+#: apps/payment/models.py:99
+msgid "Gateway Message"
+msgstr "پیام درگاه"
+
+#: apps/payment/models.py:105
+msgid "Metadata"
+msgstr "فراداده"
+
+#: apps/payment/models.py:111 apps/payment/models.py:156
+msgid "Note"
+msgstr "یادداشت"
+
+#: apps/payment/models.py:157
+msgid "Note for transaction"
+msgstr "یادداشت برای تراکنش"
+
+#: apps/payment/models.py:161
+msgid "Is Accepted"
+msgstr "تأیید شده است"
+
+#: apps/payment/models.py:178
+msgid "Transaction"
+msgstr "تراکنش"
+
+#: apps/payment/models.py:187
+msgid "Reject Transaction"
+msgstr "رد تراکنش"
+
+#: apps/payment/models.py:217
+msgid "Selected Gateway Is Deactivate"
+msgstr "درگاه انتخاب شده غیرفعال است"
+
+#: apps/payment/models.py:257
+msgid "Order Pay Request"
+msgstr "درخواست پرداخت سفارش"
+
+#: apps/payment/models.py:258
+msgid "Order Pay Requests"
+msgstr "درخواست‌های پرداخت سفارش"
+
+#: apps/payment/models.py:287
+msgid "Logo"
+msgstr "لوگو"
+
+#: apps/payment/models.py:307
+msgid "Vat"
+msgstr "مالیات بر ارزش افزوده"
+
+#: apps/payment/models.py:310
+msgid "Service"
+msgstr "سرویس"
+
+#: apps/payment/models.py:318
+msgid "Description On Payment Page For Users"
+msgstr "توضیحات در صفحه پرداخت برای کاربران"
+
+#: apps/payment/models.py:351
+msgid "Current Balance"
+msgstr "موجودی فعلی"
+
+#: apps/payment/models.py:353
+msgid "Current balance of the wallet"
+msgstr "موجودی فعلی کیف پول"
+
+#: apps/payment/models.py:358
+msgid "wallets"
+msgstr "کیف پول‌ها"
+
+#: apps/payment/models.py:408
+msgid "HTTP Method"
+msgstr "متد HTTP"
+
+#: apps/payment/models.py:409
+msgid "HTTP method used (GET, POST, etc.)"
+msgstr "متد HTTP استفاده شده (GET, POST و غیره)"
+
+#: apps/payment/models.py:413
+msgid "URL that was called"
+msgstr "URL فراخوانی شده"
+
+#: apps/payment/models.py:418
+msgid "Request Headers"
+msgstr "هدرهای درخواست"
+
+#: apps/payment/models.py:419
+msgid "Headers sent with the request"
+msgstr "هدرهای ارسال شده با درخواست"
+
+#: apps/payment/models.py:425
+msgid "Request Body"
+msgstr "بدنه درخواست"
+
+#: apps/payment/models.py:426
+msgid "Body sent with the request"
+msgstr "بدنه ارسال شده با درخواست"
+
+#: apps/payment/models.py:434
+msgid "Response Body"
+msgstr "بدنه پاسخ"
+
+#: apps/payment/models.py:435
+msgid "Response received from the gateway"
+msgstr "پاسخ دریافت شده از درگاه"
+
+#: apps/payment/models.py:441
+msgid "Status Code"
+msgstr "کد وضعیت"
+
+#: apps/payment/models.py:442
+msgid "HTTP status code received"
+msgstr "کد وضعیت HTTP دریافت شده"
+
+#: apps/payment/models.py:449
+msgid "Error Message"
+msgstr "پیام خطا"
+
+#: apps/payment/models.py:450
+msgid "Error message if any"
+msgstr "پیام خطا در صورت وجود"
+
+#: apps/payment/models.py:458
+msgid "Gateway Service"
+msgstr "سرویس درگاه"
+
+#: apps/payment/models.py:459
+msgid "Name of the payment gateway service"
+msgstr "نام سرویس درگاه پرداخت"
+
+#: apps/payment/models.py:465
+msgid "Transaction Reference"
+msgstr "مرجع تراکنش"
+
+#: apps/payment/models.py:466
+msgid "Reference ID of the related transaction"
+msgstr "شناسه مرجع تراکنش مرتبط"
+
+#: apps/payment/models.py:472
+msgid "User ID"
+msgstr "شناسه کاربر"
+
+#: apps/payment/models.py:473
+msgid "ID of the user making the payment"
+msgstr "شناسه کاربر انجام دهنده پرداخت"
+
+#: apps/payment/models.py:481
+msgid "Response Time"
+msgstr "زمان پاسخ"
+
+#: apps/payment/models.py:482
+msgid "Response time in seconds"
+msgstr "زمان پاسخ بر حسب ثانیه"
+
+#: apps/payment/models.py:489
+msgid "Is Successful"
+msgstr "موفق است"
+
+#: apps/payment/models.py:490
+msgid "Whether the request was successful"
+msgstr "آیا درخواست موفق بوده است"
+
+#: apps/payment/models.py:496
+msgid "Gateway Log"
+msgstr "لاگ درگاه"
+
+#: apps/payment/models.py:497
+msgid "Gateway Logs"
+msgstr "لاگ‌های درگاه"
+
+#: apps/payment/payment_services.py:76 apps/payment/payment_services.py:267
+#: apps/payment/payment_services.py:395
+msgid "Amount cannot be None."
+msgstr "مبلغ نمی‌تواند None باشد."
+
+#: apps/payment/payment_services.py:82
+#, python-format
+msgid "Automatic success for low-value order [%(arg1)s] with amount [%(arg2)s]"
+msgstr "موفقیت خودکار برای سفارش کم‌ارزش [%(arg1)s] با مبلغ [%(arg2)s]"
+
+#: apps/payment/payment_services.py:130
+msgid "Order automatically confirmed for low-value purchase"
+msgstr "سفارش به طور خودکار برای خرید کم‌ارزش تأیید شد"
+
+#: apps/payment/payment_services.py:206
+msgid "Invalid Merchant ID"
+msgstr "شناسه فروشنده نامعتبر"
+
+#: apps/payment/payment_services.py:207
+msgid "Amount is not valid"
+msgstr "مبلغ معتبر نیست"
+
+#: apps/payment/payment_services.py:208 apps/payment/payment_services.py:215
+msgid "Invalid callback URL"
+msgstr "URL بازگشت نامعتبر"
+
+#: apps/payment/payment_services.py:209 apps/payment/payment_services.py:213
+msgid "Invalid authority"
+msgstr "مرجع نامعتبر"
+
+#: apps/payment/payment_services.py:210
+msgid "Invalid request parameters"
+msgstr "پارامترهای درخواست نامعتبر"
+
+#: apps/payment/payment_services.py:211
+msgid "Invalid signature"
+msgstr "امضای نامعتبر"
+
+#: apps/payment/payment_services.py:212
+msgid "Invalid request"
+msgstr "درخواست نامعتبر"
+
+#: apps/payment/payment_services.py:214
+msgid "Invalid amount"
+msgstr "مبلغ نامعتبر"
+
+#: apps/payment/payment_services.py:231
+#, python-brace-format
+msgid "ZarinPal error code: {code}"
+msgstr "کد خطای زرین‌پال: {code}"
+
+#: apps/payment/payment_services.py:277
+#, python-format
+msgid "Pay Request [%(arg1)s] With Amount [%(arg2)s]"
+msgstr "درخواست پرداخت [%(arg1)s] با مبلغ [%(arg2)s]"
+
+#: apps/payment/payment_services.py:348
+#, python-brace-format
+msgid "ZarinPal payment request failed: {error}"
+msgstr "درخواست پرداخت زرین‌پال ناموفق بود: {error}"
+
+#: apps/payment/payment_services.py:501
+#, python-brace-format
+msgid "Verification failed: {error}"
+msgstr "تأیید ناموفق بود: {error}"
+
+#: apps/payment/payment_services.py:532
+msgid "Minimum Amount is 1,000"
+msgstr "حداقل مبلغ 1,000 است"
+
+#: apps/payment/payment_services.py:553 apps/payment/payment_services.py:559
+msgid "Payment service is invalid"
+msgstr "سرویس پرداخت نامعتبر است"
+
+#: apps/payment/views.py:79
+msgid "No order found pending confirmation for this user."
+msgstr "هیچ سفارشی در انتظار تأیید برای این کاربر یافت نشد."
+
+#: apps/payment/views.py:85
+msgid "This order is empty."
+msgstr "این سفارش خالی است."
+
+#: apps/payment/views.py:91
+msgid "Payment method not set for this order."
+msgstr "روش پرداخت برای این سفارش تنظیم نشده است."
+
+#: apps/payment/views.py:132
+msgid "Missing transaction ID"
+msgstr "شناسه تراکنش مفقود شده"
+
+#: apps/payment/views.py:138
+msgid "Invalid transaction ID"
+msgstr "شناسه تراکنش نامعتبر"
+
+#: apps/shop/admin.py:182
+msgid "Product Details"
+msgstr "جزئیات محصول"
+
+#: apps/shop/admin.py:242 apps/shop/models.py:103
+msgid "Digital"
+msgstr "دیجیتال"
+
+#: apps/shop/admin.py:247 apps/shop/models.py:102
+msgid "Physical"
+msgstr "فیزیکی"
+
+#: apps/shop/admin.py:397
+msgid "Download File Preview"
+msgstr "پیش‌نمایش فایل قابل دانلود"
+
+#: apps/shop/apps.py:8
+msgid "Shop"
+msgstr "فروشگاه"
+
+#: apps/shop/models.py:50
+msgid "Value discount cannot exceed the product price."
+msgstr "تخفیف ارزشی نمی‌تواند از قیمت محصول بیشتر باشد."
+
+#: apps/shop/models.py:59
+msgid "Product Discount"
+msgstr "تخفیف محصول"
+
+#: apps/shop/models.py:60
+msgid "Product Discounts"
+msgstr "تخفیف‌های محصول"
+
+#: apps/shop/models.py:140
+msgid "Download File"
+msgstr "دانلود فایل"
+
+#: apps/shop/serializers.py:364
+msgid "ID of the product to add/subtract from basket"
+msgstr "شناسه محصول برای افزودن/کاهش از سبد خرید"
+
+#: apps/shop/serializers.py:365
+msgid "Quantity to add/subtract (1-100)"
+msgstr "تعداد برای افزودن/کاهش (1-100)"
+
+#: apps/shop/serializers.py:377
+msgid "Product not found or not available."
+msgstr "محصول یافت نشد یا در دسترس نیست."
+
+#: apps/shop/serializers.py:381
+msgid "Product is not available for purchase."
+msgstr "محصول برای خرید در دسترس نیست."
+
+#: apps/shop/serializers.py:394
+msgid "Product not found."
+msgstr "محصول یافت نشد."
+
+#: apps/shop/serializers.py:421
+msgid ""
+"You already own this digital product. Digital products can only be purchased "
+"once."
+msgstr "شما قبلاً این محصول دیجیتال را دارید. محصولات دیجیتال فقط یک بار قابل خریداری هستند."
+
+#: apps/shop/serializers.py:426
+msgid "Digital products can only be added with quantity 1."
+msgstr "محصولات دیجیتال فقط با تعداد 1 قابل افزودن هستند."
+
+#: apps/shop/serializers.py:431 apps/shop/serializers.py:466
+#: apps/shop/views.py:388
+msgid "Product is not in your basket."
+msgstr "محصول در سبد خرید شما نیست."
+
+#: apps/shop/serializers.py:435
+#, python-brace-format
+msgid ""
+"Cannot subtract {requested} items. You only have {available} in your basket."
+msgstr "امکان کاهش {requested} عدد وجود ندارد. شما فقط {available} عدد در سبد خرید خود دارید."
+
+#: apps/shop/serializers.py:446 apps/shop/views.py:413
+msgid ""
+"This digital product is already in your basket. Digital products can only be "
+"purchased once."
+msgstr "این محصول دیجیتال قبلاً در سبد خرید شما وجود دارد. محصولات دیجیتال فقط یک بار قابل خریداری هستند."
+
+#: apps/shop/serializers.py:455
+#, python-brace-format
+msgid ""
+"Adding this quantity would exceed available stock. You already have "
+"{existing} in your basket."
+msgstr "افزودن این تعداد از موجودی انبار بیشتر خواهد شد. شما قبلاً {existing} عدد در سبد خرید خود دارید."
+
+#: apps/shop/serializers.py:462
+#, python-brace-format
+msgid "Insufficient stock. Only {available} items available."
+msgstr "موجودی ناکافی. فقط {available} عدد موجود است."
+
+#: apps/shop/views.py:427
+#, python-brace-format
+msgid ""
+"Cannot add more items. You already have {existing} in your basket, and only "
+"{available} are available in stock."
+msgstr "امکان افزودن موارد بیشتر وجود ندارد. شما قبلاً {existing} عدد در سبد خرید خود دارید و فقط {available} عدد در انبار موجود است."
+
+#: apps/shop/views.py:462
+#, python-brace-format
+msgid "Product successfully {action} from basket."
+msgstr "محصول با موفقیت {action} از سبد خرید."
+
+#: core/admin.py:33
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/admin.py:83
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/admin.py:106
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/admin.py:123
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/admin.py:150
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/admin.py:167
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/admin/dropdown_filters.py:28
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/admin/dropdown_filters.py:61
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/admin/dropdown_filters.py:90
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/admin/mixins.py:138
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/admin/text_filters.py:29
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/admin/text_filters.py:60
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/templates/unfold/filters/filters_date_range.html:5
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/templates/unfold/filters/filters_datetime_range.html:5
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/templates/unfold/filters/filters_numeric_range.html:5
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/templates/unfold/filters/filters_numeric_single.html:5
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/templates/unfold/filters/filters_numeric_slider.html:7
+#, python-format
+msgid "By %(filter_title)s"
+msgstr "بر اساس %(filter_title)s"
+
+#: core/models.py:17
+msgid "Created At"
+msgstr "تاریخ ایجاد"
+
+#: core/models.py:41
+msgid "view count"
+msgstr "تعداد بازدید"
+
+#: core/templatetags/group_translations.py:13
+msgid "Teacher"
+msgstr "مدرس"
+
+#: core/templatetags/group_translations.py:14
+msgid "Writer"
+msgstr "نویسنده"
+
+#: core/templatetags/group_translations.py:15
+msgid "Admin"
+msgstr "مدیر"
+
+#: templates/admin/blog/post/change_list.html:5
+msgid "پست ها"
+msgstr ""
+
+#: templates/admin/filter.html:5
+#: venv/lib/python3.12/site-packages/dal_admin_filters/templates/dal_admin_filters/autocomplete-filter.html:3
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/filter.html:5
+#, python-format
+msgid " By %(filter_title)s "
+msgstr " بر اساس %(filter_title)s "
+
+#: templates/admin/order/order/change_list.html:5
+msgid "سفارشات"
+msgstr ""
+
+#: templates/filebrowser/createdir.html:28 templates/filebrowser/detail.html:45
+msgid "Please correct the following errors."
+msgstr "لطفاً خطاهای زیر را اصلاح کنید."
+
+#: templates/filebrowser/createdir.html:40
+msgid ""
+"The Name will be normalized by converting or stripping all non-standard "
+"characters."
+msgstr "نام با تبدیل یا حذف تمام کاراکترهای غیراستاندارد نرمال خواهد شد."
+
+#: templates/filebrowser/createdir.html:43
+msgid ""
+"The Name will be converted to lowercase. Spaces will be replaced with "
+"underscores."
+msgstr "نام به حروف کوچک تبدیل خواهد شد. فاصله‌ها با زیرخط جایگزین خواهند شد."
+
+#: templates/filebrowser/createdir.html:51
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/export.html:79
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/import_form.html:21
+msgid "Submit"
+msgstr "ارسال"
+
+#: templates/filebrowser/custom_field.html:29
+#: templates/filebrowser/custom_upload_field.html:6
+msgid "File not found"
+msgstr "فایل یافت نشد"
+
+#: templates/filebrowser/custom_upload_field.html:41
+#: templates/filebrowser/upload.html:389
+msgid "Upload a file"
+msgstr "آپلود فایل"
+
+#: templates/filebrowser/delete_confirm.html:15
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/delete_confirmation.html:69
+#, python-format
+msgid ""
+"Are you sure you want to delete the %(object_name)s \"%(escaped_object)s\"? "
+"All of the following related items will be deleted:"
+msgstr "آیا مطمئن هستید که می‌خواهید %(object_name)s \"%(escaped_object)s\" را حذف کنید؟ تمام موارد مرتبط زیر حذف خواهند شد:"
+
+#: templates/filebrowser/delete_confirm.html:30
+#, python-format
+msgid "... and %(escaped_object)s more Files."
+msgstr "... و %(escaped_object)s فایل دیگر."
+
+#: templates/filebrowser/delete_confirm.html:37
+msgid "Yes, I'm sure"
+msgstr "بله، مطمئنم"
+
+#: templates/filebrowser/detail.html:57
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_detail.html:52
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/unfold/guardian/group_form.html:51
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/unfold/guardian/user_form.html:51
+msgid "Edit"
+msgstr "ویرایش"
+
+#: templates/filebrowser/detail.html:69
+msgid "Folder Information"
+msgstr "اطلاعات پوشه"
+
+#: templates/filebrowser/detail.html:72 templates/filebrowser/detail.html:101
+#: templates/filebrowser/include/tableheader.html:88
+#: templates/filebrowser/include/tableheader.html:94
+#: venv/lib/python3.12/site-packages/unfold/widgets.py:534
+msgid "Date"
+msgstr "تاریخ"
+
+#: templates/filebrowser/detail.html:82
+msgid "File Information"
+msgstr "اطلاعات فایل"
+
+#: templates/filebrowser/detail.html:93
+msgid "Filesize"
+msgstr "اندازه فایل"
+
+#: templates/filebrowser/detail.html:110
+#: templates/filebrowser/include/tableheader.html:72
+#: templates/filebrowser/include/tableheader.html:78
+msgid "Size"
+msgstr "اندازه"
+
+#: templates/filebrowser/detail.html:121
+msgid "Image Versions"
+msgstr "نسخه‌های تصویر"
+
+#: templates/filebrowser/detail.html:125
+#: templates/filebrowser/include/tableheader.html:31
+msgid "Thumbnail"
+msgstr "بندانگشتی"
+
+#: templates/filebrowser/detail.html:126
+#: templates/filebrowser/include/filelisting.html:147
+msgid "View Image"
+msgstr "مشاهده تصویر"
+
+#: templates/filebrowser/detail.html:146
+#: venv/lib/python3.12/site-packages/django/forms/formsets.py:499
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_confirm_delete.html:13
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_detail.html:53
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/authorized-token-delete.html:7
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/import_preview.html:26
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/submit_line.html:62
+msgid "Delete"
+msgstr "حذف"
+
+#: templates/filebrowser/detail.html:149
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/submit_line.html:29
+msgid "Save and continue editing"
+msgstr "ذخیره و ادامه ویرایش"
+
+#: templates/filebrowser/include/breadcrumbs.html:11
+#: templates/filebrowser/include/breadcrumbs.html:47
+#: templates/filebrowser/include/breadcrumbs.html:54
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/admin/guardian/model/obj_perms_manage.html:10
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/admin/guardian/model/obj_perms_manage_group.html:13
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/admin/guardian/model/obj_perms_manage_user.html:14
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/export.html:17
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/import.html:28
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_form.html:11
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/app_index.html:15
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/auth/user/change_password.html:13
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/base.html:23
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/change_form.html:18
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/change_list.html:31
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/delete_confirmation.html:17
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/delete_selected_confirmation.html:17
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/object_history.html:9
+#: venv/lib/python3.12/site-packages/unfold/templates/registration/password_change_done.html:12
+#: venv/lib/python3.12/site-packages/unfold/templates/registration/password_change_form.html:12
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/site_icon.html:7
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/site_icon.html:9
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/site_icon.html:11
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/site_logo.html:5
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/site_logo.html:7
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/site_logo.html:9
+msgid "Home"
+msgstr "خانه"
+
+#: templates/filebrowser/include/filelisting.html:20
+#: templates/filebrowser/include/filelisting.html:55
+#: templates/filebrowser/include/filelisting.html:89
+msgid "Versions"
+msgstr "نسخه‌ها"
+
+#: templates/filebrowser/include/filelisting.html:38
+#: templates/filebrowser/include/filelisting.html:73
+#: templates/filebrowser/include/filelisting.html:107
+msgid "Select"
+msgstr "انتخاب"
+
+#: templates/filebrowser/include/filter.html:3
+msgid "Filter"
+msgstr "فیلتر"
+
+#: templates/filebrowser/include/filter.html:5
+msgid "By Date"
+msgstr "بر اساس تاریخ"
+
+#: templates/filebrowser/include/filter.html:8
+msgid "Any Date"
+msgstr "هر تاریخی"
+
+#: templates/filebrowser/include/filter.html:10
+msgid "Today"
+msgstr "امروز"
+
+#: templates/filebrowser/include/filter.html:12
+msgid "Past 7 days"
+msgstr "7 روز گذشته"
+
+#: templates/filebrowser/include/filter.html:14
+msgid "This Month"
+msgstr "این ماه"
+
+#: templates/filebrowser/include/filter.html:16
+msgid "This year"
+msgstr "امسال"
+
+#: templates/filebrowser/include/filter.html:19
+msgid "By Type"
+msgstr "بر اساس نوع"
+
+#: templates/filebrowser/include/filter.html:22
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/admin.py:59
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/admin.py:117
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/admin/dropdown_filters.py:22
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/admin/mixins.py:43
+msgid "All"
+msgstr "همه"
+
+#: templates/filebrowser/include/filter.html:24
+#: templates/filebrowser/include/tableheader.html:55
+#: templates/filebrowser/include/tableheader.html:61
+msgid "Folder"
+msgstr "پوشه"
+
+#: templates/filebrowser/include/paginator.html:17
+msgid "total"
+msgstr "کل"
+
+#: templates/filebrowser/include/paginator.html:18
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/pagination.html:31
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/welcomemsg.html:28
+msgid "Show all"
+msgstr "نمایش همه"
+
+#: templates/filebrowser/include/tableheader.html:17
+#: templates/filebrowser/include/tableheader.html:38
+#: templates/filebrowser/include/tableheader.html:53
+#: templates/filebrowser/include/tableheader.html:70
+#: templates/filebrowser/include/tableheader.html:86
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/change_list_results.html:42
+msgid "Toggle sorting"
+msgstr "تغییر مرتب‌سازی"
+
+#: templates/filebrowser/include/tableheader.html:40
+#: templates/filebrowser/include/tableheader.html:45
+msgid "Filename"
+msgstr "نام فایل"
+
+#: templates/filebrowser/include/toolbar.html:6
+msgid "Results"
+msgstr "نتایج"
+
+#: templates/filebrowser/include/toolbar.html:8
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/welcomemsg.html:28
+#, python-format
+msgid "%(counter)s result"
+msgid_plural "%(counter)s results"
+msgstr[0] "%(counter)s نتیجه"
+msgstr[1] "%(counter)s نتیجه"
+
+#: templates/filebrowser/include/toolbar.html:9
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/welcomemsg.html:28
+#, python-format
+msgid "%(full_result_count)s total"
+msgstr "مجموع %(full_result_count)s"
+
+#: templates/filebrowser/include/toolbar.html:16
+#: templates/filebrowser/index.html:591 templates/filebrowser/index.html:594
+msgid "Search"
+msgstr "جستجو"
+
+#: templates/filebrowser/index.html:575
+msgid "New Folder"
+msgstr "پوشه جدید"
+
+#: templates/filebrowser/index.html:576
+msgid "Upload"
+msgstr "آپلود"
+
+#: templates/filebrowser/index.html:593
+msgid "Search files and folders..."
+msgstr "جستجوی فایل‌ها و پوشه‌ها..."
+
+#: templates/filebrowser/upload.html:388
+msgid "Drop files here to upload"
+msgstr "فایل‌ها را برای آپلود اینجا رها کنید"
+
+#: templates/filebrowser/upload.html:397
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_confirm_delete.html:12
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/authorize.html:29
+msgid "Cancel"
+msgstr "لغو"
+
+#: templates/filebrowser/upload.html:414
+#, python-brace-format
+msgid "{file} has invalid extension. Only {extensions} are allowed."
+msgstr "{file} پسوند نامعتبر دارد. فقط {extensions} مجاز هستند."
+
+#: templates/filebrowser/upload.html:415
+#, python-brace-format
+msgid "{file} is too large, maximum file size is {sizeLimit}."
+msgstr "{file} بسیار بزرگ است، حداکثر اندازه فایل {sizeLimit} است."
+
+#: templates/filebrowser/upload.html:416
+#, python-brace-format
+msgid "{file} is too small, minimum file size is {minSizeLimit}."
+msgstr "{file} بسیار کوچک است، حداقل اندازه فایل {minSizeLimit} است."
+
+#: templates/filebrowser/upload.html:417
+#, python-brace-format
+msgid "{file} is empty, please select files again without it."
+msgstr "{file} خالی است، لطفاً فایل‌ها را بدون آن دوباره انتخاب کنید."
+
+#: templates/filebrowser/upload.html:418
+msgid ""
+"The files are being uploaded, if you leave now the upload will be cancelled."
+msgstr "فایل‌ها در حال آپلود هستند، اگر اکنون صفحه را ترک کنید آپلود لغو خواهد شد."
+
+#: templates/filebrowser/upload.html:440
+msgid "Uploaded successfully"
+msgstr "با موفقیت آپلود شد"
+
+#: templates/filebrowser/upload.html:486
+msgid "Upload Files"
+msgstr "آپلود فایل‌ها"
+
+#: templates/filebrowser/upload.html:493
+msgid "Allowed File Types"
+msgstr "انواع فایل مجاز"
+
+#: templates/filebrowser/upload.html:496
+msgid "Images"
+msgstr "تصاویر"
+
+#: templates/filebrowser/upload.html:500
+msgid "Documents"
+msgstr "اسناد"
+
+#: templates/filebrowser/upload.html:504
+msgid "Videos"
+msgstr "ویدیوها"
+
+#: templates/filebrowser/upload.html:508
+msgid "Audio"
+msgstr "صدا"
+
+#: templates/filebrowser/upload.html:514
+msgid "Maximum file size"
+msgstr "حداکثر اندازه فایل"
+
+#: templates/filebrowser/upload.html:518
+msgid ""
+"Note: File names will be converted to lowercase and spaces will be replaced "
+"with underscores."
+msgstr "توجه: نام فایل‌ها به حروف کوچک تبدیل شده و فاصله‌ها با زیرخط جایگزین خواهند شد."
+
+#: templates/unfold/helpers/actions_row.html:4
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/actions_row.html:4
+msgid "More actions"
+msgstr "اقدامات بیشتر"
+
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:434
+msgid "open('foo"
+msgstr ""
+
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:438
+msgid "open(\"foo"
+msgstr ""
+
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:442
+#, python-format
+msgid "%ls foo"
+msgstr ""
+
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:604
+msgid "a[0]."
+msgstr ""
+
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:611
+msgid "a[0].r"
+msgstr ""
+
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:619
+msgid "a[0].from_"
+msgstr "a[0].از_"
+
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:626
+msgid "assert str.star"
+msgstr "assert str.ستاره"
+
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:633
+msgid "d['a b'].str"
+msgstr "d['a b'].str"
+
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:640
+msgid "a.app"
+msgstr "a.برنامه"
+
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:1600
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:1622
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:1625
+msgid "do not suppress"
+msgstr "سرکوب نکنید"
+
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:1601
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:1613
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:1616
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:1619
+msgid "suppress all"
+msgstr "سرکوب همه"
+
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:1602
+msgid "suppress all but a"
+msgstr "سرکوب همه به جز a"
+
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:1603
+msgid "suppress all but c"
+msgstr "سرکوب همه به جز c"
+
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:1651
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:1654
+msgid "---"
+msgstr "---"
+
+#: venv/lib/python3.12/site-packages/IPython/core/tests/test_completer.py:1657
+msgid "--"
+msgstr "--"
+
+#: venv/lib/python3.12/site-packages/auditlog/admin.py:36
+#: venv/lib/python3.12/site-packages/auditlog/mixins.py:57
+#: venv/lib/python3.12/site-packages/auditlog/mixins.py:69
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_list.html:36
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_list.html:82
+msgid "Changes"
+msgstr "تغییرات"
+
+#: venv/lib/python3.12/site-packages/auditlog/apps.py:7
+msgid "Audit log"
+msgstr "لاگ حسابرسی"
+
+#: venv/lib/python3.12/site-packages/auditlog/filters.py:6
+msgid "Resource Type"
+msgstr "نوع منبع"
+
+#: venv/lib/python3.12/site-packages/auditlog/filters.py:21
+#: venv/lib/python3.12/site-packages/auditlog/models.py:371
+msgid "Correlation ID"
+msgstr "شناسه همبستگی"
+
+#: venv/lib/python3.12/site-packages/auditlog/mixins.py:22
+msgid "Click to filter by records with this correlation id"
+msgstr "برای فیلتر بر اساس رکوردهای دارای این شناسه همبستگی کلیک کنید"
+
+#: venv/lib/python3.12/site-packages/auditlog/mixins.py:43
+msgid "Resource"
+msgstr "منبع"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:333
+msgid "create"
+msgstr "ایجاد"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:334
+msgid "update"
+msgstr "به‌روزرسانی"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:335
+msgid "delete"
+msgstr "حذف"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:336
+msgid "access"
+msgstr "دسترسی"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:343
+msgid "content type"
+msgstr "نوع محتوا"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:346
+msgid "object pk"
+msgstr "کلید اصلی شیء"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:349
+msgid "object id"
+msgstr "شناسه شیء"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:351
+msgid "object representation"
+msgstr "نمایش شیء"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:354
+msgid "action"
+msgstr "عملیات"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:356
+#: venv/lib/python3.12/site-packages/auditlog/models.py:357
+msgid "change message"
+msgstr "پیام تغییر"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:364
+msgid "actor"
+msgstr "کنشگر"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:374
+msgid "remote address"
+msgstr "آدرس راه‌دور"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:377
+msgid "remote port"
+msgstr "پورت راه‌دور"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:382
+msgid "timestamp"
+msgstr "مهر زمانی"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:385
+msgid "additional data"
+msgstr "داده‌های اضافی"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:388
+msgid "actor email"
+msgstr "ایمیل کنشگر"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:396
+msgid "log entry"
+msgstr "ورود لاگ"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:397
+msgid "log entries"
+msgstr "ورودی‌های لاگ"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:401
+msgid "Created {repr:s}"
+msgstr "ایجاد شده {repr:s}"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:403
+msgid "Updated {repr:s}"
+msgstr "به‌روزرسانی شده {repr:s}"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:405
+msgid "Deleted {repr:s}"
+msgstr "حذف شده {repr:s}"
+
+#: venv/lib/python3.12/site-packages/auditlog/models.py:407
+msgid "Logged {repr:s}"
+msgstr "ثبت شده {repr:s}"
+
+#: venv/lib/python3.12/site-packages/ckeditor_uploader/forms.py:6
+msgid "Search files"
+msgstr "جستجوی فایل‌ها"
+
+#: venv/lib/python3.12/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:5
+msgid "Select an image to embed"
+msgstr "انتخاب تصویر برای جاسازی"
+
+#: venv/lib/python3.12/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:27
+msgid "Browse for the image you want, then click 'Embed Image' to continue..."
+msgstr "تصویر مورد نظر خود را مرور کنید، سپس برای ادامه روی 'جاسازی تصویر' کلیک کنید..."
+
+#: venv/lib/python3.12/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:29
+msgid ""
+"No images found. Upload images using the 'Image Button' dialog's 'Upload' "
+"tab."
+msgstr "هیچ تصویری یافت نشد. تصاویر را با استفاده از تب 'آپلود' در دیالوگ 'دکمه تصویر' آپلود کنید."
+
+#: venv/lib/python3.12/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:50
+msgid "Images in: "
+msgstr "تصاویر در: "
+
+#: venv/lib/python3.12/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:62
+#: venv/lib/python3.12/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:80
+msgid "Embed Image"
+msgstr "جاسازی تصویر"
+
+#: venv/lib/python3.12/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:146
+msgid "Play Slideshow"
+msgstr "پخش نمایش اسلایدی"
+
+#: venv/lib/python3.12/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:147
+msgid "Pause Slideshow"
+msgstr "توقف نمایش اسلایدی"
+
+#: venv/lib/python3.12/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:148
+msgid "&lsaquo; Previous Photo"
+msgstr "&lsaquo; تصویر قبلی"
+
+#: venv/lib/python3.12/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:149
+msgid "Next Photo &rsaquo;"
+msgstr "تصویر بعدی &rsaquo;"
+
+#: venv/lib/python3.12/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:150
+msgid "Next &rsaquo;"
+msgstr "بعدی &rsaquo;"
+
+#: venv/lib/python3.12/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:151
+msgid "&lsaquo; Prev"
+msgstr "&lsaquo; قبلی"
+
+#: venv/lib/python3.12/site-packages/click/_termui_impl.py:518
+#, python-brace-format
+msgid "{editor}: Editing failed"
+msgstr "{editor}: ویرایش ناموفق بود"
+
+#: venv/lib/python3.12/site-packages/click/_termui_impl.py:522
+#, python-brace-format
+msgid "{editor}: Editing failed: {e}"
+msgstr "{editor}: ویرایش ناموفق بود: {e}"
+
+#: venv/lib/python3.12/site-packages/click/core.py:1120
+msgid "Aborted!"
+msgstr "لغو شد!"
+
+#: venv/lib/python3.12/site-packages/click/core.py:1309
+#: venv/lib/python3.12/site-packages/click/decorators.py:559
+msgid "Show this message and exit."
+msgstr "نمایش این پیام و خروج."
+
+#: venv/lib/python3.12/site-packages/click/core.py:1340
+#: venv/lib/python3.12/site-packages/click/core.py:1370
+#, python-brace-format
+msgid "(Deprecated) {text}"
+msgstr "(منسوخ شده) {text}"
+
+#: venv/lib/python3.12/site-packages/click/core.py:1387
+msgid "Options"
+msgstr "گزینه‌ها"
+
+#: venv/lib/python3.12/site-packages/click/core.py:1413
+#, python-brace-format
+msgid "Got unexpected extra argument ({args})"
+msgid_plural "Got unexpected extra arguments ({args})"
+msgstr[0] "آرگومان اضافی غیرمنتظره دریافت شد ({args})"
+msgstr[1] "آرگومان‌های اضافی غیرمنتظره دریافت شد ({args})"
+
+#: venv/lib/python3.12/site-packages/click/core.py:1429
+msgid "DeprecationWarning: The command {name!r} is deprecated."
+msgstr "هشدار منسوخ‌شدگی: دستور {name!r} منسوخ شده است."
+
+#: venv/lib/python3.12/site-packages/click/core.py:1636
+msgid "Commands"
+msgstr "دستورات"
+
+#: venv/lib/python3.12/site-packages/click/core.py:1668
+msgid "Missing command."
+msgstr "دستور یافت نشد."
+
+#: venv/lib/python3.12/site-packages/click/core.py:1746
+msgid "No such command {name!r}."
+msgstr "چنین دستوری وجود ندارد {name!r}."
+
+#: venv/lib/python3.12/site-packages/click/core.py:2310
+msgid "Value must be an iterable."
+msgstr "مقدار باید قابل تکرار باشد."
+
+#: venv/lib/python3.12/site-packages/click/core.py:2331
+#, python-brace-format
+msgid "Takes {nargs} values but 1 was given."
+msgid_plural "Takes {nargs} values but {len} were given."
+msgstr[0] "{nargs} مقدار نیاز دارد اما 1 مقدار داده شده است."
+msgstr[1] "{nargs} مقدار نیاز دارد اما {len} مقدار داده شده است."
+
+#: venv/lib/python3.12/site-packages/click/core.py:2778
+#, python-brace-format
+msgid "env var: {var}"
+msgstr "متغیر محیطی: {var}"
+
+#: venv/lib/python3.12/site-packages/click/core.py:2808
+msgid "(dynamic)"
+msgstr "(پویا)"
+
+#: venv/lib/python3.12/site-packages/click/core.py:2821
+#, python-brace-format
+msgid "default: {default}"
+msgstr "پیش‌فرض: {default}"
+
+#: venv/lib/python3.12/site-packages/click/core.py:2834
+msgid "required"
+msgstr "الزامی"
+
+#: venv/lib/python3.12/site-packages/click/decorators.py:465
+#, python-format
+msgid "%(prog)s, version %(version)s"
+msgstr "%(prog)s، نسخه %(version)s"
+
+#: venv/lib/python3.12/site-packages/click/decorators.py:528
+msgid "Show the version and exit."
+msgstr "نمایش نسخه و خروج."
+
+#: venv/lib/python3.12/site-packages/click/exceptions.py:44
+#: venv/lib/python3.12/site-packages/click/exceptions.py:80
+#, python-brace-format
+msgid "Error: {message}"
+msgstr "خطا: {message}"
+
+#: venv/lib/python3.12/site-packages/click/exceptions.py:72
+#, python-brace-format
+msgid "Try '{command} {option}' for help."
+msgstr "برای راهنما '{command} {option}' را امتحان کنید."
+
+#: venv/lib/python3.12/site-packages/click/exceptions.py:121
+#, python-brace-format
+msgid "Invalid value: {message}"
+msgstr "مقدار نامعتبر: {message}"
+
+#: venv/lib/python3.12/site-packages/click/exceptions.py:123
+#, python-brace-format
+msgid "Invalid value for {param_hint}: {message}"
+msgstr "مقدار نامعتبر برای {param_hint}: {message}"
+
+#: venv/lib/python3.12/site-packages/click/exceptions.py:179
+msgid "Missing argument"
+msgstr "آرگومان مفقود"
+
+#: venv/lib/python3.12/site-packages/click/exceptions.py:181
+msgid "Missing option"
+msgstr "گزینه مفقود"
+
+#: venv/lib/python3.12/site-packages/click/exceptions.py:183
+msgid "Missing parameter"
+msgstr "پارامتر مفقود"
+
+#: venv/lib/python3.12/site-packages/click/exceptions.py:185
+#, python-brace-format
+msgid "Missing {param_type}"
+msgstr "{param_type} مفقود"
+
+#: venv/lib/python3.12/site-packages/click/exceptions.py:192
+#, python-brace-format
+msgid "Missing parameter: {param_name}"
+msgstr "پارامتر مفقود: {param_name}"
+
+#: venv/lib/python3.12/site-packages/click/exceptions.py:212
+#, python-brace-format
+msgid "No such option: {name}"
+msgstr "چنین گزینه‌ای وجود ندارد: {name}"
+
+#: venv/lib/python3.12/site-packages/click/exceptions.py:224
+msgid "Did you mean {possibility}?"
+msgid_plural "(Possible options: {possibilities})"
+msgstr[0] "آیا منظور شما {possibility} بود؟"
+msgstr[1] "(گزینه‌های ممکن: {possibilities})"
+
+#: venv/lib/python3.12/site-packages/click/exceptions.py:262
+msgid "unknown error"
+msgstr "خطای ناشناخته"
+
+#: venv/lib/python3.12/site-packages/click/exceptions.py:269
+msgid "Could not open file {filename!r}: {message}"
+msgstr "امکان باز کردن فایل {filename!r} وجود ندارد: {message}"
+
+#: venv/lib/python3.12/site-packages/click/parser.py:231
+msgid "Argument {name!r} takes {nargs} values."
+msgstr "آرگومان {name!r} {nargs} مقدار می‌پذیرد."
+
+#: venv/lib/python3.12/site-packages/click/parser.py:413
+msgid "Option {name!r} does not take a value."
+msgstr "گزینه {name!r} مقداری نمی‌پذیرد."
+
+#: venv/lib/python3.12/site-packages/click/parser.py:474
+msgid "Option {name!r} requires an argument."
+msgid_plural "Option {name!r} requires {nargs} arguments."
+msgstr[0] "گزینه {name!r} به یک آرگومان نیاز دارد."
+msgstr[1] "گزینه {name!r} به {nargs} آرگومان نیاز دارد."
+
+#: venv/lib/python3.12/site-packages/click/shell_completion.py:319
+msgid "Shell completion is not supported for Bash versions older than 4.4."
+msgstr "تکمیل خودکار شل برای نسخه‌های قدیمی‌تر از 4.4 Bash پشتیبانی نمی‌شود."
+
+#: venv/lib/python3.12/site-packages/click/shell_completion.py:326
+msgid "Couldn't detect Bash version, shell completion is not supported."
+msgstr "نسخه Bash قابل تشخیص نیست، تکمیل خودکار شل پشتیبانی نمی‌شود."
+
+#: venv/lib/python3.12/site-packages/click/termui.py:158
+msgid "Repeat for confirmation"
+msgstr "برای تأیید تکرار کنید"
+
+#: venv/lib/python3.12/site-packages/click/termui.py:174
+msgid "Error: The value you entered was invalid."
+msgstr "خطا: مقدار وارد شده نامعتبر است."
+
+#: venv/lib/python3.12/site-packages/click/termui.py:176
+#, python-brace-format
+msgid "Error: {e.message}"
+msgstr "خطا: {e.message}"
+
+#: venv/lib/python3.12/site-packages/click/termui.py:187
+msgid "Error: The two entered values do not match."
+msgstr "خطا: دو مقدار وارد شده مطابقت ندارند."
+
+#: venv/lib/python3.12/site-packages/click/termui.py:243
+msgid "Error: invalid input"
+msgstr "خطا: ورودی نامعتبر"
+
+#: venv/lib/python3.12/site-packages/click/termui.py:773
+msgid "Press any key to continue..."
+msgstr "برای ادامه کلیدی را فشار دهید..."
+
+#: venv/lib/python3.12/site-packages/click/types.py:266
+#, python-brace-format
+msgid ""
+"Choose from:\n"
+"\t{choices}"
+msgstr ""
+"از بین موارد زیر انتخاب کنید:\n"
+"\t{choices}"
+
+#: venv/lib/python3.12/site-packages/click/types.py:298
+msgid "{value!r} is not {choice}."
+msgid_plural "{value!r} is not one of {choices}."
+msgstr[0] "{value!r} {choice} نیست."
+msgstr[1] "{value!r} یکی از {choices} نیست."
+
+#: venv/lib/python3.12/site-packages/click/types.py:392
+msgid "{value!r} does not match the format {format}."
+msgid_plural "{value!r} does not match the formats {formats}."
+msgstr[0] "{value!r} با فرمت {format} مطابقت ندارد."
+msgstr[1] "{value!r} با فرمت‌های {formats} مطابقت ندارد."
+
+#: venv/lib/python3.12/site-packages/click/types.py:414
+msgid "{value!r} is not a valid {number_type}."
+msgstr "{value!r} یک {number_type} معتبر نیست."
+
+#: venv/lib/python3.12/site-packages/click/types.py:470
+#, python-brace-format
+msgid "{value} is not in the range {range}."
+msgstr "{value} در محدوده {range} نیست."
+
+#: venv/lib/python3.12/site-packages/click/types.py:611
+msgid "{value!r} is not a valid boolean."
+msgstr "{value!r} یک مقدار بولی معتبر نیست."
+
+#: venv/lib/python3.12/site-packages/click/types.py:635
+msgid "{value!r} is not a valid UUID."
+msgstr "{value!r} یک UUID معتبر نیست."
+
+#: venv/lib/python3.12/site-packages/click/types.py:822
+msgid "file"
+msgstr "فایل"
+
+#: venv/lib/python3.12/site-packages/click/types.py:824
+msgid "directory"
+msgstr "پوشه"
+
+#: venv/lib/python3.12/site-packages/click/types.py:826
+msgid "path"
+msgstr "مسیر"
+
+#: venv/lib/python3.12/site-packages/click/types.py:877
+msgid "{name} {filename!r} does not exist."
+msgstr "{name} {filename!r} وجود ندارد."
+
+#: venv/lib/python3.12/site-packages/click/types.py:886
+msgid "{name} {filename!r} is a file."
+msgstr "{name} {filename!r} یک فایل است."
+
+#: venv/lib/python3.12/site-packages/click/types.py:894
+#, python-brace-format
+msgid "{name} '{filename}' is a directory."
+msgstr "{name} '{filename}' یک پوشه است."
+
+#: venv/lib/python3.12/site-packages/click/types.py:903
+msgid "{name} {filename!r} is not readable."
+msgstr "{name} {filename!r} قابل خواندن نیست."
+
+#: venv/lib/python3.12/site-packages/click/types.py:912
+msgid "{name} {filename!r} is not writable."
+msgstr "{name} {filename!r} قابل نوشتن نیست."
+
+#: venv/lib/python3.12/site-packages/click/types.py:921
+msgid "{name} {filename!r} is not executable."
+msgstr "{name} {filename!r} قابل اجرا نیست."
+
+#: venv/lib/python3.12/site-packages/click/types.py:988
+#, python-brace-format
+msgid "{len_type} values are required, but {len_value} was given."
+msgid_plural "{len_type} values are required, but {len_value} were given."
+msgstr[0] "{len_type} مقدار نیاز است، اما {len_value} مقدار داده شده است."
+msgstr[1] "{len_type} مقدار نیاز است، اما {len_value} مقدار داده شده است."
+
+#: venv/lib/python3.12/site-packages/django/contrib/messages/apps.py:16
+msgid "Messages"
+msgstr "پیام‌ها"
+
+#: venv/lib/python3.12/site-packages/django/contrib/sitemaps/apps.py:8
+msgid "Site Maps"
+msgstr "نقشه‌های سایت"
+
+#: venv/lib/python3.12/site-packages/django/contrib/staticfiles/apps.py:9
+msgid "Static Files"
+msgstr "فایل‌های استاتیک"
+
+#: venv/lib/python3.12/site-packages/django/contrib/syndication/apps.py:7
+msgid "Syndication"
+msgstr "سندیکاسیون"
+
+#. Translators: String used to replace omitted page numbers in elided page
+#. range generated by paginators, e.g. [1, 2, '…', 5, 6, 7, '…', 9, 10].
+#: venv/lib/python3.12/site-packages/django/core/paginator.py:30
+msgid "…"
+msgstr "…"
+
+#: venv/lib/python3.12/site-packages/django/core/paginator.py:32
+msgid "That page number is not an integer"
+msgstr "شماره صفحه یک عدد صحیح نیست"
+
+#: venv/lib/python3.12/site-packages/django/core/paginator.py:33
+msgid "That page number is less than 1"
+msgstr "شماره صفحه کمتر از 1 است"
+
+#: venv/lib/python3.12/site-packages/django/core/paginator.py:34
+msgid "That page contains no results"
+msgstr "این صفحه حاوی هیچ نتیجه‌ای نیست"
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:22
+msgid "Enter a valid value."
+msgstr "یک مقدار معتبر وارد کنید."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:104
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:760
+msgid "Enter a valid URL."
+msgstr "یک URL معتبر وارد کنید."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:165
+msgid "Enter a valid integer."
+msgstr "یک عدد صحیح معتبر وارد کنید."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:176
+msgid "Enter a valid email address."
+msgstr "یک آدرس ایمیل معتبر وارد کنید."
+
+#. Translators: "letters" means latin letters: a-z and A-Z.
+#: venv/lib/python3.12/site-packages/django/core/validators.py:259
+msgid ""
+"Enter a valid “slug” consisting of letters, numbers, underscores or hyphens."
+msgstr "یک «slug» معتبر متشکل از حروف، اعداد، زیرخط یا خط تیره وارد کنید."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:267
+msgid ""
+"Enter a valid “slug” consisting of Unicode letters, numbers, underscores, or "
+"hyphens."
+msgstr "یک «slug» معتبر متشکل از حروف یونیکد، اعداد، زیرخط یا خط تیره وارد کنید."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:279
+#: venv/lib/python3.12/site-packages/django/core/validators.py:306
+msgid "Enter a valid IPv4 address."
+msgstr "یک آدرس IPv4 معتبر وارد کنید."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:286
+#: venv/lib/python3.12/site-packages/django/core/validators.py:307
+msgid "Enter a valid IPv6 address."
+msgstr "یک آدرس IPv6 معتبر وارد کنید."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:298
+#: venv/lib/python3.12/site-packages/django/core/validators.py:305
+msgid "Enter a valid IPv4 or IPv6 address."
+msgstr "یک آدرس IPv4 یا IPv6 معتبر وارد کنید."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:341
+msgid "Enter only digits separated by commas."
+msgstr "فقط ارقام جدا شده با کاما وارد کنید."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:347
+#, python-format
+msgid "Ensure this value is %(limit_value)s (it is %(show_value)s)."
+msgstr "مطمئن شوید این مقدار %(limit_value)s است (مقدار فعلی %(show_value)s است)."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:382
+#, python-format
+msgid "Ensure this value is less than or equal to %(limit_value)s."
+msgstr "مطمئن شوید این مقدار کمتر یا مساوی با %(limit_value)s است."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:391
+#, python-format
+msgid "Ensure this value is greater than or equal to %(limit_value)s."
+msgstr "مطمئن شوید این مقدار بزرگتر یا مساوی با %(limit_value)s است."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:400
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "مطمئن شوید این مقدار مضربی از اندازه گام %(limit_value)s است."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:407
+#, python-format
+msgid ""
+"Ensure this value is a multiple of step size %(limit_value)s, starting from "
+"%(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
+msgstr "مطمئن شوید این مقدار مضربی از اندازه گام %(limit_value)s است، شروع از %(offset)s، به عنوان مثال %(offset)s، %(valid_value1)s، %(valid_value2)s و غیره."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:439
+#, python-format
+msgid ""
+"Ensure this value has at least %(limit_value)d character (it has "
+"%(show_value)d)."
+msgid_plural ""
+"Ensure this value has at least %(limit_value)d characters (it has "
+"%(show_value)d)."
+msgstr[0] "مطمئن شوید این مقدار حداقل %(limit_value)d نویسه دارد (دارای %(show_value)d است)."
+msgstr[1] "مطمئن شوید این مقدار حداقل %(limit_value)d نویسه دارد (دارای %(show_value)d است)."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:457
+#, python-format
+msgid ""
+"Ensure this value has at most %(limit_value)d character (it has "
+"%(show_value)d)."
+msgid_plural ""
+"Ensure this value has at most %(limit_value)d characters (it has "
+"%(show_value)d)."
+msgstr[0] "مطمئن شوید این مقدار حداکثر %(limit_value)d نویسه دارد (دارای %(show_value)d است)."
+msgstr[1] "مطمئن شوید این مقدار حداکثر %(limit_value)d نویسه دارد (دارای %(show_value)d است)."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:480
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:355
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:394
+msgid "Enter a number."
+msgstr "یک عدد وارد کنید."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:482
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit in total."
+msgid_plural "Ensure that there are no more than %(max)s digits in total."
+msgstr[0] "مطمئن شوید که در مجموع بیش از %(max)s رقم وجود ندارد."
+msgstr[1] "مطمئن شوید که در مجموع بیش از %(max)s رقم وجود ندارد."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:487
+#, python-format
+msgid "Ensure that there are no more than %(max)s decimal place."
+msgid_plural "Ensure that there are no more than %(max)s decimal places."
+msgstr[0] "مطمئن شوید که بیش از %(max)s رقم اعشار وجود ندارد."
+msgstr[1] "مطمئن شوید که بیش از %(max)s رقم اعشار وجود ندارد."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:492
+#, python-format
+msgid ""
+"Ensure that there are no more than %(max)s digit before the decimal point."
+msgid_plural ""
+"Ensure that there are no more than %(max)s digits before the decimal point."
+msgstr[0] "مطمئن شوید که بیش از %(max)s رقم قبل از نقطه اعشار وجود ندارد."
+msgstr[1] "مطمئن شوید که بیش از %(max)s رقم قبل از نقطه اعشار وجود ندارد."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:563
+#, python-format
+msgid ""
+"File extension “%(extension)s” is not allowed. Allowed extensions are: "
+"%(allowed_extensions)s."
+msgstr "پسوند فایل «%(extension)s» مجاز نیست. پسوندهای مجاز عبارتند از: %(allowed_extensions)s."
+
+#: venv/lib/python3.12/site-packages/django/core/validators.py:624
+msgid "Null characters are not allowed."
+msgstr "کاراکترهای تهی مجاز نیستند."
+
+#: venv/lib/python3.12/site-packages/django/db/models/base.py:1473
+#: venv/lib/python3.12/site-packages/django/forms/models.py:906
+#: venv/lib/python3.12/site-packages/unfold/contrib/inlines/admin.py:103
+msgid "and"
+msgstr "و"
+
+#: venv/lib/python3.12/site-packages/django/db/models/base.py:1475
+#, python-format
+msgid "%(model_name)s with this %(field_labels)s already exists."
+msgstr "%(model_name)s با این %(field_labels)s از قبل وجود دارد."
+
+#: venv/lib/python3.12/site-packages/django/db/models/constraints.py:20
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr "محدودیت «%(name)s» نقض شده است."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:133
+#, python-format
+msgid "Value %(value)r is not a valid choice."
+msgstr "مقدار %(value)r یک انتخاب معتبر نیست."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:134
+msgid "This field cannot be null."
+msgstr "این فیلد نمی‌تواند تهی باشد."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:135
+msgid "This field cannot be blank."
+msgstr "این فیلد نمی‌تواند خالی باشد."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:136
+#, python-format
+msgid "%(model_name)s with this %(field_label)s already exists."
+msgstr "%(model_name)s با این %(field_label)s از قبل وجود دارد."
+
+#. Translators: The 'lookup_type' is one of 'date', 'year' or
+#. 'month'. Eg: "Title must be unique for pub_date year"
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:140
+#, python-format
+msgid ""
+"%(field_label)s must be unique for %(date_field_label)s %(lookup_type)s."
+msgstr "%(field_label)s باید برای %(date_field_label)s %(lookup_type)s یکتا باشد."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:179
+#, python-format
+msgid "Field of type: %(field_type)s"
+msgstr "فیلد از نوع: %(field_type)s"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1155
+#, python-format
+msgid "“%(value)s” value must be either True or False."
+msgstr "مقدار «%(value)s» باید True یا False باشد."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1156
+#, python-format
+msgid "“%(value)s” value must be either True, False, or None."
+msgstr "مقدار «%(value)s» باید True، False یا None باشد."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1158
+msgid "Boolean (Either True or False)"
+msgstr "بولین (True یا False)"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1208
+#, python-format
+msgid "String (up to %(max_length)s)"
+msgstr "رشته (تا %(max_length)s)"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1210
+msgid "String (unlimited)"
+msgstr "رشته (نامحدود)"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1314
+msgid "Comma-separated integers"
+msgstr "اعداد صحیح جدا شده با کاما"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1415
+#, python-format
+msgid ""
+"“%(value)s” value has an invalid date format. It must be in YYYY-MM-DD "
+"format."
+msgstr "مقدار «%(value)s» دارای فرمت تاریخ نامعتبر است. باید در فرمت YYYY-MM-DD باشد."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1419
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1554
+#, python-format
+msgid ""
+"“%(value)s” value has the correct format (YYYY-MM-DD) but it is an invalid "
+"date."
+msgstr "مقدار «%(value)s» دارای فرمت صحیح (YYYY-MM-DD) است اما یک تاریخ نامعتبر است."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1423
+msgid "Date (without time)"
+msgstr "تاریخ (بدون زمان)"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1550
+#, python-format
+msgid ""
+"“%(value)s” value has an invalid format. It must be in YYYY-MM-DD HH:MM[:ss[."
+"uuuuuu]][TZ] format."
+msgstr "مقدار «%(value)s» دارای فرمت نامعتبر است. باید در فرمت YYYY-MM-DD HH:MM[:ss[.uuuuuu]][TZ] باشد."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1558
+#, python-format
+msgid ""
+"“%(value)s” value has the correct format (YYYY-MM-DD HH:MM[:ss[.uuuuuu]]"
+"[TZ]) but it is an invalid date/time."
+msgstr "مقدار «%(value)s» دارای فرمت صحیح (YYYY-MM-DD HH:MM[:ss[.uuuuuu]][TZ]) است اما یک تاریخ/زمان نامعتبر است."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1563
+msgid "Date (with time)"
+msgstr "تاریخ (با زمان)"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1690
+#, python-format
+msgid "“%(value)s” value must be a decimal number."
+msgstr "مقدار «%(value)s» باید یک عدد اعشاری باشد."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1692
+msgid "Decimal number"
+msgstr "عدد اعشاری"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1853
+#, python-format
+msgid ""
+"“%(value)s” value has an invalid format. It must be in [DD] [[HH:]MM:]ss[."
+"uuuuuu] format."
+msgstr "مقدار «%(value)s» دارای فرمت نامعتبر است. باید در فرمت [DD] [[HH:]MM:]ss[.uuuuuu] باشد."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1857
+msgid "Duration"
+msgstr "مدت زمان"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1909
+msgid "Email address"
+msgstr "آدرس ایمیل"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1934
+msgid "File path"
+msgstr "مسیر فایل"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2012
+#, python-format
+msgid "“%(value)s” value must be a float."
+msgstr "مقدار «%(value)s» باید یک عدد اعشاری باشد."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2014
+msgid "Floating point number"
+msgstr "عدد اعشاری"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2054
+#, python-format
+msgid "“%(value)s” value must be an integer."
+msgstr "مقدار «%(value)s» باید یک عدد صحیح باشد."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2056
+msgid "Integer"
+msgstr "عدد صحیح"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2152
+msgid "Big (8 byte) integer"
+msgstr "عدد صحیح بزرگ (8 بایت)"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2169
+msgid "Small integer"
+msgstr "عدد صحیح کوچک"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2177
+msgid "IPv4 address"
+msgstr "آدرس IPv4"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2208
+msgid "IP address"
+msgstr "آدرس IP"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2301
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2302
+#, python-format
+msgid "“%(value)s” value must be either None, True or False."
+msgstr "مقدار «%(value)s» باید None، True یا False باشد."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2304
+msgid "Boolean (Either True, False or None)"
+msgstr "بولین (True، False یا None)"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2355
+msgid "Positive big integer"
+msgstr "عدد صحیح بزرگ مثبت"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2370
+msgid "Positive integer"
+msgstr "عدد صحیح مثبت"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2385
+msgid "Positive small integer"
+msgstr "عدد صحیح کوچک مثبت"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2401
+#, python-format
+msgid "Slug (up to %(max_length)s)"
+msgstr "Slug (تا %(max_length)s)"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2437
+msgid "Text"
+msgstr "متن"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2512
+#, python-format
+msgid ""
+"“%(value)s” value has an invalid format. It must be in HH:MM[:ss[.uuuuuu]] "
+"format."
+msgstr "مقدار «%(value)s» دارای فرمت نامعتبر است. باید در فرمت HH:MM[:ss[.uuuuuu]] باشد."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2516
+#, python-format
+msgid ""
+"“%(value)s” value has the correct format (HH:MM[:ss[.uuuuuu]]) but it is an "
+"invalid time."
+msgstr "مقدار «%(value)s» دارای فرمت صحیح (HH:MM[:ss[.uuuuuu]]) است اما یک زمان نامعتبر است."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2520
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/forms.py:225
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/forms.py:241
+#: venv/lib/python3.12/site-packages/unfold/widgets.py:539
+msgid "Time"
+msgstr "زمان"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2652
+msgid "Raw binary data"
+msgstr "داده‌های باینری خام"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2717
+#, python-format
+msgid "“%(value)s” is not a valid UUID."
+msgstr "«%(value)s» یک UUID معتبر نیست."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:2719
+msgid "Universally unique identifier"
+msgstr "شناسه یکتای جهانی"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/json.py:26
+msgid "A JSON object"
+msgstr "یک شیء JSON"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/json.py:28
+msgid "Value must be valid JSON."
+msgstr "مقدار باید JSON معتبر باشد."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/related.py:939
+#, python-format
+msgid "%(model)s instance with %(field)s %(value)r does not exist."
+msgstr "نمونه %(model)s با %(field)s %(value)r وجود ندارد."
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/related.py:941
+msgid "Foreign Key (type determined by related field)"
+msgstr "کلید خارجی (نوع توسط فیلد مرتبط تعیین می‌شود)"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/related.py:1235
+msgid "One-to-one relationship"
+msgstr "رابطه یک به یک"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/related.py:1292
+#, python-format
+msgid "%(from)s-%(to)s relationship"
+msgstr "رابطه %(from)s-%(to)s"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/related.py:1294
+#, python-format
+msgid "%(from)s-%(to)s relationships"
+msgstr "روابط %(from)s-%(to)s"
+
+#: venv/lib/python3.12/site-packages/django/db/models/fields/related.py:1342
+msgid "Many-to-many relationship"
+msgstr "رابطه چند به چند"
+
+#. Translators: If found as last label character, these punctuation
+#. characters will prevent the default label_suffix to be appended to the label
+#: venv/lib/python3.12/site-packages/django/forms/boundfield.py:185
+msgid ":?.!"
+msgstr ":?.!"
+
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:95
+msgid "This field is required."
+msgstr "این فیلد الزامی است."
+
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:304
+msgid "Enter a whole number."
+msgstr "یک عدد کامل وارد کنید."
+
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:475
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:1252
+msgid "Enter a valid date."
+msgstr "یک تاریخ معتبر وارد کنید."
+
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:498
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:1253
+msgid "Enter a valid time."
+msgstr "یک زمان معتبر وارد کنید."
+
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:525
+msgid "Enter a valid date/time."
+msgstr "یک تاریخ/زمان معتبر وارد کنید."
+
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:559
+msgid "Enter a valid duration."
+msgstr "یک مدت زمان معتبر وارد کنید."
+
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:560
+#, python-brace-format
+msgid "The number of days must be between {min_days} and {max_days}."
+msgstr "تعداد روزها باید بین {min_days} و {max_days} باشد."
+
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:629
+msgid "No file was submitted. Check the encoding type on the form."
+msgstr "هیچ فایلی ارسال نشد. نوع کدگذاری فرم را بررسی کنید."
+
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:630
+msgid "No file was submitted."
+msgstr "هیچ فایلی ارسال نشد."
+
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:631
+msgid "The submitted file is empty."
+msgstr "فایل ارسال شده خالی است."
+
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:633
+#, python-format
+msgid "Ensure this filename has at most %(max)d character (it has %(length)d)."
+msgid_plural ""
+"Ensure this filename has at most %(max)d characters (it has %(length)d)."
+msgstr[0] "مطمئن شوید این نام فایل حداکثر %(max)d نویسه دارد (دارای %(length)d است)."
+msgstr[1] "مطمئن شوید این نام فایل حداکثر %(max)d نویسه دارد (دارای %(length)d است)."
+
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:638
+msgid "Please either submit a file or check the clear checkbox, not both."
+msgstr "لطفاً یا یک فایل ارسال کنید یا گزینه پاک کردن را انتخاب کنید، نه هر دو."
+
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:702
+msgid ""
+"Upload a valid image. The file you uploaded was either not an image or a "
+"corrupted image."
+msgstr "یک تصویر معتبر بارگذاری کنید. فایلی که بارگذاری کرده‌اید یا تصویر نیست یا یک تصویر خراب است."
+
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:874
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:960
+#: venv/lib/python3.12/site-packages/django/forms/models.py:1585
+#, python-format
+msgid "Select a valid choice. %(value)s is not one of the available choices."
+msgstr "یک گزینه معتبر انتخاب کنید. %(value)s یکی از گزینه‌های موجود نیست."
+
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:962
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:1081
+#: venv/lib/python3.12/site-packages/django/forms/models.py:1583
+msgid "Enter a list of values."
+msgstr "یک لیست از مقادیر وارد کنید."
+
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:1082
+msgid "Enter a complete value."
+msgstr "یک مقدار کامل وارد کنید."
+
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:1321
+msgid "Enter a valid UUID."
+msgstr "یک UUID معتبر وارد کنید."
+
+#: venv/lib/python3.12/site-packages/django/forms/fields.py:1351
+msgid "Enter a valid JSON."
+msgstr "یک JSON معتبر وارد کنید."
+
+#. Translators: This is the default suffix added to form field labels
+#: venv/lib/python3.12/site-packages/django/forms/forms.py:94
+msgid ":"
+msgstr ":"
+
+#: venv/lib/python3.12/site-packages/django/forms/forms.py:231
+#, python-format
+msgid "(Hidden field %(name)s) %(error)s"
+msgstr "(فیلد مخفی %(name)s) %(error)s"
+
+#: venv/lib/python3.12/site-packages/django/forms/formsets.py:61
+#, python-format
+msgid ""
+"ManagementForm data is missing or has been tampered with. Missing fields: "
+"%(field_names)s. You may need to file a bug report if the issue persists."
+msgstr "داده‌های ManagementForm مفقود شده یا دستکاری شده‌اند. فیلدهای مفقود: %(field_names)s. در صورت تداوم مشکل، ممکن است نیاز به ثبت گزارش خطا داشته باشید."
+
+#: venv/lib/python3.12/site-packages/django/forms/formsets.py:65
+#, python-format
+msgid "Please submit at most %(num)d form."
+msgid_plural "Please submit at most %(num)d forms."
+msgstr[0] "لطفاً حداکثر %(num)d فرم ارسال کنید."
+msgstr[1] "لطفاً حداکثر %(num)d فرم ارسال کنید."
+
+#: venv/lib/python3.12/site-packages/django/forms/formsets.py:70
+#, python-format
+msgid "Please submit at least %(num)d form."
+msgid_plural "Please submit at least %(num)d forms."
+msgstr[0] "لطفاً حداقل %(num)d فرم ارسال کنید."
+msgstr[1] "لطفاً حداقل %(num)d فرم ارسال کنید."
+
+#: venv/lib/python3.12/site-packages/django/forms/models.py:899
+#, python-format
+msgid "Please correct the duplicate data for %(field)s."
+msgstr "لطفاً داده تکراری برای %(field)s را اصلاح کنید."
+
+#: venv/lib/python3.12/site-packages/django/forms/models.py:904
+#, python-format
+msgid "Please correct the duplicate data for %(field)s, which must be unique."
+msgstr "لطفاً داده تکراری برای %(field)s را اصلاح کنید، که باید یکتا باشد."
+
+#: venv/lib/python3.12/site-packages/django/forms/models.py:911
+#, python-format
+msgid ""
+"Please correct the duplicate data for %(field_name)s which must be unique "
+"for the %(lookup)s in %(date_field)s."
+msgstr "لطفاً داده تکراری برای %(field_name)s را اصلاح کنید که باید برای %(lookup)s در %(date_field)s یکتا باشد."
+
+#: venv/lib/python3.12/site-packages/django/forms/models.py:920
+msgid "Please correct the duplicate values below."
+msgstr "لطفاً مقادیر تکراری زیر را اصلاح کنید."
+
+#: venv/lib/python3.12/site-packages/django/forms/models.py:1357
+msgid "The inline value did not match the parent instance."
+msgstr "مقدار درون‌خطی با نمونه والد مطابقت نداشت."
+
+#: venv/lib/python3.12/site-packages/django/forms/models.py:1448
+msgid "Select a valid choice. That choice is not one of the available choices."
+msgstr "یک گزینه معتبر انتخاب کنید. این گزینه یکی از گزینه‌های موجود نیست."
+
+#: venv/lib/python3.12/site-packages/django/forms/models.py:1587
+#, python-format
+msgid "“%(pk)s” is not a valid value."
+msgstr "«%(pk)s» یک مقدار معتبر نیست."
+
+#: venv/lib/python3.12/site-packages/django/forms/utils.py:227
+#, python-format
+msgid ""
+"%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it "
+"may be ambiguous or it may not exist."
+msgstr "%(datetime)s در منطقه زمانی %(current_timezone)s قابل تفسیر نبود؛ ممکن است مبهم باشد یا وجود نداشته باشد."
+
+#: venv/lib/python3.12/site-packages/django/forms/widgets.py:461
+msgid "Clear"
+msgstr "پاک کردن"
+
+#: venv/lib/python3.12/site-packages/django/forms/widgets.py:462
+msgid "Currently"
+msgstr "هم‌اکنون"
+
+#: venv/lib/python3.12/site-packages/django/forms/widgets.py:800
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/boolean.html:8
+msgid "Unknown"
+msgstr "ناشناخته"
+
+#: venv/lib/python3.12/site-packages/django/forms/widgets.py:801
+msgid "Yes"
+msgstr "بله"
+
+#: venv/lib/python3.12/site-packages/django/forms/widgets.py:802
+msgid "No"
+msgstr "خیر"
+
+#. Translators: Please do not add spaces around commas.
+#: venv/lib/python3.12/site-packages/django/template/defaultfilters.py:876
+msgid "yes,no,maybe"
+msgstr "بله,خیر,شاید"
+
+#: venv/lib/python3.12/site-packages/django/template/defaultfilters.py:906
+#: venv/lib/python3.12/site-packages/django/template/defaultfilters.py:923
+#, python-format
+msgid "%(size)d byte"
+msgid_plural "%(size)d bytes"
+msgstr[0] "%(size)d بایت"
+msgstr[1] "%(size)d بایت"
+
+#: venv/lib/python3.12/site-packages/django/template/defaultfilters.py:925
+#, python-format
+msgid "%s KB"
+msgstr "%s کیلوبایت"
+
+#: venv/lib/python3.12/site-packages/django/template/defaultfilters.py:927
+#, python-format
+msgid "%s MB"
+msgstr "%s مگابایت"
+
+#: venv/lib/python3.12/site-packages/django/template/defaultfilters.py:929
+#, python-format
+msgid "%s GB"
+msgstr "%s گیگابایت"
+
+#: venv/lib/python3.12/site-packages/django/template/defaultfilters.py:931
+#, python-format
+msgid "%s TB"
+msgstr "%s ترابایت"
+
+#: venv/lib/python3.12/site-packages/django/template/defaultfilters.py:933
+#, python-format
+msgid "%s PB"
+msgstr "%s پتابایت"
+
+#: venv/lib/python3.12/site-packages/django/utils/dateformat.py:74
+msgid "p.m."
+msgstr "ب.ظ"
+
+#: venv/lib/python3.12/site-packages/django/utils/dateformat.py:75
+msgid "a.m."
+msgstr "ق.ظ"
+
+#: venv/lib/python3.12/site-packages/django/utils/dateformat.py:80
+msgid "PM"
+msgstr "ب.ظ"
+
+#: venv/lib/python3.12/site-packages/django/utils/dateformat.py:81
+msgid "AM"
+msgstr "ق.ظ"
+
+#: venv/lib/python3.12/site-packages/django/utils/dateformat.py:153
+msgid "midnight"
+msgstr "نیمه‌شب"
+
+#: venv/lib/python3.12/site-packages/django/utils/dateformat.py:155
+msgid "noon"
+msgstr "ظهر"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:16
+msgid "Mon"
+msgstr "دوشنبه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:17
+msgid "Tue"
+msgstr "سه‌شنبه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:18
+msgid "Wed"
+msgstr "چهارشنبه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:19
+msgid "Thu"
+msgstr "پنج‌شنبه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:20
+msgid "Fri"
+msgstr "جمعه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:21
+msgid "Sat"
+msgstr "شنبه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:22
+msgid "Sun"
+msgstr "یکشنبه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:25
+msgid "January"
+msgstr "ژانویه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:26
+msgid "February"
+msgstr "فوریه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:27
+msgid "March"
+msgstr "مارس"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:28
+msgid "April"
+msgstr "آوریل"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:29
+msgid "May"
+msgstr "مه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:30
+msgid "June"
+msgstr "ژوئن"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:31
+msgid "July"
+msgstr "ژوئیه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:32
+msgid "August"
+msgstr "اوت"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:33
+msgid "September"
+msgstr "سپتامبر"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:34
+msgid "October"
+msgstr "اکتبر"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:35
+msgid "November"
+msgstr "نوامبر"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:36
+msgid "December"
+msgstr "دسامبر"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:39
+msgid "jan"
+msgstr "ژانویه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:40
+msgid "feb"
+msgstr "فوریه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:41
+msgid "mar"
+msgstr "مارس"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:42
+msgid "apr"
+msgstr "آوریل"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:43
+msgid "may"
+msgstr "مه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:44
+msgid "jun"
+msgstr "ژوئن"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:45
+msgid "jul"
+msgstr "ژوئیه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:46
+msgid "aug"
+msgstr "اوت"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:47
+msgid "sep"
+msgstr "سپتامبر"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:48
+msgid "oct"
+msgstr "اکتبر"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:49
+msgid "nov"
+msgstr "نوامبر"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:50
+msgid "dec"
+msgstr "دسامبر"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:53
+msgctxt "abbrev. month"
+msgid "Jan."
+msgstr "ژانویه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:54
+msgctxt "abbrev. month"
+msgid "Feb."
+msgstr "فوریه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:55
+msgctxt "abbrev. month"
+msgid "March"
+msgstr "مارس"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:56
+msgctxt "abbrev. month"
+msgid "April"
+msgstr "آوریل"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:57
+msgctxt "abbrev. month"
+msgid "May"
+msgstr "مه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:58
+msgctxt "abbrev. month"
+msgid "June"
+msgstr "ژوئن"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:59
+msgctxt "abbrev. month"
+msgid "July"
+msgstr "ژوئیه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:60
+msgctxt "abbrev. month"
+msgid "Aug."
+msgstr "اوت"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:61
+msgctxt "abbrev. month"
+msgid "Sept."
+msgstr "سپتامبر"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:62
+msgctxt "abbrev. month"
+msgid "Oct."
+msgstr "اکتبر"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:63
+msgctxt "abbrev. month"
+msgid "Nov."
+msgstr "نوامبر"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:64
+msgctxt "abbrev. month"
+msgid "Dec."
+msgstr "دسامبر"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:67
+msgctxt "alt. month"
+msgid "January"
+msgstr "ژانویه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:68
+msgctxt "alt. month"
+msgid "February"
+msgstr "فوریه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:69
+msgctxt "alt. month"
+msgid "March"
+msgstr "مارس"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:70
+msgctxt "alt. month"
+msgid "April"
+msgstr "آوریل"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:71
+msgctxt "alt. month"
+msgid "May"
+msgstr "مه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:72
+msgctxt "alt. month"
+msgid "June"
+msgstr "ژوئن"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:73
+msgctxt "alt. month"
+msgid "July"
+msgstr "ژوئیه"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:74
+msgctxt "alt. month"
+msgid "August"
+msgstr "اوت"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:75
+msgctxt "alt. month"
+msgid "September"
+msgstr "سپتامبر"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:76
+msgctxt "alt. month"
+msgid "October"
+msgstr "اکتبر"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:77
+msgctxt "alt. month"
+msgid "November"
+msgstr "نوامبر"
+
+#: venv/lib/python3.12/site-packages/django/utils/dates.py:78
+msgctxt "alt. month"
+msgid "December"
+msgstr "دسامبر"
+
+#: venv/lib/python3.12/site-packages/django/utils/ipv6.py:8
+msgid "This is not a valid IPv6 address."
+msgstr "این یک آدرس IPv6 معتبر نیست."
+
+#: venv/lib/python3.12/site-packages/django/utils/text.py:70
+#, python-format
+msgctxt "String to return when truncating text"
+msgid "%(truncated_text)s…"
+msgstr "%(truncated_text)s…"
+
+#: venv/lib/python3.12/site-packages/django/utils/text.py:270
+msgid "or"
+msgstr "یا"
+
+#. Translators: This string is used as a separator between list elements
+#: venv/lib/python3.12/site-packages/django/utils/text.py:289
+#: venv/lib/python3.12/site-packages/django/utils/timesince.py:135
+msgid ", "
+msgstr "، "
+
+#: venv/lib/python3.12/site-packages/django/utils/timesince.py:8
+#, python-format
+msgid "%(num)d year"
+msgid_plural "%(num)d years"
+msgstr[0] "%(num)d سال"
+msgstr[1] "%(num)d سال"
+
+#: venv/lib/python3.12/site-packages/django/utils/timesince.py:9
+#, python-format
+msgid "%(num)d month"
+msgid_plural "%(num)d months"
+msgstr[0] "%(num)d ماه"
+msgstr[1] "%(num)d ماه"
+
+#: venv/lib/python3.12/site-packages/django/utils/timesince.py:10
+#, python-format
+msgid "%(num)d week"
+msgid_plural "%(num)d weeks"
+msgstr[0] "%(num)d هفته"
+msgstr[1] "%(num)d هفته"
+
+#: venv/lib/python3.12/site-packages/django/utils/timesince.py:11
+#, python-format
+msgid "%(num)d day"
+msgid_plural "%(num)d days"
+msgstr[0] "%(num)d روز"
+msgstr[1] "%(num)d روز"
+
+#: venv/lib/python3.12/site-packages/django/utils/timesince.py:12
+#, python-format
+msgid "%(num)d hour"
+msgid_plural "%(num)d hours"
+msgstr[0] "%(num)d ساعت"
+msgstr[1] "%(num)d ساعت"
+
+#: venv/lib/python3.12/site-packages/django/utils/timesince.py:13
+#, python-format
+msgid "%(num)d minute"
+msgid_plural "%(num)d minutes"
+msgstr[0] "%(num)d دقیقه"
+msgstr[1] "%(num)d دقیقه"
+
+#: venv/lib/python3.12/site-packages/django/views/csrf.py:29
+msgid "Forbidden"
+msgstr "ممنوع"
+
+#: venv/lib/python3.12/site-packages/django/views/csrf.py:30
+msgid "CSRF verification failed. Request aborted."
+msgstr "تأیید CSRF ناموفق بود. درخواست متوقف شد."
+
+#: venv/lib/python3.12/site-packages/django/views/csrf.py:34
+msgid ""
+"You are seeing this message because this HTTPS site requires a “Referer "
+"header” to be sent by your web browser, but none was sent. This header is "
+"required for security reasons, to ensure that your browser is not being "
+"hijacked by third parties."
+msgstr "این پیام را مشاهده می‌کنید زیرا این سایت HTTPS نیازمند ارسال «هدر ارجاع» توسط مرورگر وب شما است، اما هیچ هدری ارسال نشده است. این هدر به دلایل امنیتی الزامی است تا اطمینان حاصل شود که مرورگر شما توسط اشخاص ثالث ربوده نشده است."
+
+#: venv/lib/python3.12/site-packages/django/views/csrf.py:40
+msgid ""
+"If you have configured your browser to disable “Referer” headers, please re-"
+"enable them, at least for this site, or for HTTPS connections, or for “same-"
+"origin” requests."
+msgstr "اگر مرورگر خود را طوری پیکربندی کرده‌اید که هدرهای «ارجاع» غیرفعال باشند، لطفاً آن‌ها را مجدداً فعال کنید، حداقل برای این سایت، یا برای اتصالات HTTPS، یا برای درخواست‌های «همان مبدأ»."
+
+#: venv/lib/python3.12/site-packages/django/views/csrf.py:45
+msgid ""
+"If you are using the <meta name=\"referrer\" content=\"no-referrer\"> tag or "
+"including the “Referrer-Policy: no-referrer” header, please remove them. The "
+"CSRF protection requires the “Referer” header to do strict referer checking. "
+"If you’re concerned about privacy, use alternatives like <a "
+"rel=\"noreferrer\" …> for links to third-party sites."
+msgstr "اگر از تگ <meta name=\"referrer\" content=\"no-referrer\"> استفاده می‌کنید یا هدر «Referrer-Policy: no-referrer» را شامل می‌شوید، لطفاً آن‌ها را حذف کنید. محافظت CSRF نیازمند هدر «ارجاع» برای انجام بررسی سختگیرانه ارجاع است. اگر نگران حریم خصوصی هستید، از جایگزین‌هایی مانند <a rel=\"noreferrer\" …> برای پیوندها به سایت‌های شخص ثالث استفاده کنید."
+
+#: venv/lib/python3.12/site-packages/django/views/csrf.py:54
+msgid ""
+"You are seeing this message because this site requires a CSRF cookie when "
+"submitting forms. This cookie is required for security reasons, to ensure "
+"that your browser is not being hijacked by third parties."
+msgstr "این پیام را مشاهده می‌کنید زیرا این سایت هنگام ارسال فرم‌ها نیازمند کوکی CSRF است. این کوکی به دلایل امنیتی الزامی است تا اطمینان حاصل شود که مرورگر شما توسط اشخاص ثالث ربوده نشده است."
+
+#: venv/lib/python3.12/site-packages/django/views/csrf.py:60
+msgid ""
+"If you have configured your browser to disable cookies, please re-enable "
+"them, at least for this site, or for “same-origin” requests."
+msgstr "اگر مرورگر خود را طوری پیکربندی کرده‌اید که کوکی‌ها غیرفعال باشند، لطفاً آن‌ها را مجدداً فعال کنید، حداقل برای این سایت، یا برای درخواست‌های «همان مبدأ»."
+
+#: venv/lib/python3.12/site-packages/django/views/csrf.py:66
+msgid "More information is available with DEBUG=True."
+msgstr "اطلاعات بیشتر با DEBUG=True در دسترس است."
+
+#: venv/lib/python3.12/site-packages/django/views/generic/dates.py:44
+msgid "No year specified"
+msgstr "هیچ سالی مشخص نشده است"
+
+#: venv/lib/python3.12/site-packages/django/views/generic/dates.py:64
+#: venv/lib/python3.12/site-packages/django/views/generic/dates.py:115
+#: venv/lib/python3.12/site-packages/django/views/generic/dates.py:214
+msgid "Date out of range"
+msgstr "تاریخ خارج از محدوده"
+
+#: venv/lib/python3.12/site-packages/django/views/generic/dates.py:94
+msgid "No month specified"
+msgstr "هیچ ماهی مشخص نشده است"
+
+#: venv/lib/python3.12/site-packages/django/views/generic/dates.py:147
+msgid "No day specified"
+msgstr "هیچ روزی مشخص نشده است"
+
+#: venv/lib/python3.12/site-packages/django/views/generic/dates.py:194
+msgid "No week specified"
+msgstr "هیچ هفته‌ای مشخص نشده است"
+
+#: venv/lib/python3.12/site-packages/django/views/generic/dates.py:349
+#: venv/lib/python3.12/site-packages/django/views/generic/dates.py:380
+#, python-format
+msgid "No %(verbose_name_plural)s available"
+msgstr "هیچ %(verbose_name_plural)s در دسترس نیست"
+
+#: venv/lib/python3.12/site-packages/django/views/generic/dates.py:652
+#, python-format
+msgid ""
+"Future %(verbose_name_plural)s not available because %(class_name)s."
+"allow_future is False."
+msgstr "%(verbose_name_plural)s آینده در دسترس نیست زیرا %(class_name)s.allow_future برابر False است."
+
+#: venv/lib/python3.12/site-packages/django/views/generic/dates.py:692
+#, python-format
+msgid "Invalid date string “%(datestr)s” given format “%(format)s”"
+msgstr "رشته تاریخ نامعتبر «%(datestr)s» با فرمت «%(format)s»"
+
+#: venv/lib/python3.12/site-packages/django/views/generic/detail.py:56
+#, python-format
+msgid "No %(verbose_name)s found matching the query"
+msgstr "هیچ %(verbose_name)s منطبق با پرس‌وجو یافت نشد"
+
+#: venv/lib/python3.12/site-packages/django/views/generic/list.py:70
+msgid "Page is not “last”, nor can it be converted to an int."
+msgstr "صفحه «آخر» نیست و نمی‌توان آن را به عدد تبدیل کرد."
+
+#: venv/lib/python3.12/site-packages/django/views/generic/list.py:77
+#, python-format
+msgid "Invalid page (%(page_number)s): %(message)s"
+msgstr "صفحه نامعتبر (%(page_number)s): %(message)s"
+
+#: venv/lib/python3.12/site-packages/django/views/generic/list.py:169
+#, python-format
+msgid "Empty list and “%(class_name)s.allow_empty” is False."
+msgstr "لیست خالی است و «%(class_name)s.allow_empty» برابر False است."
+
+#: venv/lib/python3.12/site-packages/django/views/static.py:49
+msgid "Directory indexes are not allowed here."
+msgstr "فهرست‌نویسی دایرکتوری در اینجا مجاز نیست."
+
+#: venv/lib/python3.12/site-packages/django/views/static.py:51
+#, python-format
+msgid "“%(path)s” does not exist"
+msgstr "«%(path)s» وجود ندارد"
+
+#: venv/lib/python3.12/site-packages/django/views/static.py:68
+#: venv/lib/python3.12/site-packages/django/views/templates/directory_index.html:8
+#: venv/lib/python3.12/site-packages/django/views/templates/directory_index.html:11
+#, python-format
+msgid "Index of %(directory)s"
+msgstr "فهرست %(directory)s"
+
+#: venv/lib/python3.12/site-packages/django/views/templates/default_urlconf.html:7
+#: venv/lib/python3.12/site-packages/django/views/templates/default_urlconf.html:220
+msgid "The install worked successfully! Congratulations!"
+msgstr "نصب با موفقیت انجام شد! تبریک!"
+
+#: venv/lib/python3.12/site-packages/django/views/templates/default_urlconf.html:206
+#, python-format
+msgid ""
+"View <a href=\"https://docs.djangoproject.com/en/%(version)s/releases/\" "
+"target=\"_blank\" rel=\"noopener\">release notes</a> for Django %(version)s"
+msgstr "مشاهده <a href=\"https://docs.djangoproject.com/en/%(version)s/releases/\" target=\"_blank\" rel=\"noopener\">یادداشت‌های انتشار</a> برای جنگو %(version)s"
+
+#: venv/lib/python3.12/site-packages/django/views/templates/default_urlconf.html:221
+#, python-format
+msgid ""
+"You are seeing this page because <a href=\"https://docs.djangoproject.com/en/"
+"%(version)s/ref/settings/#debug\" target=\"_blank\" "
+"rel=\"noopener\">DEBUG=True</a> is in your settings file and you have not "
+"configured any URLs."
+msgstr "این صفحه را مشاهده می‌کنید زیرا <a href=\"https://docs.djangoproject.com/en/%(version)s/ref/settings/#debug\" target=\"_blank\" rel=\"noopener\">DEBUG=True</a> در فایل تنظیمات شما وجود دارد و هیچ URLای پیکربندی نکرده‌اید."
+
+#: venv/lib/python3.12/site-packages/django/views/templates/default_urlconf.html:229
+msgid "Django Documentation"
+msgstr "مستندات جنگو"
+
+#: venv/lib/python3.12/site-packages/django/views/templates/default_urlconf.html:230
+msgid "Topics, references, &amp; how-to’s"
+msgstr "موضوعات، مراجع و راهنماها"
+
+#: venv/lib/python3.12/site-packages/django/views/templates/default_urlconf.html:238
+msgid "Tutorial: A Polling App"
+msgstr "آموزش: یک برنامه نظرسنجی"
+
+#: venv/lib/python3.12/site-packages/django/views/templates/default_urlconf.html:239
+msgid "Get started with Django"
+msgstr "شروع کار با جنگو"
+
+#: venv/lib/python3.12/site-packages/django/views/templates/default_urlconf.html:247
+msgid "Django Community"
+msgstr "جامعه جنگو"
+
+#: venv/lib/python3.12/site-packages/django/views/templates/default_urlconf.html:248
+msgid "Connect, get help, or contribute"
+msgstr "ارتباط برقرار کنید، کمک بگیرید یا مشارکت کنید"
+
+#: venv/lib/python3.12/site-packages/jalali_date/widgets.py:49
+msgid "Date:"
+msgstr "تاریخ:"
+
+#: venv/lib/python3.12/site-packages/jalali_date/widgets.py:49
+msgid "Time:"
+msgstr "زمان:"
+
+#: venv/lib/python3.12/site-packages/kombu/transport/qpid.py:1311
+#, python-format
+msgid "Attempting to connect to qpid with SASL mechanism %s"
+msgstr "تلاش برای اتصال به qpid با مکانیسم SASL %s"
+
+#: venv/lib/python3.12/site-packages/kombu/transport/qpid.py:1316
+#, python-format
+msgid "Connected to qpid with SASL mechanism %s"
+msgstr "اتصال به qpid با مکانیسم SASL %s برقرار شد"
+
+#: venv/lib/python3.12/site-packages/kombu/transport/qpid.py:1334
+#, python-format
+msgid "Unable to connect to qpid with SASL mechanism %s"
+msgstr "عدم توانایی در اتصال به qpid با مکانیسم SASL %s"
+
+#: venv/lib/python3.12/site-packages/nested_admin/nested.py:175
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/edit_inline/tabular_delete.html:4
+msgid "Remove"
+msgstr "حذف"
+
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/includes/grappelli_inline_tabular.html:38
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/grappelli_stacked.html:50
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/polymorphic_grappelli_stacked.html:44
+msgid "Move Item"
+msgstr "جابجایی آیتم"
+
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/includes/grappelli_inline_tabular.html:45
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/includes/grappelli_inline_tabular.html:52
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/grappelli_stacked.html:57
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/grappelli_stacked.html:61
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/polymorphic_grappelli_stacked.html:51
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/polymorphic_grappelli_stacked.html:55
+msgid "Delete Item"
+msgstr "حذف آیتم"
+
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/grappelli_stacked.html:15
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/polymorphic_grappelli_stacked.html:14
+msgid "Open All Items"
+msgstr "باز کردن همه آیتم‌ها"
+
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/grappelli_stacked.html:16
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/polymorphic_grappelli_stacked.html:15
+msgid "Close All Items"
+msgstr "بستن همه آیتم‌ها"
+
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/grappelli_stacked.html:17
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/grappelli_stacked.html:97
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/grappelli_tabular.html:83
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/polymorphic_grappelli_stacked.html:16
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/polymorphic_grappelli_stacked.html:94
+msgid "Add Item"
+msgstr "افزودن آیتم"
+
+#: venv/lib/python3.12/site-packages/nested_admin/templates/nesting/admin/inlines/grappelli_tabular.html:17
+msgid "Add Another"
+msgstr "افزودن دیگری"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/models.py:84
+msgid "Confidential"
+msgstr "محرمانه"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/models.py:85
+msgid "Public"
+msgstr "عمومی"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/models.py:94
+msgid "Authorization code"
+msgstr "کد احراز هویت"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/models.py:95
+msgid "Implicit"
+msgstr "ضمنی"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/models.py:96
+msgid "Resource owner password-based"
+msgstr "بر اساس رمز عبور مالک منبع"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/models.py:97
+msgid "Client credentials"
+msgstr "اعتبارهای سرویس گیرنده"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/models.py:98
+msgid "OpenID connect hybrid"
+msgstr "هیبریدی اتصال OpenID"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/models.py:105
+msgid "No OIDC support"
+msgstr "بدون پشتیبانی OIDC"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/models.py:106
+msgid "RSA with SHA-2 256"
+msgstr "RSA با SHA-2 256"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/models.py:107
+msgid "HMAC with SHA-2 256"
+msgstr "HMAC با SHA-2 256"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/models.py:122
+msgid "Allowed URIs list, space separated"
+msgstr "فهرست URIهای مجاز، جدا شده با فاصله"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/models.py:126
+msgid "Allowed Post Logout URIs list, space separated"
+msgstr "فهرست URIهای مجاز پس از خروج، جدا شده با فاصله"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/models.py:136
+msgid "Hashed on Save. Copy it now if this is a new secret."
+msgstr "هش شده هنگام ذخیره. اگر این یک رمز جدید است، اکنون آن را کپی کنید."
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/models.py:147
+msgid "Allowed origins list to enable CORS, space separated"
+msgstr "فهرست مبدأهای مجاز برای فعال‌سازی CORS، جدا شده با فاصله"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/models.py:223
+#, python-brace-format
+msgid "redirect_uris cannot be empty with grant_type {grant_type}"
+msgstr "redirect_uris با grant_type {grant_type} نمی‌تواند خالی باشد"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/models.py:236
+msgid "You must set OIDC_RSA_PRIVATE_KEY to use RSA algorithm"
+msgstr "برای استفاده از الگوریتم RSA باید OIDC_RSA_PRIVATE_KEY را تنظیم کنید"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/models.py:245
+msgid "You cannot use HS256 with public grants or clients"
+msgstr "نمی‌توانید از HS256 با اعطاهای عمومی یا سرویس گیرندگان استفاده کنید"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/oauth2_validators.py:225
+msgid "The access token is invalid."
+msgstr "توکن دسترسی نامعتبر است."
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/oauth2_validators.py:232
+msgid "The access token has expired."
+msgstr "توکن دسترسی منقضی شده است."
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/oauth2_validators.py:239
+msgid "The access token is valid but does not have enough scope."
+msgstr "توکن دسترسی معتبر است اما محدوده کافی ندارد."
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_confirm_delete.html:6
+msgid "Are you sure to delete the application"
+msgstr "آیا از حذف برنامه اطمینان دارید"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_detail.html:10
+msgid "Client id"
+msgstr "شناسه سرویس گیرنده"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_detail.html:15
+msgid "Client secret"
+msgstr "رمز سرویس گیرنده"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_detail.html:20
+msgid "Hash client secret"
+msgstr "هش رمز سرویس گیرنده"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_detail.html:21
+msgid "yes,no"
+msgstr "بله،خیر"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_detail.html:25
+msgid "Client type"
+msgstr "نوع سرویس گیرنده"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_detail.html:30
+msgid "Authorization Grant Type"
+msgstr "نوع اعطای احراز هویت"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_detail.html:35
+msgid "Redirect Uris"
+msgstr "URIهای انتقال"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_detail.html:40
+msgid "Post Logout Redirect Uris"
+msgstr "URIهای انتقال پس از خروج"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_detail.html:45
+msgid "Allowed Origins"
+msgstr "مبدأهای مجاز"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_detail.html:51
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_form.html:35
+msgid "Go Back"
+msgstr "بازگشت"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_form.html:9
+msgid "Edit application"
+msgstr "ویرایش برنامه"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_list.html:6
+msgid "Your applications"
+msgstr "برنامه‌های شما"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_list.html:14
+msgid "New Application"
+msgstr "برنامه جدید"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_list.html:17
+msgid "No applications defined"
+msgstr "هیچ برنامه‌ای تعریف نشده است"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_list.html:17
+msgid "Click here"
+msgstr "اینجا کلیک کنید"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_list.html:17
+msgid "if you want to register a new one"
+msgstr "اگر می‌خواهید یک مورد جدید ثبت کنید"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/application_registration_form.html:5
+msgid "Register a new application"
+msgstr "ثبت یک برنامه جدید"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/authorize.html:8
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/authorize.html:30
+msgid "Authorize"
+msgstr "مجوز دادن"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/authorize.html:17
+msgid "Application requires the following permissions"
+msgstr "برنامه نیازمند مجوزهای زیر است"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/authorized-token-delete.html:6
+msgid "Are you sure you want to delete this token?"
+msgstr "آیا از حذف این توکن اطمینان دارید؟"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/authorized-tokens.html:6
+msgid "Tokens"
+msgstr "توکن‌ها"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/authorized-tokens.html:11
+msgid "revoke"
+msgstr "ابطال"
+
+#: venv/lib/python3.12/site-packages/oauth2_provider/templates/oauth2_provider/authorized-tokens.html:19
+msgid "There are no authorized tokens yet."
+msgstr "هنوز هیچ توکن مجازی وجود ندارد."
+
+#: venv/lib/python3.12/site-packages/tests/tests/templatetags/test_jalali_admin_safe_readonly_template_tag.py:84
+msgid "%H.%M.%S | %Y-%m-%d"
+msgstr "%H.%M.%S | %Y-%m-%d"
+
+#: venv/lib/python3.12/site-packages/tests/tests/templatetags/test_jalali_now_template_tag.py:46
+#: venv/lib/python3.12/site-packages/tests/tests/templatetags/test_to_jalali_template_tag.py:66
+msgid "%Y-%m-%d"
+msgstr "%Y-%m-%d"
+
+#: venv/lib/python3.12/site-packages/unfold/admin.py:28
+#: venv/lib/python3.12/site-packages/unfold/templatetags/unfold_list.py:329
+msgid "Select record"
+msgstr "انتخاب رکورد"
+
+#: venv/lib/python3.12/site-packages/unfold/admin.py:150
+msgid "Select action"
+msgstr "انتخاب عمل"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/forms.py:148
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/forms.py:186
+msgid "From"
+msgstr "از"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/forms.py:155
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/forms.py:196
+msgid "To"
+msgstr "تا"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/forms.py:220
+msgid "Date from"
+msgstr "تاریخ از"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/forms.py:236
+msgid "Date to"
+msgstr "تاریخ تا"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/filters/templates/unfold/filters/filters_numeric_slider.html:30
+msgid "Not enough data."
+msgstr "داده کافی نیست."
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/array.html:30
+msgid "Add new item"
+msgstr "افزودن آیتم جدید"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:7
+msgid "Paragraph"
+msgstr "پاراگراف"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:11
+msgid "Underlined"
+msgstr "زیرخط دار"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:15
+msgid "Bold"
+msgstr "پررنگ"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:19
+msgid "Italic"
+msgstr "کج"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:23
+msgid "Strike"
+msgstr "خط خورده"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:35
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:39
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:43
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:47
+msgid "Heading"
+msgstr "سرتیتر"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:55
+msgid "Quote"
+msgstr "نقل قول"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:59
+msgid "Code"
+msgstr "کد"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:63
+msgid "Unordered list"
+msgstr "لیست نامرتب"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:67
+msgid "Ordered list"
+msgstr "لیست مرتب"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:71
+msgid "Indent increase"
+msgstr "افزایش تورفتگی"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:75
+msgid "Indent decrease"
+msgstr "کاهش تورفتگی"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:83
+msgid "Undo"
+msgstr "بازگردانی"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:87
+msgid "Redo"
+msgstr "انجام مجدد"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:95
+msgid "Enter an URL"
+msgstr "یک URL وارد کنید"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/forms/templates/unfold/forms/helpers/toolbar.html:102
+msgid "Unlink"
+msgstr "حذف پیوند"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/admin/guardian/model/change_form.html:8
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/admin/guardian/model/obj_perms_manage.html:22
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/admin/guardian/model/obj_perms_manage_group.html:25
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/admin/guardian/model/obj_perms_manage_user.html:26
+msgid "Object permissions"
+msgstr "مجوزهای شیء"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/admin/guardian/model/obj_perms_manage_group.html:39
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/admin/guardian/model/obj_perms_manage_user.html:40
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_list.html:10
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_list.html:44
+msgid "Object"
+msgstr "شیء"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/admin/guardian/model/obj_perms_manage_group.html:42
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/unfold/guardian/group_form.html:15
+msgid "Group"
+msgstr "گروه"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/unfold/guardian/group_form.html:7
+msgid "Group permissions"
+msgstr "مجوزهای گروه"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/unfold/guardian/group_form.html:25
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/unfold/guardian/group_form.html:49
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/unfold/guardian/user_form.html:25
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/unfold/guardian/user_form.html:49
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/object_history.html:42
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/object_history.html:58
+msgid "Action"
+msgstr "عملیات"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/unfold/guardian/group_form.html:67
+msgid "Manage group"
+msgstr "مدیریت گروه"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/unfold/guardian/user_form.html:7
+msgid "User permissions"
+msgstr "مجوزهای کاربر"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/guardian/templates/unfold/guardian/user_form.html:67
+msgid "Manage user"
+msgstr "مدیریت کاربر"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/change_form.html:8
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/change_list_export_item.html:4
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/export.html:28
+msgid "Export"
+msgstr "خروجی"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/change_list_import_item.html:4
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/import.html:39
+msgid "Import"
+msgstr "ورودی"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/export.html:41
+#, python-format
+msgid ""
+"\n"
+"                    Export %(len)s selected item.\n"
+"                "
+msgid_plural ""
+"\n"
+"                    Export %(len)s selected items.\n"
+"                "
+msgstr[0] ""
+"\n"
+"                    خروجی %(len)s مورد انتخاب شده.\n"
+"                "
+msgstr[1] ""
+"\n"
+"                    خروجی %(len)s مورد انتخاب شده.\n"
+"                "
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/export.html:60
+msgid "This exporter will export the following fields"
+msgstr "این صادرکننده فیلدهای زیر را صادر خواهد کرد"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/import_confirm.html:10
+msgid ""
+"Below is a preview of data to be imported. If you are satisfied with the "
+"results, click 'Confirm import'"
+msgstr "در زیر پیش‌نمایش داده‌هایی که قرار است وارد شوند نمایش داده شده است. اگر از نتایج راضی هستید، روی 'تأیید ورودی' کلیک کنید"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/import_confirm.html:15
+msgid "Confirm import"
+msgstr "تأیید ورودی"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/import_errors.html:19
+msgid "Line number"
+msgstr "شماره خط"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/import_preview.html:22
+msgid "New"
+msgstr "جدید"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/import_preview.html:24
+msgid "Skipped"
+msgstr "رد شده"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/import_preview.html:28
+msgid "Update"
+msgstr "به‌روزرسانی"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/import_validation.html:6
+msgid "Some rows failed to validate"
+msgstr "برخی سطرها در اعتبارسنجی ناموفق بودند"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/import_validation.html:10
+msgid ""
+"Please correct these errors in your data where possible, then reupload it "
+"using the form above."
+msgstr "لطفاً این خطاها را در داده‌های خود در صورت امکان اصلاح کنید، سپس آن را با استفاده از فرم بالا مجدداً بارگذاری کنید."
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/import_validation.html:22
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/import_validation.html:40
+msgid "Row"
+msgstr "سطر"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/import_validation.html:26
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/import_validation.html:44
+msgid "Errors"
+msgstr "خطاها"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/import_validation.html:70
+msgid "Non field specific"
+msgstr "غیر وابسته به فیلد خاص"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/resource_fields_list.html:6
+msgid "This exporter will export the following fields: "
+msgstr "این صادرکننده فیلدهای زیر را صادر خواهد کرد: "
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/import_export/templates/admin/import_export/resource_fields_list.html:8
+msgid "This importer will import the following fields: "
+msgstr "این واردکننده فیلدهای زیر را وارد خواهد کرد: "
+
+#. Translators: Model verbose name and instance representation,
+#. suitable to be an item in a list.
+#: venv/lib/python3.12/site-packages/unfold/contrib/inlines/admin.py:94
+#, python-format
+msgid "%(class_name)s %(instance)s"
+msgstr "%(class_name)s %(instance)s"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/inlines/admin.py:106
+#, python-format
+msgid ""
+"Deleting %(class_name)s %(instance)s would require deleting the following "
+"protected related objects: %(related_objects)s"
+msgstr "حذف %(class_name)s %(instance)s مستلزم حذف اشیاء مرتبط محافظت شده زیر است: %(related_objects)s"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history.html:8
+msgid ""
+"Choose a date from the list below to revert to a previous version of this "
+"object."
+msgstr "یک تاریخ از لیست زیر انتخاب کنید تا به نسخه قبلی این شیء بازگردید."
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history.html:28
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/object_history.html:81
+msgid "entry"
+msgid_plural "entries"
+msgstr[0] "ورودی"
+msgstr[1] "ورودی‌ها"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history.html:32
+msgid "This object doesn't have a change history."
+msgstr "این شیء تاریخچه تغییراتی ندارد."
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_form.html:22
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/change_form_object_tools.html:6
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/object_history.html:21
+msgid "History"
+msgstr "تاریخچه"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_form.html:29
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/submit_line.html:9
+msgid "Revert"
+msgstr "بازگردانی"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_form.html:48
+msgid ""
+"Press the 'Revert' button below to revert to this version of the object."
+msgstr "برای بازگشت به این نسخه از شیء، دکمه 'بازگردانی' را فشار دهید."
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_form.html:52
+msgid "Press the 'Change History' button below to edit the history."
+msgstr "برای ویرایش تاریخچه، دکمه 'تغییر تاریخچه' را فشار دهید."
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_list.html:20
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_list.html:56
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/object_history.html:34
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/object_history.html:50
+msgid "Date/time"
+msgstr "تاریخ/زمان"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_list.html:28
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_list.html:64
+msgid "Changed by"
+msgstr "تغییر داده شده توسط"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_list.html:32
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_list.html:78
+msgid "Change reason"
+msgstr "دلیل تغییر"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/object_history_list.html:74
+msgid "None"
+msgstr "هیچ‌کدام"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/submit_line.html:15
+msgid "Change History"
+msgstr "تغییر تاریخچه"
+
+#: venv/lib/python3.12/site-packages/unfold/contrib/simple_history/templates/simple_history/submit_line.html:20
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/submit_line.html:53
+msgid "Close"
+msgstr "بستن"
+
+#: venv/lib/python3.12/site-packages/unfold/forms.py:57
+msgid "Select action to run"
+msgstr "انتخاب عملیات برای اجرا"
+
+#: venv/lib/python3.12/site-packages/unfold/forms.py:115
+msgid ""
+"Raw passwords are not stored, so there is no way to see this user’s "
+"password, but you can change the password using <a href=\"{}\" class=\"text-"
+"primary-600 dark:text-primary-500\">this form</a>."
+msgstr "رمزهای عبور خام ذخیره نمی‌شوند، بنابراین راهی برای مشاهده رمز عبور این کاربر وجود ندارد، اما می‌توانید رمز عبور را با استفاده از <a href=\"{}\" class=\"text-primary-600 dark:text-primary-500\">این فرم</a> تغییر دهید."
+
+#: venv/lib/python3.12/site-packages/unfold/mixins/base_model_admin.py:43
+#: venv/lib/python3.12/site-packages/unfold/mixins/base_model_admin.py:64
+msgid "Select value"
+msgstr "انتخاب مقدار"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/actions.html:22
+msgid "Run the selected action"
+msgstr "اجرای عملیات انتخاب شده"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/actions.html:23
+msgid "Run"
+msgstr "اجرا"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/actions.html:43
+msgid "Click here to select the objects across all pages"
+msgstr "برای انتخاب اشیاء در تمام صفحات اینجا کلیک کنید"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/actions.html:44
+#, python-format
+msgid "Select all %(total_count)s %(module_name)s"
+msgstr "انتخاب همه %(total_count)s %(module_name)s"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/actions.html:50
+msgid "Clear selection"
+msgstr "پاک کردن انتخاب"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/app_list.html:12
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/app_list_default.html:9
+#, python-format
+msgid "Models in the %(name)s application"
+msgstr "مدل‌ها در برنامه %(name)s"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/app_list.html:47
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/app_list.html:98
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/app_list_default.html:59
+msgid "You don’t have permission to view or edit anything."
+msgstr "شما مجوز مشاهده یا ویرایش چیزی را ندارید."
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/auth/user/add_form.html:7
+msgid ""
+"First, enter a username and password. Then, you’ll be able to edit more user "
+"options."
+msgstr "ابتدا یک نام کاربری و رمز عبور وارد کنید. سپس می‌توانید گزینه‌های بیشتری از کاربر را ویرایش کنید."
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/auth/user/add_form.html:9
+msgid "Enter a username and password."
+msgstr "یک نام کاربری و رمز عبور وارد کنید."
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/auth/user/change_password.html:25
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/auth/user/change_password.html:55
+#: venv/lib/python3.12/site-packages/unfold/templates/registration/password_change_done.html:15
+#: venv/lib/python3.12/site-packages/unfold/templates/registration/password_change_form.html:15
+#: venv/lib/python3.12/site-packages/unfold/templates/registration/password_change_form.html:46
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/account_links.html:23
+msgid "Change password"
+msgstr "تغییر رمز عبور"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/auth/user/change_password.html:44
+#, python-format
+msgid "Enter a new password for the user <strong>%(username)s</strong>."
+msgstr "یک رمز عبور جدید برای کاربر <strong>%(username)s</strong> وارد کنید."
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/change_form.html:32
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/change_list_results.html:90
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/add_link.html:5
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/add_link.html:8
+#, python-format
+msgid "Add %(name)s"
+msgstr "افزودن %(name)s"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/change_list.html:72
+msgid "Filters"
+msgstr "فیلترها"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/change_list_results.html:28
+msgid "Select all rows"
+msgstr "انتخاب همه سطرها"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/change_list_results.html:50
+msgid "Remove from sorting"
+msgstr "حذف از مرتب‌سازی"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/change_list_results.html:56
+#, python-format
+msgid "Sorting priority: %(priority_number)s"
+msgstr "اولویت مرتب‌سازی: %(priority_number)s"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/change_list_results.html:98
+msgid "No results found"
+msgstr "نتیجه‌ای یافت نشد"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/change_list_results.html:102
+msgid ""
+"This page yielded into no results. Create a new item or reset your filters."
+msgstr "این صفحه هیچ نتیجه‌ای نداشت. یک مورد جدید ایجاد کنید یا فیلترهای خود را بازنشانی کنید."
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/change_list_results.html:116
+msgid "Reset filters"
+msgstr "بازنشانی فیلترها"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/delete_confirmation.html:37
+#, python-format
+msgid ""
+"Deleting the %(object_name)s '%(escaped_object)s' would result in deleting "
+"related objects, but your account doesn't have permission to delete the "
+"following types of objects:"
+msgstr "حذف %(object_name)s '%(escaped_object)s' منجر به حذف اشیاء مرتبط خواهد شد، اما حساب شما مجوز حذف انواع زیر از اشیاء را ندارد:"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/delete_confirmation.html:53
+#, python-format
+msgid ""
+"Deleting the %(object_name)s '%(escaped_object)s' would require deleting the "
+"following protected related objects:"
+msgstr "حذف %(object_name)s '%(escaped_object)s' مستلزم حذف اشیاء مرتبط محافظت شده زیر است:"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/delete_confirmation.html:76
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/delete_selected_confirmation.html:71
+msgid "Objects"
+msgstr "اشیاء"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/delete_selected_confirmation.html:27
+msgid "Delete multiple objects"
+msgstr "حذف چندین شیء"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/delete_selected_confirmation.html:37
+#, python-format
+msgid ""
+"Deleting the selected %(objects_name)s would result in deleting related "
+"objects, but your account doesn't have permission to delete the following "
+"types of objects:"
+msgstr "حذف %(objects_name)s انتخاب شده منجر به حذف اشیاء مرتبط خواهد شد، اما حساب شما مجوز حذف انواع زیر از اشیاء را ندارد:"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/delete_selected_confirmation.html:50
+#, python-format
+msgid ""
+"Deleting the selected %(objects_name)s would require deleting the following "
+"protected related objects:"
+msgstr "حذف %(objects_name)s انتخاب شده مستلزم حذف اشیاء مرتبط محافظت شده زیر است:"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/delete_selected_confirmation.html:64
+#, python-format
+msgid ""
+"Are you sure you want to delete the selected %(objects_name)s? All of the "
+"following objects and their related items will be deleted:"
+msgstr "آیا مطمئن هستید که می‌خواهید %(objects_name)s انتخاب شده را حذف کنید؟ تمام اشیاء زیر و موارد مرتبط با آنها حذف خواهند شد:"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/login.html:31
+msgid "Welcome back to"
+msgstr "خوش آمدید به"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/login.html:44
+#, python-format
+msgid ""
+"You are authenticated as %(username)s, but are not authorized to access this "
+"page. Would you like to login to a different account?"
+msgstr "شما به عنوان %(username)s احراز هویت شده‌اید، اما مجوز دسترسی به این صفحه را ندارید. آیا می‌خواهید با حساب دیگری وارد شوید؟"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/login.html:67
+msgid "Log in"
+msgstr "ورود"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/login.html:76
+msgid "Forgotten your password or username?"
+msgstr "رمز عبور یا نام کاربری خود را فراموش کرده‌اید؟"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/login.html:88
+msgid "Return to site"
+msgstr "بازگشت به سایت"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/object_history.html:84
+msgid ""
+"This object doesn’t have a change history. It probably wasn’t added via this "
+"admin site."
+msgstr "این شیء تاریخچه تغییراتی ندارد. احتمالاً از طریق این سایت مدیریتی اضافه نشده است."
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/search_form.html:7
+msgid "Type to search"
+msgstr "برای جستجو تایپ کنید"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/submit_line.html:31
+msgid "Save and view"
+msgstr "ذخیره و مشاهده"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/submit_line.html:38
+msgid "Save and add another"
+msgstr "ذخیره و افزودن دیگری"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/admin/submit_line.html:44
+msgid "Save as new"
+msgstr "ذخیره به عنوان جدید"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/registration/logged_out.html:11
+msgid "You have been successfully logged out from the administration"
+msgstr "شما با موفقیت از بخش مدیریت خارج شدید"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/registration/logged_out.html:16
+msgid "Thanks for spending some quality time with the web site today."
+msgstr "با تشکر از زمانی که امروز با این وب سایت گذراندید."
+
+#: venv/lib/python3.12/site-packages/unfold/templates/registration/logged_out.html:20
+msgid "Log in again"
+msgstr "ورود مجدد"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/registration/password_change_done.html:26
+msgid "Your password was changed."
+msgstr "رمز عبور شما تغییر یافت."
+
+#: venv/lib/python3.12/site-packages/unfold/templates/registration/password_change_form.html:35
+msgid ""
+"Please enter your old password, for security’s sake, and then enter your new "
+"password twice so we can verify you typed it in correctly."
+msgstr "لطفاً برای امنیت، رمز عبور قدیمی خود را وارد کنید، سپس رمز عبور جدید خود را دو بار وارد کنید تا بتوانیم تأیید کنیم که آن را به درستی تایپ کرده‌اید."
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/account_links.html:17
+msgid "View site"
+msgstr "مشاهده سایت"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/account_links.html:32
+msgid "Log out"
+msgstr "خروج"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/app_list.html:68
+msgid "All applications"
+msgstr "همه برنامه‌ها"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/app_list_default.html:31
+msgid "Add"
+msgstr "افزودن"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/boolean.html:10
+msgid "True"
+msgstr "درست"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/boolean.html:12
+msgid "False"
+msgstr "نادرست"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/change_list_filter_actions.html:6
+msgid "Apply Filters"
+msgstr "اعمال فیلترها"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/change_list_filter_actions.html:15
+msgid "Hide counts"
+msgstr "پنهان کردن تعداد"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/change_list_filter_actions.html:19
+msgid "Show counts"
+msgstr "نمایش تعداد"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/change_list_filter_actions.html:26
+msgid "Clear all filters"
+msgstr "پاک کردن همه فیلترها"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/delete_submit_line.html:5
+msgid "No, take me back"
+msgstr "خیر، مرا بازگردان"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/delete_submit_line.html:9
+msgid "Yes, I’m sure"
+msgstr "بله، مطمئنم"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/display_header.html:10
+msgid "Record picture"
+msgstr "تصویر رکورد"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/header_back_button.html:7
+msgid "Go back"
+msgstr "بازگشت"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/history.html:9
+msgid "Recent actions"
+msgstr "اقدامات اخیر"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/history.html:28
+msgid "Unknown content"
+msgstr "محتوای ناشناخته"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/messages/errornote.html:6
+msgid "Please correct the error below."
+msgstr "لطفاً خطای زیر را اصلاح کنید."
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/messages/errornote.html:8
+msgid "Please correct the errors below."
+msgstr "لطفاً خطاهای زیر را اصلاح کنید."
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/search.html:18
+msgid "Search apps and models..."
+msgstr "جستجوی برنامه‌ها و مدل‌ها..."
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/search.html:18
+msgid "Filter navigation items"
+msgstr "فیلتر موارد ناوبری"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/site_branding.html:3
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/site_branding.html:6
+msgid "Django administration"
+msgstr "مدیریت جنگو"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/theme_switch.html:15
+msgid "Dark"
+msgstr "تیره"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/theme_switch.html:22
+msgid "Light"
+msgstr "روشن"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/theme_switch.html:29
+msgid "System"
+msgstr "سیستم"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/helpers/welcomemsg.html:36
+msgid "Welcome,"
+msgstr "خوش آمدید،"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/widgets/clearable_file_input.html:6
+msgid "Image preview"
+msgstr "پیش‌نمایش تصویر"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/widgets/clearable_file_input.html:24
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/widgets/clearable_file_input_small.html:17
+msgid "Choose file to upload"
+msgstr "انتخاب فایل برای بارگذاری"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/widgets/related_widget_wrapper.html:16
+#, python-format
+msgid "Change selected %(model)s"
+msgstr "تغییر %(model)s انتخاب شده"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/widgets/related_widget_wrapper.html:26
+#, python-format
+msgid "Add another %(model)s"
+msgstr "افزودن %(model)s دیگر"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/widgets/related_widget_wrapper.html:35
+#, python-format
+msgid "View selected %(model)s"
+msgstr "مشاهده %(model)s انتخاب شده"
+
+#: venv/lib/python3.12/site-packages/unfold/templates/unfold/widgets/related_widget_wrapper.html:45
+#, python-format
+msgid "Delete selected %(model)s"
+msgstr "حذف %(model)s انتخاب شده"
+
+#: venv/lib/python3.12/site-packages/unfold/templatetags/unfold_list.py:113
+msgid "Select all objects on this page for an action"
+msgstr "انتخاب تمام اشیاء این صفحه برای یک اقدام"
+
+#: venv/lib/python3.12/site-packages/unfold/widgets.py:657
+msgid "Select currency"
+msgstr "انتخاب ارز"

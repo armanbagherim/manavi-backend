@@ -1,0 +1,11 @@
+env/
+**.pyc
+__pycache__/
+db.sqlite3
+/media/
+/static/
+/db_volume
+.env
+*.sqlite3
+.ruff_cache
+/venv/

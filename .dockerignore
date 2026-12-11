@@ -2,3 +2,11 @@ docker-compose.yml
 docker-compose.staging.yml
 docker-compose.dev.yml
 .gitlab-ci.yml
+.git
+.venv
+venv
+__pycache__
+*.pyc
+.env
+media
+db_volume

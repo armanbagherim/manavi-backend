@@ -28,6 +28,7 @@ class LandingStatistics(BaseModel):
 
 
 class Landing(BaseModel):
+    introduction_text = models.TextField(blank=True, default="", verbose_name="متن معرفی صفحه اصلی")
     hero_heading = models.CharField(max_length=180, blank=True, default="آموزش معنوی و طریق شکرگزاری")
     hero_subtitle = models.CharField(max_length=180, blank=True, default="")
     hero_description = models.TextField(blank=True, default="")
@@ -36,6 +37,13 @@ class Landing(BaseModel):
     hero_secondary_label = models.CharField(max_length=80, blank=True, default="")
     hero_secondary_url = models.CharField(max_length=500, blank=True, default="")
     hero_is_visible = models.BooleanField(default=True)
+    hero_audio = models.FileField(
+        upload_to="landing/prayer/",
+        verbose_name="فایل صوتی دعای شکرگزاری",
+        null=True,
+        blank=True,
+        validators=[FileExtensionValidator(allowed_extensions=["mp3", "wav", "ogg", "m4a", "aac", "flac", "opus", "webm"])],
+    )
     announcement_message = models.CharField(max_length=500, blank=True, default="")
     announcement_link_label = models.CharField(max_length=80, blank=True, default="")
     announcement_link_url = models.CharField(max_length=500, blank=True, default="")

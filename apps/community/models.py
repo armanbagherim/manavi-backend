@@ -214,7 +214,9 @@ class DonationCampaign(BaseModel):
 
     name = models.CharField(_("Name"), max_length=255)
     description = models.TextField(_("Description"), blank=True)
-    target_amount = models.DecimalField(_("Target Amount"), max_digits=14, decimal_places=0)
+    target_amount = models.DecimalField(
+        _("Target Amount"), max_digits=14, decimal_places=0, null=True, blank=True
+    )
     image = models.ImageField(_("Image"), upload_to="donation-campaigns/", null=True, blank=True)
     is_active = models.BooleanField(_("Is Active"), default=True, db_index=True)
 
@@ -233,8 +235,8 @@ class DonationCampaign(BaseModel):
 
     @property
     def progress_percent(self):
-        if not self.target_amount:
-            return 0
+        if self.target_amount is None or self.target_amount <= 0:
+            return None
         percent = float(self.raised_amount) / float(self.target_amount) * 100
         return round(min(percent, 100), 2)
 

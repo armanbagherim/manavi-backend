@@ -157,6 +157,8 @@ class LandingSerializer(EmptyOnUnsavedModelMixin, serializers.ModelSerializer):
             "hero_secondary_label",
             "hero_secondary_url",
             "hero_is_visible",
+            "hero_audio",
+            "introduction_text",
             "announcement",
             "statistics",
             "reviews",

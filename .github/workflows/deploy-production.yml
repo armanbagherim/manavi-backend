@@ -37,7 +37,9 @@ jobs:
           test "$(git -C "$path" remote get-url origin)" = "https://github.com/armanbagherim/manavi-backend.git"
           git -C "$path" checkout main
           if [ -n "$(git -C "$path" status --porcelain)" ]; then
-            git -C "$path" stash push --include-untracked \
+            git -C "$path" -c user.name="GitHub Actions deploy" \
+              -c user.email="github-actions@users.noreply.github.com" \
+              stash push --include-untracked \
               -m "preserve local changes before GitHub deploy $(date -u +%Y%m%dT%H%M%SZ)"
           fi
           git -C "$path" pull --ff-only origin main

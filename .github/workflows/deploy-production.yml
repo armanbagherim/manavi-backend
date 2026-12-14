@@ -1,0 +1,50 @@
+name: Deploy backend
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: production-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy on production server
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+        run: |
+          test -n "$DEPLOY_SSH_KEY"
+          mkdir -p "$HOME/.ssh"
+          chmod 700 "$HOME/.ssh"
+          printf '%s\n' "$DEPLOY_SSH_KEY" > "$HOME/.ssh/deploy_key"
+          printf '%s\n' '176.120.18.113 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDfKIZ1wIVB5hbrFmG2JDbuAUt4hEVUIVb/Z89taEV8I' > "$HOME/.ssh/known_hosts"
+          chmod 600 "$HOME/.ssh/deploy_key" "$HOME/.ssh/known_hosts"
+          ssh -i "$HOME/.ssh/deploy_key" \
+            -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes \
+            root@176.120.18.113 'bash -se' <<'REMOTE'
+          set -euo pipefail
+          exec 9>/var/lock/manavi-github-deploy.lock
+          flock -w 1800 9
+          path=/opt/manavi/amozesh-manavi-backend-staging
+          test "$(git -C "$path" remote get-url origin)" = "https://github.com/armanbagherim/manavi-backend.git"
+          git -C "$path" checkout main
+          if [ -n "$(git -C "$path" status --porcelain)" ]; then
+            git -C "$path" stash push --include-untracked \
+              -m "preserve local changes before GitHub deploy $(date -u +%Y%m%dT%H%M%SZ)"
+          fi
+          git -C "$path" pull --ff-only origin main
+          cd /opt/manavi/deploy
+          docker-compose build backend celery
+          docker-compose up -d --no-deps backend
+          docker-compose exec -T backend python manage.py migrate --check
+          docker-compose up -d --no-deps celery
+          docker-compose ps backend celery
+          REMOTE

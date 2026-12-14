@@ -20,14 +20,12 @@ jobs:
       - name: Deploy on production server
         env:
           DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
-          DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
         run: |
           test -n "$DEPLOY_SSH_KEY"
-          test -n "$DEPLOY_KNOWN_HOSTS"
           mkdir -p "$HOME/.ssh"
           chmod 700 "$HOME/.ssh"
           printf '%s\n' "$DEPLOY_SSH_KEY" > "$HOME/.ssh/deploy_key"
-          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > "$HOME/.ssh/known_hosts"
+          printf '%s\n' '176.120.18.113 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDfKIZ1wIVB5hbrFmG2JDbuAUt4hEVUIVb/Z89taEV8I' > "$HOME/.ssh/known_hosts"
           chmod 600 "$HOME/.ssh/deploy_key" "$HOME/.ssh/known_hosts"
           ssh -i "$HOME/.ssh/deploy_key" \
             -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes \

@@ -1,0 +1,124 @@
+name: Deploy backend to production
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: backend-production
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate production configuration
+        env:
+          API_DOMAIN: ${{ secrets.API_DOMAIN }}
+          SITE_URL: ${{ secrets.SITE_URL }}
+          FRONT_URL_PRD: ${{ secrets.FRONT_URL_PRD }}
+          POSTGRES_USER: ${{ secrets.POSTGRES_USER }}
+          POSTGRES_PASSWORD: ${{ secrets.POSTGRES_PASSWORD }}
+          POSTGRES_DB: ${{ secrets.POSTGRES_DB }}
+          EMAIL_HOST: ${{ secrets.EMAIL_HOST }}
+          EMAIL_PORT: ${{ secrets.EMAIL_PORT }}
+          EMAIL_HOST_PASSWORD: ${{ secrets.EMAIL_HOST_PASSWORD }}
+          EMAIL_HOST_USER: ${{ secrets.EMAIL_HOST_USER }}
+          EMAIL_USE_TLS: ${{ secrets.EMAIL_USE_TLS }}
+          MESSAGING_KAVENEGAR_APIKEY: ${{ secrets.MESSAGING_KAVENEGAR_APIKEY }}
+          MESSAGING_NAJVA_APIKEY: ${{ secrets.MESSAGING_NAJVA_APIKEY }}
+          MESSAGING_NAJVA_TOKEN: ${{ secrets.MESSAGING_NAJVA_TOKEN }}
+          SECRET_KEY: ${{ secrets.SECRET_KEY }}
+          ZARINPAL_MERCHANT_ID_PRD: ${{ secrets.ZARINPAL_MERCHANT_ID_PRD }}
+          ZARINPAL_SANDBOX_PRD: ${{ secrets.ZARINPAL_SANDBOX_PRD }}
+          CI_REGISTRY_IMAGE: ${{ secrets.CI_REGISTRY_IMAGE }}
+          CI_REGISTRY_URL: ${{ secrets.CI_REGISTRY_URL }}
+          CI_REGISTRY_USER: ${{ secrets.CI_REGISTRY_USER }}
+          CI_REGISTRY_PASS: ${{ secrets.CI_REGISTRY_PASS }}
+          CI_DOCKER_CONFIG: ${{ secrets.CI_DOCKER_CONFIG }}
+          SHDCKUBECONFIG: ${{ secrets.SHDCKUBECONFIG }}
+          SHDCHELMREPO: ${{ secrets.SHDCHELMREPO }}
+          REQUIRED_SECRETS: >-
+            API_DOMAIN SITE_URL FRONT_URL_PRD POSTGRES_USER POSTGRES_PASSWORD
+            POSTGRES_DB EMAIL_HOST EMAIL_PORT EMAIL_HOST_PASSWORD EMAIL_HOST_USER
+            EMAIL_USE_TLS MESSAGING_KAVENEGAR_APIKEY MESSAGING_NAJVA_APIKEY
+            MESSAGING_NAJVA_TOKEN SECRET_KEY ZARINPAL_MERCHANT_ID_PRD
+            ZARINPAL_SANDBOX_PRD CI_REGISTRY_IMAGE CI_REGISTRY_URL
+            CI_REGISTRY_USER CI_REGISTRY_PASS CI_DOCKER_CONFIG
+            SHDCKUBECONFIG SHDCHELMREPO
+        run: |
+          for name in $REQUIRED_SECRETS; do
+            if [ -z "${!name}" ]; then
+              echo "::error::Missing production secret: $name"
+              exit 1
+            fi
+          done
+
+      - name: Log in to container registry
+        uses: docker/login-action@v3
+        with:
+          registry: ${{ secrets.CI_REGISTRY_URL }}
+          username: ${{ secrets.CI_REGISTRY_USER }}
+          password: ${{ secrets.CI_REGISTRY_PASS }}
+
+      - name: Build and push backend image
+        env:
+          IMAGE: ${{ secrets.CI_REGISTRY_IMAGE }}:main-${{ github.sha }}
+        run: |
+          docker build \
+            --build-arg BASE_IMAGE=docker.arvancloud.ir/tiangolo/uwsgi-nginx:python3.10 \
+            --tag "$IMAGE" .
+          docker push "$IMAGE"
+
+      - uses: azure/setup-kubectl@v4
+      - uses: azure/setup-helm@v4
+
+      - name: Configure Kubernetes and Helm
+        env:
+          KUBECONFIG_BASE64: ${{ secrets.SHDCKUBECONFIG }}
+          HELM_REPOSITORIES_BASE64: ${{ secrets.SHDCHELMREPO }}
+        run: |
+          mkdir -p "$HOME/.kube" "$HOME/.config/helm"
+          printf '%s' "$KUBECONFIG_BASE64" | base64 -d > "$HOME/.kube/config"
+          chmod 600 "$HOME/.kube/config"
+          printf '%s' "$HELM_REPOSITORIES_BASE64" | base64 -d > "$HOME/.config/helm/repositories.yaml"
+
+      - name: Deploy backend and apply database migrations
+        env:
+          IMAGE: ${{ secrets.CI_REGISTRY_IMAGE }}:main-${{ github.sha }}
+          API_DOMAIN: ${{ secrets.API_DOMAIN }}
+          SITE_URL: ${{ secrets.SITE_URL }}
+          FRONT_URL_PRD: ${{ secrets.FRONT_URL_PRD }}
+          POSTGRES_USER: ${{ secrets.POSTGRES_USER }}
+          POSTGRES_PASSWORD: ${{ secrets.POSTGRES_PASSWORD }}
+          POSTGRES_DB: ${{ secrets.POSTGRES_DB }}
+          EMAIL_HOST: ${{ secrets.EMAIL_HOST }}
+          EMAIL_PORT: ${{ secrets.EMAIL_PORT }}
+          EMAIL_HOST_PASSWORD: ${{ secrets.EMAIL_HOST_PASSWORD }}
+          EMAIL_HOST_USER: ${{ secrets.EMAIL_HOST_USER }}
+          EMAIL_USE_TLS: ${{ secrets.EMAIL_USE_TLS }}
+          MESSAGING_KAVENEGAR_APIKEY: ${{ secrets.MESSAGING_KAVENEGAR_APIKEY }}
+          MESSAGING_NAJVA_APIKEY: ${{ secrets.MESSAGING_NAJVA_APIKEY }}
+          MESSAGING_NAJVA_TOKEN: ${{ secrets.MESSAGING_NAJVA_TOKEN }}
+          SECRET_KEY: ${{ secrets.SECRET_KEY }}
+          ZARINPAL_MERCHANT_ID_PRD: ${{ secrets.ZARINPAL_MERCHANT_ID_PRD }}
+          ZARINPAL_SANDBOX_PRD: ${{ secrets.ZARINPAL_SANDBOX_PRD }}
+          CI_DOCKER_CONFIG: ${{ secrets.CI_DOCKER_CONFIG }}
+          PROD_NAMESPACE: manavi-backend-prd
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gettext-base
+          envsubst < values.prd.yaml > "$RUNNER_TEMP/helm-values.yaml"
+          helm repo update
+          helm upgrade --install "$PROD_NAMESPACE" bernet/django-stack \
+            -f "$RUNNER_TEMP/helm-values.yaml" \
+            --namespace "$PROD_NAMESPACE" --create-namespace --wait --timeout 10m
+          kubectl get pods -n "$PROD_NAMESPACE" -o wide

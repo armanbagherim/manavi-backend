@@ -233,6 +233,7 @@ class LearningPathSerializer(serializers.ModelSerializer):
 
 
 class CourseDetailSerializer(serializers.ModelSerializer):
+    has_presenting = serializers.SerializerMethodField()
     is_free = serializers.ReadOnlyField()
     final_price = serializers.ReadOnlyField()
     has_discount = serializers.ReadOnlyField()
@@ -280,6 +281,7 @@ class CourseDetailSerializer(serializers.ModelSerializer):
             "prologue_file_name",
             "presenting_text",
             "presenting_url",
+            "has_presenting",
             "author",
             "category",
             "type",
@@ -497,6 +499,9 @@ class CourseDetailSerializer(serializers.ModelSerializer):
         if has_access:
             return obj.presenting_url
         return None
+
+    def get_has_presenting(self, obj):
+        return bool(obj.presenting_url)
 
     def get_faqs(self, obj):
         faqs = obj.faqs.filter(is_active=True).order_by("-priority", "-created_at")

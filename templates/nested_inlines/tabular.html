@@ -8,11 +8,12 @@
     id="{{ inline_admin_formset.formset.prefix }}-group"
     data-inline-type="stacked"
     data-inline-formset="{{ inline_admin_formset.inline_formset_data }}"
-    data-inline-model="{{ inline_admin_formset.inline_model_id }}">
+    data-inline-model="{{ inline_admin_formset.inline_model_id }}"
+    {% if not is_nested %}{% if inline_opts.tab %}x-show="activeTab == '{{ inline_opts.verbose_name|slugify }}'"{% else %}x-show="activeTab == 'general'"{% endif %}{% endif %}>
     <div class="tabular inline-related {% if forloop.last and inline_admin_formset.has_add_permission %}last-related{% endif %}">
     <fieldset class="module djn-fieldset {{ inline_admin_formset.classes }}">
 
-    <h2>
+    <h2{% if inline_opts.tab and not is_nested %} class="hidden"{% endif %}>
         {% if inline_admin_formset.opts.title %}{{ inline_admin_formset.opts.title }}{% else %}{{ inline_admin_formset.opts.verbose_name_plural|capfirst }}{% endif %}
     </h2>
 

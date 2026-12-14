@@ -79,6 +79,20 @@ class EpisodeInline(CustomNestedTabularInline):
     ]
     readonly_fields = ["slug"]
 
+    def formfield_for_dbfield(self, db_field, request, **kwargs):
+        labels = {
+            "title": "عنوان قسمت",
+            "file": "فایل رسانه",
+            "priority": "ترتیب",
+            "estimated_time": "زمان تخمینی (دقیقه)",
+            "duration_seconds": "مدت واقعی (ثانیه)",
+            "is_downloadable": "قابل دانلود",
+            "is_active": "وضعیت انتشار",
+        }
+        if db_field.name in labels:
+            kwargs["label"] = labels[db_field.name]
+        return super().formfield_for_dbfield(db_field, request, **kwargs)
+
     def get_extra(self, request, obj=None, **kwargs):
         if obj:
             return 0
@@ -102,18 +116,26 @@ class ChapterInline(CustomNestedTabularInline):
     inlines = [EpisodeInline]
     tab = True  # Add this to make it appear in tabs
 
+    def formfield_for_dbfield(self, db_field, request, **kwargs):
+        if db_field.name == "title":
+            kwargs["label"] = "عنوان فصل"
+        elif db_field.name == "priority":
+            kwargs["label"] = "ترتیب فصل"
+        return super().formfield_for_dbfield(db_field, request, **kwargs)
+
     def total_time_display(self, obj):
         if obj.pk:
-            return f"{obj.total_time} {_('minutes')}"
-        return f"0 {_('minutes')}"
+            hours, minutes = divmod(obj.total_time, 60)
+            return f"{hours} ساعت و {minutes} دقیقه" if hours else f"{minutes} دقیقه"
+        return "۰ دقیقه"
 
     total_time_display.short_description = _("Total Time")
 
     def episodes_count_display(self, obj):
         if obj.pk:
             count = obj.episodes.count()
-            return f"{count} {_('episodes')}"
-        return f"0 {_('episodes')}"
+            return f"{count} قسمت"
+        return "۰ قسمت"
 
     episodes_count_display.short_description = _("Episodes Count")
 
@@ -215,7 +237,7 @@ class CourseAdmin(NestedCourseAdmin):
 
     fieldsets = (
         (
-            _("Basic Information"),
+            _("Course Information"),
             {
                 "fields": (
                     "title",
@@ -223,33 +245,27 @@ class CourseAdmin(NestedCourseAdmin):
                     "description",
                     "description_visible",
                     "slug",
+                    "type",
+                    "status",
+                    "level",
+                    "author",
+                    "category",
+                    "is_active",
                 ),
                 "classes": ("tab",),
             },
         ),
         (
             _("Learning Content"),
-            {"fields": ("goals", "syllabus", "schedule_text"), "classes": ("tab",)},
-        ),
-        (_("Rich Content"), {"fields": ("rich_content",), "classes": ("tab",)}),
-        (
-            _("Prologue"),
             {
                 "fields": (
-                    "prologue_text",
-                    "prologue_file",
-                    "prologue_file_name",
+                    "goals",
+                    "syllabus",
+                    "schedule_text",
+                    "rich_content",
                 ),
                 "classes": ("tab",),
             },
-        ),
-        (
-            _("Course Type & Status"),
-            {"fields": ("type", "status", "level"), "classes": ("tab",)},
-        ),
-        (
-            _("Card Details"),
-            {"fields": ("duration_minutes", "sessions_count"), "classes": ("tab",)},
         ),
         (
             _("Media & Pricing"),
@@ -260,18 +276,19 @@ class CourseAdmin(NestedCourseAdmin):
                     "price",
                     "final_price_display",
                     "has_discount_display",
+                    "prologue_text",
+                    "prologue_file",
+                    "prologue_file_name",
                 ),
                 "classes": ("tab",),
             },
         ),
         (
-            _("Author & Category"),
-            {"fields": ("author", "category"), "classes": ("tab",)},
-        ),
-        (
-            _("Presenting"),
+            _("Course Details"),
             {
                 "fields": (
+                    "duration_minutes",
+                    "sessions_count",
                     "presenting_text",
                     "presenting_url",
                 ),
@@ -289,7 +306,6 @@ class CourseAdmin(NestedCourseAdmin):
                 "classes": ("tab",),
             },
         ),
-        (_("Status"), {"fields": ("is_active",), "classes": ("tab",)}),
         (_("Comments"), {"fields": [], "classes": ("tab", "CommentGenericInline")}),
         (
             _("Timestamps"),
@@ -385,8 +401,9 @@ class CourseAdmin(NestedCourseAdmin):
 
     def total_time_display(self, obj):
         if obj.pk:
-            return f"{obj.total_time} {_('minutes')}"
-        return f"0 {_('minutes')}"
+            hours, minutes = divmod(obj.total_time, 60)
+            return f"{hours} ساعت و {minutes} دقیقه" if hours else f"{minutes} دقیقه"
+        return "۰ دقیقه"
 
     total_time_display.short_description = _("Total Time")
 

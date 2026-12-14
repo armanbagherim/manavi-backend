@@ -224,6 +224,293 @@
     display: table;
 }
 
+/* Keep each chapter distinct and visually group its nested episodes. */
+#chapters-group .chapter-overview {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.65rem;
+    margin-block-end: 0.75rem;
+}
+
+#chapters-group .chapter-overview > div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    min-width: 0;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.65rem;
+    background: #fff;
+}
+
+#chapters-group .chapter-overview span {
+    color: #64748b;
+    font-size: 0.75rem;
+}
+
+#chapters-group .chapter-overview strong {
+    color: #0f172a;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+#chapters-group,
+#chapters-group .tabular,
+#chapters-group .djn-fieldset {
+    width: 100%;
+    min-width: 0;
+}
+
+#chapters-group > .tabular > .djn-fieldset > .admin-inline-datagrid-scroll > .djn-table {
+    width: 100%;
+    min-width: 1100px;
+    table-layout: fixed;
+    border-collapse: separate;
+    border-spacing: 0 0.65rem;
+}
+
+#chapters-group .djn-table .djn-th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    padding: 0.65rem 0.75rem;
+    color: #64748b;
+    background: #f8fafc;
+    font-size: 0.75rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+#chapters-group > .tabular > .djn-fieldset > .admin-inline-datagrid-scroll > .djn-table > .djn-tbody.djn-item > .djn-tr:first-child > .djn-td {
+    border-block: 1px solid var(--admin-grid-border);
+    background: #fff;
+}
+
+#chapters-group > .tabular > .djn-fieldset > .admin-inline-datagrid-scroll > .djn-table > .djn-tbody.djn-item > .djn-tr:first-child > .djn-td:first-child {
+    border-inline-start: 1px solid var(--admin-grid-border);
+    border-start-start-radius: 0.8rem;
+    border-end-start-radius: 0.8rem;
+}
+
+#chapters-group > .tabular > .djn-fieldset > .admin-inline-datagrid-scroll > .djn-table > .djn-tbody.djn-item > .djn-tr:first-child > .djn-td:last-child {
+    border-inline-end: 1px solid var(--admin-grid-border);
+    border-start-end-radius: 0.8rem;
+    border-end-end-radius: 0.8rem;
+}
+
+#chapters-group > .tabular > .djn-fieldset > .admin-inline-datagrid-scroll > .djn-table > .djn-tbody.djn-item > .djn-tr:first-child > .field-title {
+    width: 42%;
+}
+
+#chapters-group > .tabular > .djn-fieldset > .admin-inline-datagrid-scroll > .djn-table > .djn-tbody.djn-item > .djn-tr:first-child > .field-title input {
+    width: 100%;
+    min-width: 0;
+}
+
+#chapters-group .djn-group-nested {
+    margin-block-start: 0.25rem;
+}
+
+#chapters-group .djn-group-nested .djn-fieldset {
+    border: 1px solid var(--admin-grid-border);
+    border-radius: 0 0 0.8rem 0.8rem;
+    padding: 0.5rem 0.75rem 0.75rem;
+    background: #f8fafc;
+}
+
+#chapters-group .djn-group-nested .djn-table {
+    width: 100%;
+    min-width: 1100px;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border: 1px solid var(--admin-grid-border);
+    border-radius: 0.65rem;
+    background: #fff;
+}
+
+#chapters-group .djn-group-nested .djn-tbody.djn-item > .djn-tr {
+    height: 3.25rem;
+}
+
+#chapters-group .djn-group-nested .djn-tbody.djn-item:hover > .djn-tr {
+    background: #f0fdfa;
+}
+
+#chapters-group .djn-group-nested .djn-td {
+    padding: 0.4rem 0.6rem;
+    border-bottom: 1px solid #e2e8f0;
+    white-space: nowrap;
+}
+
+#chapters-group > .tabular .original p,
+#chapters-group .djn-group-nested .original p {
+    display: none;
+}
+
+#chapters-group .djn-group-nested .field-title {
+    width: 28%;
+    min-width: 280px;
+}
+
+#chapters-group .djn-group-nested .field-title input {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+#chapters-group .djn-group-nested .field-file {
+    max-width: 22rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+#chapters-group .djn-group-nested input:not([type="checkbox"]),
+#chapters-group .djn-group-nested select {
+    min-height: 2.25rem;
+    border-radius: 0.5rem;
+    padding: 0.35rem 0.55rem;
+}
+
+#chapters-group .chapter-collapse-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.85rem;
+    height: 1.85rem;
+    margin-inline-end: 0.45rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.5rem;
+    color: #475569;
+    background: #fff;
+    cursor: pointer;
+}
+
+#chapters-group .chapter-collapse-toggle:hover,
+#chapters-group .chapter-collapse-toggle:focus-visible {
+    border-color: #0d9488;
+    color: #0d9488;
+    outline: 2px solid rgb(13 148 136 / 0.2);
+}
+
+#chapters-group .djn-tbody.chapter-collapsed .djn-tr:has(.djn-group-nested) {
+    display: none;
+}
+
+#chapters-group .chapter-episode-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    align-items: center;
+    padding: 0.75rem;
+    margin-block-end: 0.5rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    background: #fff;
+}
+
+#chapters-group .chapter-episode-tools .sr-only {
+    display: none;
+}
+
+#chapters-group .chapter-episode-tools input[type="search"] {
+    width: 15rem;
+    min-width: 11rem;
+}
+
+#chapters-group .chapter-episode-tools .episode-select-all {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    white-space: nowrap;
+}
+
+#chapters-group .chapter-episode-tools button {
+    flex: 0 0 auto;
+    padding-inline: 0.55rem;
+    font-size: 0.75rem;
+}
+
+#chapters-group .chapter-episode-tools input,
+#chapters-group .chapter-episode-tools select {
+    min-height: 2.4rem;
+    max-width: 20rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 0.55rem;
+    padding: 0.4rem 0.7rem;
+    background: #fff;
+}
+
+#chapters-group .chapter-episode-tools button {
+    min-height: 2.4rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 0.55rem;
+    padding: 0.4rem 0.65rem;
+    color: #334155;
+    background: #fff;
+    cursor: pointer;
+}
+
+#chapters-group .chapter-episode-tools button:hover {
+    border-color: #0d9488;
+    color: #0f766e;
+}
+
+#chapters-group .episode-row-select {
+    margin-inline-end: 0.5rem;
+}
+
+#chapters-group .inline-drag-handle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.65rem;
+    height: 1.8rem;
+    margin-inline-end: 0.25rem;
+    border: 0;
+    border-radius: 0.4rem;
+    color: #94a3b8;
+    background: transparent;
+    cursor: grab;
+    font-size: 1.1rem;
+}
+
+#chapters-group .inline-drag-handle:hover,
+#chapters-group .inline-drag-handle:focus-visible {
+    color: #0d9488;
+    background: #f0fdfa;
+    outline: 2px solid rgb(13 148 136 / 0.25);
+}
+
+#chapters-group .inline-dragging {
+    opacity: 0.45;
+}
+
+#chapters-group .episode-selected > .djn-tr {
+    background: #f0fdfa;
+}
+
+#chapters-group .djn-group-root > .tabular > .djn-fieldset > .admin-inline-datagrid-scroll > .djn-table > .djn-tbody.djn-item > .djn-tr:has(> .djn-td > .djn-group-nested) > .djn-td {
+    padding: 0.5rem 1rem 1rem;
+}
+
+@media (max-width: 768px) {
+    #chapters-group .chapter-overview {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #chapters-group > .tabular > .djn-fieldset > .admin-inline-datagrid-scroll > .djn-table,
+    #chapters-group .djn-group-nested .djn-table {
+        min-width: 1000px;
+    }
+
+    #chapters-group .chapter-episode-tools input[type="search"] {
+        width: min(100%, 20rem);
+    }
+}
+
 @media (max-width: 768px) {
     .admin-datagrid-card {
         border-radius: 0.75rem;

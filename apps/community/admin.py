@@ -233,14 +233,11 @@ class DonationCampaignAdmin(BaseModelAdmin):
     list_display = (
         "name",
         "target_amount",
-        "raised_amount",
-        "progress_percent",
         "is_active",
         "created_at",
     )
     list_filter = ("is_active",)
     search_fields = ("name", "description")
-    readonly_fields = ("raised_amount", "progress_percent")
 
 
 @admin.register(Donation)

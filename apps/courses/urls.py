@@ -7,6 +7,7 @@ from .views import (
     CourseDetailView,
     CourseListView,
     EpisodeDownloadView,
+    EnrollFreeCourseView,
     LearningPathDetailView,
     LearningPathListView,
     MarkEpisodeWatchedView,
@@ -28,6 +29,11 @@ urlpatterns = [
         name="category-detail",
     ),
     path("basket/add/", AddCourseToBasketView.as_view(), name="add-course-to-basket"),
+    path(
+        "<int:course_id>/enroll/",
+        EnrollFreeCourseView.as_view(),
+        name="enroll-free-course",
+    ),
     path(
         "episode/<int:episode_id>/watch/",
         MarkEpisodeWatchedView.as_view(),

@@ -1,6 +1,7 @@
 from datetime import timedelta
 
 from django.core.exceptions import ValidationError
+from django.core.files.uploadedfile import SimpleUploadedFile
 from django.test import SimpleTestCase
 from django.utils import timezone
 
@@ -9,6 +10,12 @@ from apps.landing.serializers import LandingSerializer
 
 
 class HomepageContentTests(SimpleTestCase):
+    def test_prayer_audio_rejects_non_audio_extensions(self):
+        field = Landing._meta.get_field("hero_audio")
+        field.clean(SimpleUploadedFile("prayer.mp3", b"audio"), Landing())
+        with self.assertRaises(ValidationError):
+            field.clean(SimpleUploadedFile("prayer.svg", b"<svg/>"), Landing())
+
     def test_announcement_respects_schedule_and_status(self):
         landing = Landing(announcement_message="خبر", announcement_is_active=True)
         now = timezone.now()

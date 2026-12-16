@@ -220,8 +220,8 @@ class DonationCreateSerializer(serializers.Serializer):
 
 class DonationCampaignSerializer(serializers.ModelSerializer):
     image_url = serializers.SerializerMethodField()
-    raised_amount = serializers.DecimalField(max_digits=14, decimal_places=0, read_only=True)
-    progress_percent = serializers.FloatField(read_only=True)
+    raised_amount = serializers.SerializerMethodField()
+    progress_percent = serializers.SerializerMethodField()
 
     class Meta:
         model = DonationCampaign
@@ -245,6 +245,12 @@ class DonationCampaignSerializer(serializers.ModelSerializer):
             url = obj.image.url
             return request.build_absolute_uri(url) if request else url
         return None
+
+    def get_raised_amount(self, obj):
+        return obj.raised_amount if obj.target_amount and obj.target_amount > 0 else None
+
+    def get_progress_percent(self, obj):
+        return obj.progress_percent
 
 
 class EventSerializer(serializers.ModelSerializer):

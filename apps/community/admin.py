@@ -263,6 +263,7 @@ class EventTicketInline(admin.TabularInline):
 @admin.register(Event)
 class EventAdmin(BaseModelAdmin):
     list_display = (
+        "image_preview",
         "title",
         "event_type",
         "event_date",
@@ -276,6 +277,31 @@ class EventAdmin(BaseModelAdmin):
     list_filter = ("event_type", "is_active", "seats_enabled")
     search_fields = ("title", "description")
     inlines = [EventTicketInline]
+    fields = (
+        "title",
+        "description",
+        "image",
+        "event_type",
+        "event_date",
+        "end_date",
+        "online_url",
+        "address",
+        "capacity",
+        "seats_enabled",
+        "total_seats",
+        "price",
+        "is_active",
+    )
+
+    @admin.display(description=_("تصویر"))
+    def image_preview(self, obj):
+        if not obj.image:
+            return "—"
+        return format_html(
+            '<img src="{}" alt="{}" style="width:72px;height:48px;object-fit:cover;border-radius:6px" />',
+            obj.image.url,
+            obj.title,
+        )
 
     @admin.display(description=_("صندلیهای موجود"))
     def available_seats(self, obj):

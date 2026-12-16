@@ -434,6 +434,8 @@ class CourseDetailSerializer(serializers.ModelSerializer):
         if not request or not request.user.is_authenticated:
             return False
 
+        if obj.is_free:
+            return obj.tracks.filter(user=request.user).exists()
         return CoursePermissionMixin._user_has_purchased_course(request.user, obj)
 
     def get_latest_watched_chapter(self, obj):
@@ -678,6 +680,8 @@ class CourseListSerializer(serializers.ModelSerializer):
         if not request or not request.user.is_authenticated:
             return False
 
+        if obj.is_free:
+            return obj.tracks.filter(user=request.user).exists()
         return CoursePermissionMixin._user_has_purchased_course(request.user, obj)
 
     def get_progress(self, obj):

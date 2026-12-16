@@ -5,6 +5,7 @@ from rest_framework import status
 from rest_framework.test import APIClient, APITestCase
 
 from apps.courses.models import Category, Chapter, Course, Episode
+from apps.order.models import Basket, BasketItem
 
 User = get_user_model()
 
@@ -259,6 +260,54 @@ class AddCourseToBasketViewTest(APITestCase):
         data = {"course_id": 99999}
         response = self.client.post(self.add_to_basket_url, data)
         self.assertEqual(response.status_code, status.HTTP_400_BAD_REQUEST)
+
+
+class FreeCourseEnrollmentViewTest(APITestCase):
+    def setUp(self):
+        self.user = User.objects.create(username="free-course-user", email="free@example.com")
+        self.category = Category.objects.create(title="Free courses", slug="free-courses", is_active=True)
+        self.course = Course.objects.create(
+            title="Free course",
+            sub_title="",
+            description="Free course",
+            author=self.user,
+            category=self.category,
+            price=0,
+            slug="free-course",
+            is_active=True,
+        )
+        self.url = reverse("courses:enroll-free-course", kwargs={"course_id": self.course.id})
+
+    def test_authenticated_user_enrolls_without_order_and_free_item_leaves_basket(self):
+        self.client.force_authenticate(user=self.user)
+        basket = Basket.objects.create(user=self.user)
+        BasketItem.objects.create(
+            basket=basket,
+            course=self.course,
+            type_item=BasketItem.ItemType.COURSE,
+        )
+
+        response = self.client.post(self.url)
+
+        self.assertEqual(response.status_code, status.HTTP_200_OK)
+        self.assertTrue(self.course.tracks.filter(user=self.user).exists())
+        self.assertFalse(basket.items.filter(course=self.course).exists())
+        detail = self.client.get(reverse("courses:course-detail", kwargs={"id": self.course.id}))
+        self.assertTrue(detail.data["has_bought"])
+
+    def test_anonymous_user_cannot_enroll(self):
+        response = self.client.post(self.url)
+        self.assertEqual(response.status_code, status.HTTP_401_UNAUTHORIZED)
+
+    def test_paid_course_cannot_use_free_enrollment(self):
+        self.client.force_authenticate(user=self.user)
+        self.course.price = 100
+        self.course.save()
+
+        response = self.client.post(self.url)
+
+        self.assertEqual(response.status_code, status.HTTP_400_BAD_REQUEST)
+        self.assertFalse(self.course.tracks.filter(user=self.user).exists())
 
 
 class MarkEpisodeWatchedViewTest(APITestCase):

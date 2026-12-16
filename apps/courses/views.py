@@ -632,6 +632,33 @@ class AddCourseToBasketView(generics.CreateAPIView, SessionBasketMixin):
         )
 
 
+class EnrollFreeCourseView(APIView):
+    """Enroll an authenticated user in a free course without creating an order."""
+
+    permission_classes = [IsAuthenticated]
+
+    def post(self, request, course_id):
+        course = get_object_or_404(Course, id=course_id, is_active=True)
+        if not course.is_free:
+            return Response(
+                {"detail": _("Only free courses can be enrolled this way.")},
+                status=status.HTTP_400_BAD_REQUEST,
+            )
+
+        with transaction.atomic():
+            CourseTrack.objects.get_or_create(user=request.user, course=course)
+            BasketItem.objects.filter(
+                basket__user=request.user,
+                basket__is_active=True,
+                course=course,
+            ).delete()
+
+        return Response(
+            {"course_id": course.id, "enrolled": True},
+            status=status.HTTP_200_OK,
+        )
+
+
 class CategoryListView(generics.ListAPIView):
     """
     API endpoint for listing active course categories with search and ordering capabilities.

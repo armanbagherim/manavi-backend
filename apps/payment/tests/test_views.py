@@ -1,8 +1,9 @@
 from django.contrib.auth import get_user_model
-from django.test import TestCase
+from django.test import RequestFactory, TestCase
 from rest_framework.test import APIClient
 
 from apps.payment.models import Gateway, Transaction, Wallet
+from apps.payment.payment_services import AutoPayService
 
 User = get_user_model()
 
@@ -52,6 +53,18 @@ class PaymentCallbackViewTest(TestCase):
 
         # Should return a response (status may vary based on implementation)
         self.assertIsNotNone(response)
+
+
+class CallbackUrlTest(TestCase):
+    def test_callback_uses_request_origin_not_site_url(self):
+        transaction = Transaction(reference_id="ref-123", type=1)
+        request = RequestFactory().get(
+            "/api/v1/community/events/1/register/",
+            HTTP_HOST="api.example.com:8000",
+        )
+        url = AutoPayService.generate_callback_url(request, transaction)
+        self.assertTrue(url.startswith("http://api.example.com:8000/"), url)
+        self.assertIn("/payment-callback/1/ref-123/", url)
 
 
 class GatewayModelTest(TestCase):

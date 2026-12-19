@@ -340,7 +340,7 @@ class EventSeatsView(APIView):
             seat_number=""
         )
         return Response({
-            "total_seats": event.total_seats,
+            "total_seats": event.effective_total_seats,
             "taken_seats": list(taken.values_list("seat_number", flat=True)),
         })
 
@@ -363,8 +363,15 @@ class EventRegisterView(APIView):
         existing = event.tickets.filter(user=request.user, status__in=[EventTicket.Status.ACTIVE, EventTicket.Status.PENDING])
         if existing.exists():
             pending = existing.filter(status=EventTicket.Status.PENDING, group_leader__isnull=True).first()
-            if pending and hasattr(pending, "payment_request") and pending.payment_request.payment_url:
-                return Response({"terminal_url": pending.payment_request.payment_url})
+            if pending and hasattr(pending, "payment_request"):
+                # Never reuse a stored gateway URL: ZarinPal authorities
+                # expire, which strands the user on the gateway error page.
+                fresh = pending.payment_request.pay_request(request)
+                if fresh.terminal_url:
+                    pending.payment_request.payment_url = fresh.terminal_url
+                    pending.payment_request.save(update_fields=["payment_url"])
+                    return Response(fresh.to_dict(), status=status.HTTP_200_OK)
+                return Response({"error": fresh.msg or "خطا در شروع پرداخت"}, status=400)
             return Response({"error": "برای این رویداد بلیت فعال یا پرداخت در انتظار دارید؛ بلیت‌های خود را در پروفایل بررسی کنید."}, status=400)
         legacy_seat = data.get("seat_number", "").strip()
         seats = data.get("seat_numbers")
@@ -372,8 +379,9 @@ class EventRegisterView(APIView):
             if legacy_seat and (not legacy_seat.isascii() or not legacy_seat.isdigit()):
                 return Response({"error": "شماره صندلی نامعتبر است."}, status=400)
             seats = [int(legacy_seat)] if legacy_seat else []
-        if event.seats_enabled:
-            if not event.total_seats or not seats or len(seats) != len(set(seats)) or any(s < 1 or s > event.total_seats for s in seats):
+        if event.effective_seats_enabled:
+            total_seats = event.effective_total_seats
+            if not total_seats or not seats or len(seats) != len(set(seats)) or any(s < 1 or s > total_seats for s in seats):
                 return Response({"error": "لطفاً صندلی‌های معتبر و متفاوت انتخاب کنید."}, status=400)
         elif seats:
             return Response({"error": "انتخاب صندلی برای این رویداد فعال نیست."}, status=400)

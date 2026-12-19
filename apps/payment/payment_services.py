@@ -139,15 +139,19 @@ class BasePayService(ABC):
     def generate_callback_url(
         http_request: HttpRequest, transaction: Transaction
     ) -> str:
-        backend_url = settings.SITE_URL.rstrip("/")
         callback = reverse(
             "payment_callback",
             kwargs={"trans": transaction.reference_id, "type": transaction.type},
         )
 
-        full_url = backend_url + callback
+        # Build from the actual API request the browser just made. SITE_URL
+        # may point at the frontend origin, which 404s the gateway's
+        # "back to merchant" button and breaks the return flow.
+        if http_request is not None:
+            return http_request.build_absolute_uri(callback)
 
-        return full_url
+        backend_url = settings.SITE_URL.rstrip("/")
+        return backend_url + callback
 
     @staticmethod
     def generate_fronted_callback_url(transaction: Transaction):

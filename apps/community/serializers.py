@@ -257,8 +257,8 @@ class EventSerializer(serializers.ModelSerializer):
     registered_count = serializers.IntegerField(read_only=True)
     is_full = serializers.BooleanField(read_only=True)
     is_free = serializers.BooleanField(read_only=True)
-    seats_enabled = serializers.BooleanField(read_only=True)
-    total_seats = serializers.IntegerField(read_only=True, allow_null=True)
+    seats_enabled = serializers.SerializerMethodField()
+    total_seats = serializers.SerializerMethodField()
     available_seats = serializers.IntegerField(read_only=True, allow_null=True)
     my_ticket_status = serializers.SerializerMethodField()
     image_url = serializers.SerializerMethodField()
@@ -295,6 +295,12 @@ class EventSerializer(serializers.ModelSerializer):
             url = obj.image.url
             return request.build_absolute_uri(url) if request else url
         return None
+
+    def get_seats_enabled(self, obj):
+        return obj.effective_seats_enabled
+
+    def get_total_seats(self, obj):
+        return obj.effective_total_seats
 
     def get_my_ticket_status(self, obj):
         request = self.context.get("request")

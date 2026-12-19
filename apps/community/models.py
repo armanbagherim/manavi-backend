@@ -357,10 +357,20 @@ class Event(BaseModel):
         return self.tickets.filter(status=EventTicket.Status.ACTIVE).count()
 
     @property
+    def effective_seats_enabled(self):
+        # Paid events with a capacity always offer numbered seat reservation,
+        # even when the admin did not flip the seats flag.
+        return self.seats_enabled or (not self.is_free and bool(self.capacity))
+
+    @property
+    def effective_total_seats(self):
+        if not self.effective_seats_enabled:
+            return None
+        return self.total_seats or self.capacity
+
+    @property
     def seat_capacity(self):
-        if self.seats_enabled and self.total_seats:
-            return self.total_seats
-        return self.capacity
+        return self.effective_total_seats or self.capacity
 
     @property
     def is_full(self):
@@ -371,9 +381,10 @@ class Event(BaseModel):
 
     @property
     def available_seats(self):
-        if not self.seats_enabled or not self.total_seats:
+        total = self.effective_total_seats
+        if not total:
             return None
-        return max(self.total_seats - self.registered_count, 0)
+        return max(total - self.registered_count, 0)
 
     @property
     def is_free(self):

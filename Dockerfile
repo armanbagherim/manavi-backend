@@ -13,7 +13,7 @@ WORKDIR /app
 
 COPY requirements.txt /app/
 RUN unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY all_proxy ALL_PROXY no_proxy NO_PROXY \
-    && pip install -i https://mirror-pypi.runflare.com/simple -r requirements.txt
+    && pip install -r requirements.txt
 
 COPY prestart.sh /app/prestart.sh
 COPY uwsgi.ini /app/uwsgi.ini

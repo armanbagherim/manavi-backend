@@ -2,7 +2,7 @@ name: Deploy backend
 
 on:
   push:
-    branches: [main]
+    branches: [main, deploy-bootstrap]
   workflow_dispatch:
 
 concurrency:
@@ -14,7 +14,6 @@ permissions:
 
 jobs:
   deploy:
-    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - name: Deploy on production server
@@ -29,20 +28,21 @@ jobs:
           chmod 600 "$HOME/.ssh/deploy_key" "$HOME/.ssh/known_hosts"
           ssh -i "$HOME/.ssh/deploy_key" \
             -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes \
-            root@176.120.18.113 'bash -se' <<'REMOTE'
+            root@176.120.18.113 "DEPLOY_BRANCH='$GITHUB_REF_NAME' bash -se" <<'REMOTE'
           set -euo pipefail
           exec 9>/var/lock/manavi-github-deploy.lock
           flock -w 1800 9
           path=/opt/manavi/amozesh-manavi-backend-staging
           test "$(git -C "$path" remote get-url origin)" = "https://github.com/armanbagherim/manavi-backend.git"
-          git -C "$path" checkout main
           if [ -n "$(git -C "$path" status --porcelain)" ]; then
             git -C "$path" -c user.name="GitHub Actions deploy" \
               -c user.email="github-actions@users.noreply.github.com" \
               stash push --include-untracked \
               -m "preserve local changes before GitHub deploy $(date -u +%Y%m%dT%H%M%SZ)"
           fi
-          git -C "$path" pull --ff-only origin main
+          git -C "$path" fetch origin "$DEPLOY_BRANCH"
+          git -C "$path" checkout -B "$DEPLOY_BRANCH" "origin/$DEPLOY_BRANCH"
+          git -C "$path" pull --ff-only origin "$DEPLOY_BRANCH"
           cd /opt/manavi/deploy
           docker-compose build backend celery
           docker-compose up -d --no-deps backend

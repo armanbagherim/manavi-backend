@@ -9,6 +9,7 @@ from .models import (
     Donation,
     DonationCampaign,
     Event,
+    EventPageHero,
     EventTicket,
     GratitudePost,
     GratitudeReply,
@@ -308,6 +309,22 @@ class EventSerializer(serializers.ModelSerializer):
             return None
         ticket = obj.tickets.filter(user=request.user, status=EventTicket.Status.ACTIVE).first() or obj.tickets.filter(user=request.user, status=EventTicket.Status.PENDING).first()
         return ticket.status if ticket else None
+
+
+class EventPageHeroSerializer(serializers.ModelSerializer):
+    image_url = serializers.SerializerMethodField()
+
+    class Meta:
+        model = EventPageHero
+        fields = ["id", "title", "description", "image", "image_url", "is_visible"]
+        read_only_fields = fields
+
+    def get_image_url(self, obj):
+        if obj.image:
+            request = self.context.get("request")
+            url = obj.image.url
+            return request.build_absolute_uri(url) if request else url
+        return None
 
 
 class EventTicketSerializer(serializers.ModelSerializer):

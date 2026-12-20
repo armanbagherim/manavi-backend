@@ -14,6 +14,7 @@ from .models import (
     DonationCampaign,
     DonationPaymentRequest,
     Event,
+    EventPageHero,
     EventTicket,
     EventTicketPaymentRequest,
     GratitudePost,
@@ -258,6 +259,14 @@ class EventTicketInline(admin.TabularInline):
     model = EventTicket
     extra = 0
     readonly_fields = ("user", "status", "created_at")
+
+
+@admin.register(EventPageHero)
+class EventPageHeroAdmin(BaseModelAdmin):
+    list_display = ("title", "is_visible", "created_at")
+    list_filter = ("is_visible",)
+    search_fields = ("title", "description")
+    fields = ("title", "description", "image", "is_visible")
 
 
 @admin.register(Event)

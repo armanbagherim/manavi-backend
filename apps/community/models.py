@@ -318,6 +318,23 @@ class DonationPaymentRequest(PaymentRequest):
         self.save(update_fields=["is_accepted"])
 
 
+class EventPageHero(BaseModel):
+    """بنر بالای صفحهٔ همایش‌ها (قابل تنظیم از ادمین)"""
+
+    title = models.CharField(_("Title"), max_length=255, blank=True)
+    description = models.TextField(_("Description"), blank=True)
+    image = models.ImageField(_("Image"), upload_to="events/hero/", null=True, blank=True)
+    is_visible = models.BooleanField(_("Is Visible"), default=True)
+
+    class Meta:
+        verbose_name = _("Event Page Hero")
+        verbose_name_plural = _("Event Page Heroes")
+        ordering = ["-created_at"]
+
+    def __str__(self):
+        return self.title or "Event Page Hero"
+
+
 class Event(BaseModel):
     """همایش‌ها و رویدادها"""
 

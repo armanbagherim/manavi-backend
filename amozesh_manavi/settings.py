@@ -188,6 +188,9 @@ if USE_S3_MEDIA:
     AWS_S3_SIGNATURE_VERSION = "s3v4"
     AWS_S3_ADDRESSING_STYLE = "path"
     AWS_QUERYSTRING_AUTH = env.bool("AWS_QUERYSTRING_AUTH", default=True)
+    # Signed media URLs (audio/episodes) stay usable for a week instead of
+    # expiring after an hour and breaking playback on already-open pages.
+    AWS_QUERYSTRING_EXPIRE = 7 * 24 * 3600
     AWS_DEFAULT_ACL = None
 
     STORAGES = {
@@ -231,8 +234,10 @@ SWAGGER_SETTINGS = {
     },
 }
 SIMPLE_JWT = {
-    "ACCESS_TOKEN_LIFETIME": timedelta(days=1),
-    "REFRESH_TOKEN_LIFETIME": timedelta(days=30),
+    # Long-lived tokens: users stay signed in instead of being kicked out
+    # mid-task when a short-lived access/refresh token lapses.
+    "ACCESS_TOKEN_LIFETIME": timedelta(days=3650),
+    "REFRESH_TOKEN_LIFETIME": timedelta(days=3650),
     "ROTATE_REFRESH_TOKENS": True,
     "BLACKLIST_AFTER_ROTATION": True,
     # Other JWT settings...

@@ -9,6 +9,7 @@ from .views import (
     EventCheckInView,
     EventDetailView,
     EventListView,
+    EventPageHeroView,
     EventRegisterView,
     EventSeatsView,
     GratitudePostCreateView,
@@ -43,6 +44,7 @@ urlpatterns = [
     path("donation-campaigns/", DonationCampaignListView.as_view(), name="donation-campaign-list"),
     path("donation-campaigns/<int:pk>/", DonationCampaignDetailView.as_view(), name="donation-campaign-detail"),
     # Events
+    path("event-page-hero/", EventPageHeroView.as_view(), name="event-page-hero"),
     path("events/", EventListView.as_view(), name="event-list"),
     path("events/check-in/", EventCheckInView.as_view(), name="event-check-in"),
     path("events/<int:pk>/", EventDetailView.as_view(), name="event-detail"),

@@ -17,6 +17,7 @@ from .models import (
     DonationCampaign,
     DonationPaymentRequest,
     Event,
+    EventPageHero,
     EventTicket,
     EventTicketPaymentRequest,
     GratitudePost,
@@ -32,6 +33,7 @@ from .serializers import (
     DonationCreateSerializer,
     DonationSerializer,
     EventAttendeeSerializer,
+    EventPageHeroSerializer,
     EventRegisterSerializer,
     EventSerializer,
     EventTicketSerializer,
@@ -309,6 +311,18 @@ class DonationCampaignDetailView(generics.RetrieveAPIView):
     serializer_class = DonationCampaignSerializer
     permission_classes = [permissions.AllowAny]
     queryset = DonationCampaign.objects.filter(is_active=True)
+
+
+class EventPageHeroView(APIView):
+    """بنر بالای صفحهٔ همایش‌ها (عمومی؛ آخرین رکورد فعال)"""
+
+    permission_classes = [permissions.AllowAny]
+
+    def get(self, request):
+        hero = EventPageHero.objects.filter(is_visible=True).first()
+        if hero is None:
+            return Response({"detail": "Not found."}, status=status.HTTP_404_NOT_FOUND)
+        return Response(EventPageHeroSerializer(hero, context={"request": request}).data)
 
 
 class EventListView(generics.ListAPIView):

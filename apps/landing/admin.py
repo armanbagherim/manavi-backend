@@ -69,7 +69,8 @@ class LandingAdmin(BaseModelAdmin):
         (
             _("Homepage content"),
             {"fields": (
-                "hero_is_visible", "hero_heading", "hero_subtitle", "hero_description", "hero_audio", "introduction_text",
+                "hero_is_visible", "hero_heading", "hero_subtitle", "hero_description", "hero_audio",
+                "support_is_visible", "support_heading", "support_description", "support_audio", "introduction_text",
                 "hero_primary_label", "hero_primary_url", "hero_secondary_label", "hero_secondary_url",
                 "announcement_is_active", "announcement_message", "announcement_link_label",
                 "announcement_link_url", "announcement_starts_at", "announcement_ends_at",

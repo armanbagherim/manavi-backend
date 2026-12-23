@@ -44,6 +44,16 @@ class Landing(BaseModel):
         blank=True,
         validators=[FileExtensionValidator(allowed_extensions=["mp3", "wav", "ogg", "m4a", "aac", "flac", "opus", "webm"])],
     )
+    support_heading = models.CharField(max_length=180, blank=True, default="حمایت از مسیر شکرگزاری", verbose_name="عنوان باکس همراهی")
+    support_description = models.TextField(blank=True, default="", verbose_name="متن باکس همراهی")
+    support_audio = models.FileField(
+        upload_to="landing/support/",
+        verbose_name="فایل صوتی باکس همراهی",
+        null=True,
+        blank=True,
+        validators=[FileExtensionValidator(allowed_extensions=["mp3", "wav", "ogg", "m4a", "aac", "flac", "opus", "webm"])],
+    )
+    support_is_visible = models.BooleanField(default=True, verbose_name="نمایش باکس همراهی")
     announcement_message = models.CharField(max_length=500, blank=True, default="")
     announcement_link_label = models.CharField(max_length=80, blank=True, default="")
     announcement_link_url = models.CharField(max_length=500, blank=True, default="")

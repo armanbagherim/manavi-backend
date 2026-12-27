@@ -1,6 +1,7 @@
 from django.contrib.contenttypes.models import ContentType
 from django.utils.translation import gettext_lazy as _
 from rest_framework import serializers
+from .public_names import public_name, public_user_name
 
 from apps.account.serializers import UserSerializer
 from apps.blog.models import Post
@@ -143,6 +144,7 @@ class FAQSerializer(serializers.ModelSerializer):
 
 
 class UserReviewSerializer(serializers.ModelSerializer):
+    alias = serializers.SerializerMethodField()
     image_url = serializers.SerializerMethodField()
     author_name = serializers.SerializerMethodField()
     course_title = serializers.SerializerMethodField()
@@ -155,12 +157,11 @@ class UserReviewSerializer(serializers.ModelSerializer):
         url = obj.image.url
         return request.build_absolute_uri(url) if request else url
 
+    def get_alias(self, obj):
+        return public_name(obj.alias, "") or None
+
     def get_author_name(self, obj):
-        if obj.alias:
-            return obj.alias
-        if not obj.uploaded_by:
-            return ""
-        return obj.uploaded_by.full_name or obj.uploaded_by.email
+        return public_name(obj.alias, "") or public_user_name(obj.uploaded_by)
 
     def get_course_title(self, obj):
         return obj.course.title if obj.course_id else None
@@ -218,7 +219,7 @@ class CommentModelSerializer(serializers.ModelSerializer):
     is_liked = serializers.SerializerMethodField()
 
     def get_user_full_name(self, obj):
-        return obj.user.full_name or obj.user.email
+        return public_name(obj.user.full_name)
 
     def get_likes_count(self, obj):
         return obj.likes.count()
@@ -283,7 +284,7 @@ class CommentReplySerializer(serializers.ModelSerializer):
     user_name = serializers.SerializerMethodField()
 
     def get_user_name(self, obj):
-        return obj.user.full_name or obj.user.email
+        return public_name(obj.user.full_name)
 
     class Meta:
         model = CommentReply

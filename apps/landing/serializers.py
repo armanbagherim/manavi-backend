@@ -2,6 +2,7 @@ from rest_framework import serializers
 from django.utils import timezone
 
 from apps.base.models import UserReview
+from apps.base.public_names import public_name, public_user_name
 from apps.base.serializers import BannerSerializer, FAQSerializer, UserReviewSerializer
 from apps.courses.serializers import CourseListSerializer
 from apps.shop.serializers import ProductListSerializer
@@ -188,6 +189,7 @@ class AboutUsSerializer(EmptyOnUnsavedModelMixin, serializers.ModelSerializer):
             "id",
             "hero_image",
             "hero_image_mobile",
+            "spiritual_goals_image",
             "journey_start_summary",
             "about",
             "about_video",
@@ -242,7 +244,7 @@ class UserReviewPublicSerializer(serializers.ModelSerializer):
         return getattr(obj, "status", None)
 
     def get_alias(self, obj):
-        return getattr(obj, "alias", None)
+        return public_name(getattr(obj, "alias", None), "") or None
 
     def get_image(self, obj):
         return media_url(getattr(obj, "image", None), self.context)
@@ -254,13 +256,8 @@ class UserReviewPublicSerializer(serializers.ModelSerializer):
         return media_url(obj.voice, self.context)
 
     def get_author_name(self, obj):
-        alias = getattr(obj, "alias", None)
-        if alias:
-            return alias
-        user = obj.uploaded_by
-        if user:
-            return user.get_full_name() or user.email or user.username
-        return "کاربر"
+        alias = public_name(getattr(obj, "alias", None), "")
+        return alias or public_user_name(obj.uploaded_by)
 
     def get_course(self, obj):
         course = getattr(obj, "course", None)
@@ -298,6 +295,9 @@ class UserReviewSubmitSerializer(serializers.Serializer):
     voice = serializers.FileField(required=False, allow_null=True)
     course = serializers.IntegerField(required=False, allow_null=True)
     learning_path = serializers.IntegerField(required=False, allow_null=True)
+
+    def validate_alias(self, value):
+        return public_name(value, "")
 
     def validate(self, attrs):
         has_text = bool((attrs.get("description") or "").strip())

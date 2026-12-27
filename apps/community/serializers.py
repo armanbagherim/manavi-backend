@@ -1,4 +1,5 @@
 from rest_framework import serializers
+from apps.base.public_names import public_name, public_user_name
 
 try:
     from mutagen import File as MutagenFile
@@ -95,6 +96,7 @@ class SessionRegistrationSerializer(serializers.ModelSerializer):
 
 class GratitudePostSerializer(serializers.ModelSerializer):
     user_name = serializers.SerializerMethodField()
+    display_name = serializers.SerializerMethodField()
     audio_url = serializers.SerializerMethodField()
     likes_count = serializers.IntegerField(read_only=True)
     dislikes_count = serializers.IntegerField(read_only=True)
@@ -125,8 +127,12 @@ class GratitudePostSerializer(serializers.ModelSerializer):
 
     def get_user_name(self, obj):
         if obj.is_anonymous:
-            return obj.display_name or "کاربر ناشناس"
-        return _display_name(obj.user)
+            return public_name(obj.display_name, "کاربر ناشناس")
+        return public_user_name(obj.user)
+
+    def get_display_name(self, obj):
+        # Existing clients may read the raw alias directly. Protect both fields.
+        return public_name(obj.display_name, "") if obj.is_anonymous else ""
 
     def get_audio_url(self, obj):
         if obj.audio:
@@ -152,6 +158,9 @@ class GratitudePostCreateSerializer(serializers.ModelSerializer):
         if not attrs.get("text") and not attrs.get("audio"):
             raise serializers.ValidationError("متن یا فایل صوتی باید ارسال شود.")
         return attrs
+
+    def validate_display_name(self, value):
+        return public_name(value, "")
 
     def validate_audio(self, value):
         if not value:
@@ -182,7 +191,7 @@ class GratitudeReplySerializer(serializers.ModelSerializer):
         read_only_fields = ["id", "user_name", "is_approved", "created_at"]
 
     def get_user_name(self, obj):
-        return _display_name(obj.user)
+        return public_user_name(obj.user)
 
 
 class GratitudeReactSerializer(serializers.Serializer):

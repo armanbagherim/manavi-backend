@@ -1,4 +1,5 @@
 from .about_us import AboutUs
+from .app_release import AppRelease, AppReleaseSettings
 from .landing import Landing, LandingStatistics
 from .radio import RadioStation, RadioTrack, RadioPost, RadioPostAudio
 from .slider import Slider, SliderItem
@@ -13,4 +14,8 @@ __all__ = [
     "SliderItem",
     "RadioStation",
     "RadioTrack",
+    "RadioPost",
+    "RadioPostAudio",
+    "AppRelease",
+    "AppReleaseSettings",
 ]

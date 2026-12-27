@@ -51,6 +51,13 @@ ZARINPAL_MERCHANT_ID = env("ZARINPAL_MERCHANT_ID", default="")
 ZARINPAL_SANDBOX = env.bool("ZARINPAL_SANDBOX", default=True)
 FRONT_URL = env("FRONT_URL", default=SITE_URL)
 
+# Hosts allowed for public app-update APK links. Add a verified CDN here when needed.
+APP_UPDATE_ALLOWED_HOSTS = tuple(
+    host.strip().lower()
+    for host in env("APP_UPDATE_ALLOWED_HOSTS", default="alirezaabdi.com,api.alirezaabdi.com").split(",")
+    if host.strip()
+)
+
 ALLOWED_HOSTS = ["*"]
 
 

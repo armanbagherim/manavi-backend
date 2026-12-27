@@ -14,12 +14,14 @@ from apps.courses.constant import SystemCategories
 from apps.dashboard.admin import StackedInline, TabularInline
 from apps.landing.models import (
     AboutUs,
+    AppRelease,
+    AppReleaseSettings,
     Landing,
     LandingStatistics,
-    RadioStation,
-    RadioTrack,
     RadioPost,
     RadioPostAudio,
+    RadioStation,
+    RadioTrack,
     Slider,
     SliderItem,
     UserReviewPage,
@@ -68,13 +70,31 @@ class LandingAdmin(BaseModelAdmin):
     fieldsets = (
         (
             _("Homepage content"),
-            {"fields": (
-                "hero_is_visible", "hero_heading", "hero_subtitle", "hero_description", "hero_audio",
-                "support_is_visible", "support_heading", "support_description", "support_audio", "introduction_text",
-                "hero_primary_label", "hero_primary_url", "hero_secondary_label", "hero_secondary_url",
-                "announcement_is_active", "announcement_message", "announcement_link_label",
-                "announcement_link_url", "announcement_starts_at", "announcement_ends_at",
-            ), "classes": ("tab",)},
+            {
+                "fields": (
+                    "hero_is_visible",
+                    "hero_heading",
+                    "hero_subtitle",
+                    "hero_description",
+                    "hero_audio",
+                    "support_is_visible",
+                    "support_heading",
+                    "support_description",
+                    "support_audio",
+                    "introduction_text",
+                    "hero_primary_label",
+                    "hero_primary_url",
+                    "hero_secondary_label",
+                    "hero_secondary_url",
+                    "announcement_is_active",
+                    "announcement_message",
+                    "announcement_link_label",
+                    "announcement_link_url",
+                    "announcement_starts_at",
+                    "announcement_ends_at",
+                ),
+                "classes": ("tab",),
+            },
         ),
         (
             _("Hero And Banner Section"),
@@ -213,6 +233,7 @@ class AboutUsAdmin(BaseModelAdmin):
                 "fields": (
                     "hero_image",
                     "hero_image_mobile",
+                    "spiritual_goals_image",
                 ),
                 "classes": ("tab",),
             },
@@ -446,12 +467,7 @@ class SliderAdmin(BaseModelAdmin):
     items_count.short_description = _("Slides")
 
     def get_queryset(self, request):
-        return (
-            super()
-            .get_queryset(request)
-            .select_related("updated_by")
-            .prefetch_related("items")
-        )
+        return super().get_queryset(request).select_related("updated_by").prefetch_related("items")
 
     def save_model(self, request, obj, form, change):
         if not getattr(obj, "updated_by_id", None):
@@ -503,3 +519,73 @@ class RadioPostAdmin(BaseModelAdmin):
     list_display = ("title", "is_published", "created_at")
     list_filter = ("is_published",)
     search_fields = ("title", "summary", "content")
+
+
+class AppReleaseAdminForm(forms.ModelForm):
+    changelog = forms.CharField(
+        required=False,
+        widget=forms.Textarea(
+            attrs={
+                "rows": 5,
+                "dir": "rtl",
+                "placeholder": "\u06cc\u06a9 \u062a\u063a\u06cc\u06cc\u0631 \u062f\u0631 \u0647\u0631 \u062e\u0637",
+            }
+        ),
+        label="\u062a\u063a\u06cc\u06cc\u0631\u0627\u062a \u0627\u06cc\u0646 \u0646\u0633\u062e\u0647",
+        help_text="\u0647\u0631 \u062a\u063a\u06cc\u06cc\u0631 \u0631\u0627 \u062f\u0631 \u06cc\u06a9 \u062e\u0637 \u0628\u0646\u0648\u06cc\u0633\u06cc\u062f. \u062d\u062f\u0627\u06a9\u062b\u0631 30 \u062e\u0637.",
+    )
+
+    class Meta:
+        model = AppRelease
+        fields = "__all__"
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        if self.instance and isinstance(self.instance.changelog, list):
+            self.initial["changelog"] = "\n".join(self.instance.changelog)
+
+    def clean_changelog(self):
+        value = self.cleaned_data.get("changelog", "")
+        items = [line.strip() for line in value.splitlines() if line.strip()]
+        if len(items) > 30 or any(len(item) > 240 for item in items):
+            raise ValidationError(
+                "\u062d\u062f\u0627\u06a9\u062b\u0631 30 \u062e\u0637 \u0648 \u0647\u0631 \u062e\u0637 \u062a\u0627 240 \u06a9\u0627\u0631\u0627\u06a9\u062a\u0631 \u0645\u062c\u0627\u0632 \u0627\u0633\u062a."
+            )
+        return items
+
+
+@admin.register(AppRelease)
+class AppReleaseAdmin(BaseModelAdmin):
+    form = AppReleaseAdminForm
+    list_display = ("version_name", "version_code", "mandatory", "published", "released_at")
+    list_filter = ("published", "mandatory")
+    search_fields = ("version_name",)
+    ordering = ("-version_code",)
+    readonly_fields = ("created_at", "released_at")
+    fieldsets = (
+        (_("\u0646\u0633\u062e\u0647"), {"fields": ("version_name", "version_code", "changelog")}),
+        (
+            _("\u0648\u0636\u0639\u06cc\u062a \u0627\u0646\u062a\u0634\u0627\u0631"),
+            {"fields": ("mandatory", "published", "released_at")},
+        ),
+        (
+            _(
+                "\u0644\u06cc\u0646\u06a9\u200c\u0647\u0627\u06cc \u062f\u0627\u0646\u0644\u0648\u062f \u062a\u0623\u06cc\u06cc\u062f\u200c\u0634\u062f\u0647"
+            ),
+            {"fields": ("bazaar_url", "myket_url", "direct_url")},
+        ),
+        (_("\u0633\u0627\u0628\u0642\u0647"), {"fields": ("created_at",)}),
+    )
+
+
+@admin.register(AppReleaseSettings)
+class AppReleaseSettingsAdmin(BaseModelAdmin):
+    list_display = ("landing_enabled", "updated_at")
+    readonly_fields = ("updated_at",)
+    fields = ("landing_enabled", "updated_at")
+
+    def has_add_permission(self, request):
+        return not AppReleaseSettings.objects.exists() and super().has_add_permission(request)
+
+    def has_delete_permission(self, request, obj=None):
+        return False

@@ -18,6 +18,13 @@ class AboutUs(BaseModel):
         null=True,
         blank=True,
     )
+    spiritual_goals_image = models.ImageField(
+        upload_to="landing/about-us/spiritual-goals/",
+        verbose_name=_("Spiritual Goals Image"),
+        null=True,
+        blank=True,
+        help_text=_("Use a genuine, owner-approved portrait. Leave empty until one is supplied."),
+    )
     journey_start_summary = HTMLField(
         verbose_name=_("Journey Start Summary"),
         null=True,

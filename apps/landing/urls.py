@@ -1,11 +1,13 @@
+from django.urls import path
 from rest_framework.routers import SimpleRouter
 
+from .homepage_sections import HomepageSectionsAPIView
 from .views import (
     AboutUsGenericViewSet,
     HomeSliderViewSet,
     LandingGenericViewSet,
-    RadioViewSet,
     RadioPostViewSet,
+    RadioViewSet,
     SliderItemViewSet,
     SliderViewSet,
     UserReviewsGenericViewSet,
@@ -21,4 +23,6 @@ router.register("home-slider", HomeSliderViewSet, basename="home-slider")
 router.register("slider", SliderViewSet, basename="slider")
 router.register("slider-items", SliderItemViewSet, basename="slider-item")
 
-urlpatterns = router.urls
+urlpatterns = [
+    path("homepage-sections/", HomepageSectionsAPIView.as_view(), name="homepage-sections"),
+] + router.urls

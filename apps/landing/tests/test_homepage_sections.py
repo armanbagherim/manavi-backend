@@ -17,7 +17,7 @@ class HomepageSectionsApiTests(TestCase):
         self.user = get_user_model().objects.create(username="homepage-editorial-test")
         # Some historic migrations seed courses with these primary keys. The
         # isolated test database owns them; clear only the IDs used by these tests.
-        Course.objects.filter(id__in=(1, 2, 3)).delete()
+        Course.objects.filter(id__in=(1, 2, 3, 12, 16)).delete()
 
     def create_course(self, *, course_id, slug, active=True):
         course = Course(
@@ -39,6 +39,8 @@ class HomepageSectionsApiTests(TestCase):
         workshop = self.create_course(course_id=3, slug="کارگاههای-شکرگزاری")
         self.create_course(course_id=1, slug="گفت-و-گوهای-صبحگاهی-577")
         self.create_course(course_id=2, slug="گفت-و-گوهای-عصرگاهی")
+        self.create_course(course_id=12, slug="دوره-مدرسه-معنوی-912411")
+        self.create_course(course_id=16, slug="مباحث-متنوع")
         self.assertEqual(workshop.slug, "کارگاههای-شکرگزاری")
         self.assertTrue(Course.objects.filter(id=3, slug="کارگاههای-شکرگزاری", is_active=True).exists())
 
@@ -49,7 +51,11 @@ class HomepageSectionsApiTests(TestCase):
         sections = {section["key"]: section for section in response.data["sections"]}
         self.assertEqual(
             [course["id"] for course in sections["daily_conversations"]["courses"]],
-            [3, 1, 2],
+            [3, 1, 2, 12],
+        )
+        self.assertEqual(
+            [course["id"] for course in sections["foundational_offline"]["courses"]],
+            [16],
         )
         self.assertTrue(sections["daily_conversations"]["courses"][0]["is_free"])
         self.assertEqual(sections["practical_courses"]["courses"], [])
